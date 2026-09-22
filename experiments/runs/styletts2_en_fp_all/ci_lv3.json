@@ -1,0 +1,20 @@
+{
+  "run": "styletts2_en_fp_all",
+  "lang": "en",
+  "n": 200,
+  "utmos": 4.455400999999999,
+  "utmos_lo": 4.4477407875,
+  "utmos_hi": 4.4621310375,
+  "wer_macro": 0.047539,
+  "wer_macro_lo": 0.0312918625,
+  "wer_macro_hi": 0.06689563750000001,
+  "cer_macro": 0.030874000000000002,
+  "cer_macro_lo": 0.016799325,
+  "cer_macro_hi": 0.048776424999999984,
+  "sim": null,
+  "sim_lo": null,
+  "sim_hi": null,
+  "wer_corpus": 0.045858810450250136,
+  "wer_corpus_lo": 0.031030994748966808,
+  "wer_corpus_hi": 0.06355001148534183
+}

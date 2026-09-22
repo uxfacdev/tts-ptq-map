@@ -1,0 +1,20 @@
+{
+  "run": "csm_en_fp_all",
+  "lang": "en",
+  "n": 200,
+  "utmos": 4.023703,
+  "utmos_lo": 3.96192645,
+  "utmos_hi": 4.0826788,
+  "wer_macro": 0.057002500000000005,
+  "wer_macro_lo": 0.036765825,
+  "wer_macro_hi": 0.08123728749999998,
+  "cer_macro": 0.041262999999999994,
+  "cer_macro_lo": 0.0236697375,
+  "cer_macro_hi": 0.06301402499999999,
+  "sim": null,
+  "sim_lo": null,
+  "sim_hi": null,
+  "wer_corpus": 0.0528071150639244,
+  "wer_corpus_lo": 0.03596919903577248,
+  "wer_corpus_hi": 0.07254197711955283
+}

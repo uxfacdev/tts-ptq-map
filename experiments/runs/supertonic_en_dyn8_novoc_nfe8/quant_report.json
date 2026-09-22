@@ -1,0 +1,17 @@
+{
+ "mode": "ort_dynamic_int8",
+ "files": [
+  {
+   "file": "onnx/vector_estimator.onnx",
+   "dyn8_s": 1.7
+  },
+  {
+   "file": "onnx/duration_predictor.onnx",
+   "dyn8_s": 0.1
+  },
+  {
+   "file": "onnx/text_encoder.onnx",
+   "dyn8_s": 0.3
+  }
+ ]
+}

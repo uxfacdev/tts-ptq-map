@@ -1,0 +1,26 @@
+{
+ "config": {
+  "model": "omnivoice-0.6b",
+  "runner": "run_omnivoice",
+  "lang": "en",
+  "mode": "auto",
+  "num_step": 4,
+  "quant": "w4",
+  "scheme": "per_channel",
+  "scope": "all",
+  "device": "mps",
+  "dtype": "float16",
+  "sample_rate": 24000,
+  "load_s": 2.87,
+  "seed_base": 88000
+ },
+ "summary": {
+  "n_utts": 200,
+  "total_gen_s": 155.19,
+  "total_audio_s": 1302.03,
+  "rtf_overall": 0.1192,
+  "peak_rss_mb": 4701.7,
+  "platform": "macOS-26.4.1-arm64-arm-64bit",
+  "machine": "arm64"
+ }
+}

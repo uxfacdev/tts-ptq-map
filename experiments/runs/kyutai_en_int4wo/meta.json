@@ -1,0 +1,41 @@
+{
+ "config": {
+  "act_report": null,
+  "model": "kyutai-tts-1.6b-en_fr",
+  "model_id": "kyutai/tts-1.6b-en_fr",
+  "runner": "run_kyutai",
+  "lang": "en",
+  "quant": "none",
+  "scheme": "per_channel",
+  "scope": "all",
+  "device": "cuda",
+  "sample_rate": 24000,
+  "voice": "expresso/ex03-ex01_happy_001_channel1_334s.wav",
+  "cfg_coef": 2.0,
+  "temp": 0.6,
+  "load_s": 5.46,
+  "seed_base": 88000,
+  "cuda_graph": false,
+  "torchao_report": {
+   "mode": "int4wo",
+   "exclude": "in_proj",
+   "n_linear": 279,
+   "linear_params": 1135509504,
+   "cast_to_bf16": true,
+   "dtype_before": "torch.bfloat16",
+   "quantize_s": 0.34,
+   "torchao_version": "0.18.0"
+  },
+  "compile": "none",
+  "quant_report": null
+ },
+ "summary": {
+  "n_utts": 200,
+  "total_gen_s": 3657.38,
+  "total_audio_s": 1456.8,
+  "rtf_overall": 2.5106,
+  "peak_rss_mb": 4784.6,
+  "platform": "Linux-6.8.0-100-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64"
+ }
+}

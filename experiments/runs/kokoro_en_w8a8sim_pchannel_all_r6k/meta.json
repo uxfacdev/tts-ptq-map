@@ -1,0 +1,28 @@
+{
+ "config": {
+  "model": "kokoro-82m",
+  "runner": "run_kokoro",
+  "lang": "en",
+  "voice": "af_heart",
+  "quant": "a8sim",
+  "scheme": "act:per_channel+w8:per_channel",
+  "scope": "all",
+  "act_scheme": "per_channel",
+  "act_bits": 8,
+  "act_scope": "all",
+  "act_weights": "w8",
+  "act_weight_scope": "all",
+  "device": "cpu",
+  "sample_rate": 24000,
+  "load_s": 2.27
+ },
+ "summary": {
+  "n_utts": 200,
+  "total_gen_s": 4870.76,
+  "total_audio_s": 1417.6,
+  "rtf_overall": 3.4359,
+  "peak_rss_mb": 2116.9,
+  "platform": "Linux-6.8.0-100-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "config": {
+  "model": "f5tts-v1-base-335m",
+  "runner": "run_f5tts",
+  "lang": "en",
+  "mode": "ref-clone",
+  "ref": "pkg:basic_ref_en",
+  "num_step": 32,
+  "quant": "w4",
+  "scheme": "group:128",
+  "scope": "vocoder",
+  "mixed_spec": null,
+  "device": "cuda",
+  "dtype": "float32",
+  "sample_rate": 24000,
+  "load_s": 4.13,
+  "seed_base": 55000
+ },
+ "summary": {
+  "n_utts": 200,
+  "total_gen_s": 148.15,
+  "total_audio_s": 2014.89,
+  "rtf_overall": 0.0735,
+  "peak_rss_mb": 3318.5,
+  "platform": "Linux-6.8.0-100-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64"
+ }
+}

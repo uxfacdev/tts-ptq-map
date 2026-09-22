@@ -1,0 +1,216 @@
+{
+ "machine": "ce3cf5b01b1d",
+ "cpu": "INTEL(R) XEON(R) GOLD 5520+",
+ "ort": "1.29.0",
+ "threads": 4,
+ "cores": "8-11",
+ "n_sent": 20,
+ "repeats": 3,
+ "steps": 8,
+ "conditions": {
+  "fp32": {
+   "load_s": 1.49,
+   "rtf_median": 0.3573,
+   "rtf_all": [
+    0.3537,
+    0.3612,
+    0.3573
+   ],
+   "peak_rss_mb_cumulative": 553.6,
+   "profiled_audio_s": 32.95,
+   "profiled_gen_s": 13.71,
+   "node_ms_total": 15901.3,
+   "op_share": {
+    "Conv": 0.7362,
+    "LayerNormalization": 0.0742,
+    "FusedMatMul": 0.0385,
+    "Transpose": 0.0345,
+    "Mul": 0.0256,
+    "Gelu": 0.0251,
+    "MatMul": 0.0222,
+    "Add": 0.0126,
+    "Pad": 0.0072,
+    "Where": 0.0045,
+    "Slice": 0.003,
+    "Concat": 0.0024
+   },
+   "graph_ms": {
+    "vector_estimator": 14153.7,
+    "vocoder": 1318.8,
+    "text_encoder": 365.1,
+    "duration_predictor": 63.7
+   },
+   "graph_op_ms": {
+    "vector_estimator:Conv": 10524.3,
+    "vocoder:Conv": 1001.3,
+    "vector_estimator:LayerNormalization": 950.8,
+    "vector_estimator:FusedMatMul": 580.1,
+    "vector_estimator:Transpose": 479.8,
+    "vector_estimator:Mul": 380.9,
+    "vector_estimator:Gelu": 328.0,
+    "vector_estimator:MatMul": 327.8,
+    "vector_estimator:Add": 184.4,
+    "text_encoder:Conv": 167.0,
+    "vocoder:LayerNormalization": 164.9,
+    "vector_estimator:Pad": 98.2,
+    "vector_estimator:Where": 69.6,
+    "vocoder:Gelu": 65.2,
+    "text_encoder:LayerNormalization": 55.3,
+    "vocoder:Transpose": 44.9
+   }
+  },
+  "dyn8": {
+   "load_s": 1.59,
+   "rtf_median": 0.784,
+   "rtf_all": [
+    0.8143,
+    0.784,
+    0.751
+   ],
+   "peak_rss_mb_cumulative": 883.4,
+   "profiled_audio_s": 33.09,
+   "profiled_gen_s": 28.85,
+   "node_ms_total": 34051.8,
+   "op_share": {
+    "ConvInteger": 0.8994,
+    "LayerNormalization": 0.0202,
+    "Mul": 0.0152,
+    "Transpose": 0.0125,
+    "Cast": 0.0109,
+    "Add": 0.0081,
+    "DynamicQuantizeLinear": 0.008,
+    "Gelu": 0.0066,
+    "DynamicQuantizeMatMul": 0.0028,
+    "Pad": 0.0025,
+    "Where": 0.0019,
+    "MatMul": 0.0017
+   },
+   "graph_ms": {
+    "vector_estimator": 27285.3,
+    "vocoder": 5741.4,
+    "text_encoder": 921.6,
+    "duration_predictor": 103.5
+   },
+   "graph_op_ms": {
+    "vector_estimator:ConvInteger": 24568.4,
+    "vocoder:ConvInteger": 5289.7,
+    "text_encoder:ConvInteger": 725.0,
+    "vector_estimator:LayerNormalization": 509.9,
+    "vector_estimator:Mul": 448.6,
+    "vector_estimator:Transpose": 395.4,
+    "vector_estimator:Cast": 300.7,
+    "vector_estimator:Add": 201.3,
+    "vector_estimator:DynamicQuantizeLinear": 193.3,
+    "vocoder:LayerNormalization": 152.4,
+    "vector_estimator:Gelu": 142.5,
+    "vector_estimator:DynamicQuantizeMatMul": 93.3,
+    "vector_estimator:Pad": 66.5,
+    "vocoder:DynamicQuantizeLinear": 62.5,
+    "vector_estimator:Where": 59.6,
+    "vector_estimator:MatMulIntegerToFloat": 53.2
+   }
+  },
+  "dyn8_novoc": {
+   "load_s": 1.87,
+   "rtf_median": 0.6531,
+   "rtf_all": [
+    0.7087,
+    0.6531,
+    0.6521
+   ],
+   "peak_rss_mb_cumulative": 1022.9,
+   "profiled_audio_s": 33.09,
+   "profiled_gen_s": 23.4,
+   "node_ms_total": 27665.4,
+   "op_share": {
+    "ConvInteger": 0.8475,
+    "Conv": 0.0379,
+    "LayerNormalization": 0.0247,
+    "Mul": 0.0174,
+    "Transpose": 0.0174,
+    "Cast": 0.0108,
+    "Add": 0.008,
+    "DynamicQuantizeLinear": 0.0078,
+    "Gelu": 0.007,
+    "Pad": 0.0038,
+    "DynamicQuantizeMatMul": 0.0032,
+    "MatMulIntegerToFloat": 0.002
+   },
+   "graph_ms": {
+    "vector_estimator": 25027.5,
+    "vocoder": 1303.1,
+    "text_encoder": 1187.4,
+    "duration_predictor": 147.4
+   },
+   "graph_op_ms": {
+    "vector_estimator:ConvInteger": 22434.6,
+    "vocoder:Conv": 1049.7,
+    "text_encoder:ConvInteger": 938.0,
+    "vector_estimator:LayerNormalization": 513.7,
+    "vector_estimator:Transpose": 414.6,
+    "vector_estimator:Mul": 404.6,
+    "vector_estimator:Cast": 286.0,
+    "vector_estimator:DynamicQuantizeLinear": 196.2,
+    "vector_estimator:Add": 194.0,
+    "vocoder:LayerNormalization": 137.2,
+    "vector_estimator:Gelu": 132.1,
+    "vector_estimator:DynamicQuantizeMatMul": 86.3,
+    "duration_predictor:ConvInteger": 73.1,
+    "text_encoder:Mul": 63.0,
+    "vector_estimator:Pad": 62.0,
+    "vector_estimator:MatMulIntegerToFloat": 56.0
+   }
+  },
+  "dyn8mm": {
+   "load_s": 1.61,
+   "rtf_median": 0.3407,
+   "rtf_all": [
+    0.3407,
+    0.3399,
+    0.3495
+   ],
+   "peak_rss_mb_cumulative": 1029.8,
+   "profiled_audio_s": 33.02,
+   "profiled_gen_s": 13.34,
+   "node_ms_total": 15374.1,
+   "op_share": {
+    "Conv": 0.7441,
+    "LayerNormalization": 0.0865,
+    "Transpose": 0.0476,
+    "Gelu": 0.0281,
+    "Mul": 0.0261,
+    "DynamicQuantizeMatMul": 0.0104,
+    "Add": 0.0092,
+    "Pad": 0.0078,
+    "MatMulIntegerToFloat": 0.0054,
+    "FusedMatMul": 0.0051,
+    "Where": 0.0047,
+    "Concat": 0.0042
+   },
+   "graph_ms": {
+    "vector_estimator": 13678.0,
+    "vocoder": 1212.2,
+    "text_encoder": 407.4,
+    "duration_predictor": 76.4
+   },
+   "graph_op_ms": {
+    "vector_estimator:Conv": 10294.8,
+    "vector_estimator:LayerNormalization": 1106.0,
+    "vocoder:Conv": 949.6,
+    "vector_estimator:Transpose": 676.8,
+    "vector_estimator:Mul": 390.7,
+    "vector_estimator:Gelu": 372.8,
+    "text_encoder:Conv": 161.8,
+    "vector_estimator:DynamicQuantizeMatMul": 150.3,
+    "vocoder:LayerNormalization": 144.5,
+    "vector_estimator:Add": 108.9,
+    "vector_estimator:Pad": 88.5,
+    "vector_estimator:MatMulIntegerToFloat": 83.4,
+    "vector_estimator:Where": 71.5,
+    "text_encoder:LayerNormalization": 62.3,
+    "vector_estimator:Concat": 61.8,
+    "vocoder:Gelu": 56.1
+   }
+  }
+ }
+}

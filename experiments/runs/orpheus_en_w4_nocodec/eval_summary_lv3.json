@@ -1,0 +1,14 @@
+{
+ "rundir": "runs/orpheus_en_w4_nocodec",
+ "ref_rundir": "runs/orpheus_en_fp_all",
+ "n": 200,
+ "asr_model": "large-v3",
+ "asr_device": "cuda",
+ "asr_compute_type": "float16",
+ "utmos_mean": 4.2201,
+ "wer_mean": 0.0389,
+ "cer_mean": 0.0249,
+ "sim_mean": 0.9645,
+ "mcd_mean": 282.7574,
+ "eval_wall_s": 325.1
+}

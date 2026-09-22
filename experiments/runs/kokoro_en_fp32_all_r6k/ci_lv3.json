@@ -1,0 +1,20 @@
+{
+  "run": "kokoro_en_fp32_all_r6k",
+  "lang": "en",
+  "n": 200,
+  "utmos": 4.5235140000000005,
+  "utmos_lo": 4.5209904,
+  "utmos_hi": 4.525894575,
+  "wer_macro": 0.029839,
+  "wer_macro_lo": 0.01682945,
+  "wer_macro_hi": 0.045686725,
+  "cer_macro": 0.021466500000000003,
+  "cer_macro_lo": 0.009464337500000001,
+  "cer_macro_hi": 0.036967299999999995,
+  "sim": null,
+  "sim_lo": null,
+  "sim_hi": null,
+  "wer_corpus": 0.02612562534741523,
+  "wer_corpus_lo": 0.015989150389400106,
+  "wer_corpus_hi": 0.03818259858767241
+}

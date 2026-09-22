@@ -1,0 +1,20 @@
+{
+  "run": "kokoro_en_fp32_all",
+  "lang": "en",
+  "n": 200,
+  "utmos": 4.523435,
+  "utmos_lo": 4.5209274875,
+  "utmos_hi": 4.525830525000001,
+  "wer_macro": 0.029832499999999998,
+  "wer_macro_lo": 0.0168693625,
+  "wer_macro_hi": 0.045391137499999984,
+  "cer_macro": 0.021350499999999998,
+  "cer_macro_lo": 0.0093792125,
+  "cer_macro_hi": 0.036786624999999996,
+  "sim": null,
+  "sim_lo": null,
+  "sim_hi": null,
+  "wer_corpus": 0.02612562534741523,
+  "wer_corpus_lo": 0.015964767409854114,
+  "wer_corpus_hi": 0.038126504631510884
+}

@@ -1,0 +1,20 @@
+{
+  "run": "f5_en_fp32_all_nfe32",
+  "lang": "en",
+  "n": 200,
+  "utmos": 4.340659499999999,
+  "utmos_lo": 4.314674675,
+  "utmos_hi": 4.365441424999999,
+  "wer_macro": 0.0354335,
+  "wer_macro_lo": 0.021467425000000002,
+  "wer_macro_hi": 0.052488587499999996,
+  "cer_macro": 0.0229895,
+  "cer_macro_lo": 0.010784124999999999,
+  "cer_macro_hi": 0.039081375,
+  "sim": null,
+  "sim_lo": null,
+  "sim_hi": null,
+  "wer_corpus": 0.03085047248471373,
+  "wer_corpus_lo": 0.01952552977803388,
+  "wer_corpus_hi": 0.04422616235116235
+}

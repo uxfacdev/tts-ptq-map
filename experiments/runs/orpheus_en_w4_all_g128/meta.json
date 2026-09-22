@@ -1,0 +1,61 @@
+{
+ "config": {
+  "model": "orpheus-3b-0.1-ft",
+  "model_id": "canopylabs/orpheus-3b-0.1-ft",
+  "codec": "hubertsiuzdak/snac_24khz",
+  "runner": "run_orpheus",
+  "lang": "en",
+  "quant": "w4",
+  "scheme": "group:128",
+  "scope": "all",
+  "device": "cuda",
+  "dtype": "bfloat16",
+  "sample_rate": 24000,
+  "voice": "tara",
+  "temperature": 0.6,
+  "top_p": 0.8,
+  "repetition_penalty": 1.1,
+  "max_new_tokens": 1200,
+  "load_s": 8.76,
+  "seed_base": 88000,
+  "quant_report": {
+   "scope": "all",
+   "bits": 4,
+   "scheme": "group:128",
+   "n_modules_quantized": 238,
+   "quant_params": 3313714560,
+   "n_weight_norm_stripped": 71,
+   "per_root": {
+    "lm": {
+     "bits": 4,
+     "scheme": "group:128",
+     "n_modules_quantized": 197,
+     "n_modules_skipped": 0,
+     "n_weight_norm_stripped": 0,
+     "quant_params": 3300691968,
+     "total_quantizable_params": 3300691968,
+     "quant_fraction": 1.0
+    },
+    "snac": {
+     "bits": 4,
+     "scheme": "group:128",
+     "n_modules_quantized": 41,
+     "n_modules_skipped": 30,
+     "n_weight_norm_stripped": 71,
+     "quant_params": 13022592,
+     "total_quantizable_params": 19695072,
+     "quant_fraction": 0.6612
+    }
+   }
+  }
+ },
+ "summary": {
+  "n_utts": 200,
+  "total_gen_s": 2675.57,
+  "total_audio_s": 1499.31,
+  "rtf_overall": 1.7845,
+  "peak_rss_mb": 22965.6,
+  "platform": "Linux-6.8.0-100-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64"
+ }
+}

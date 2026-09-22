@@ -1,0 +1,41 @@
+{
+ "config": {
+  "act_report": null,
+  "model": "csm-1b",
+  "model_id": "sesame/csm-1b",
+  "runner": "run_csm",
+  "lang": "en",
+  "quant": "none",
+  "scheme": "per_channel",
+  "scope": "all",
+  "device": "cuda",
+  "dtype": "bfloat16",
+  "sample_rate": 24000,
+  "max_new_tokens": 1024,
+  "load_s": 20.46,
+  "seed_base": 88000,
+  "n_peak_scaled": 36,
+  "peak_scale_target": 0.95,
+  "torchao_report": {
+   "mode": "int4wo",
+   "exclude": "^codec_model",
+   "n_linear": 142,
+   "linear_params": 1090525184,
+   "cast_to_bf16": false,
+   "dtype_before": "torch.bfloat16",
+   "quantize_s": 0.2,
+   "torchao_version": "0.18.0"
+  },
+  "compile": "lm",
+  "quant_report": null
+ },
+ "summary": {
+  "n_utts": 200,
+  "total_gen_s": 2457.24,
+  "total_audio_s": 1950.72,
+  "rtf_overall": 1.2597,
+  "peak_rss_mb": 11498.3,
+  "platform": "Linux-6.8.0-100-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64"
+ }
+}

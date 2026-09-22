@@ -1,0 +1,20 @@
+{
+  "run": "omnivoice_en_fp16_all_nfe32",
+  "lang": "en",
+  "n": 200,
+  "utmos": 4.397623,
+  "utmos_lo": 4.3747548125,
+  "utmos_hi": 4.417293374999999,
+  "wer_macro": 0.0321755,
+  "wer_macro_lo": 0.019154925,
+  "wer_macro_hi": 0.048093949999999996,
+  "cer_macro": 0.023226,
+  "cer_macro_lo": 0.010789225,
+  "cer_macro_hi": 0.039156050000000005,
+  "sim": null,
+  "sim_lo": null,
+  "sim_hi": null,
+  "wer_corpus": 0.028071150639244025,
+  "wer_corpus_lo": 0.017706390186392876,
+  "wer_corpus_hi": 0.0403822297121487
+}

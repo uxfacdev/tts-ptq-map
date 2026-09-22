@@ -1,0 +1,34 @@
+
+MMS-TTS (VITS, English): 206 weight tensors, 22.2M weights
+  per-tensor  kappa median  6.94 mean  9.29 p95  24.00  -> W4 SQNR  10.9 dB (median),   8.3 dB (mean)
+  per-channel kappa median  3.48 mean  3.30 p95   5.03  -> W4 SQNR  16.9 dB (median),  17.3 dB (mean)
+  group:128   kappa median  3.50 mean  4.60 p95   9.84  -> W4 SQNR  16.8 dB (median),  14.4 dB (mean)
+  energy-weighted SQNR over all weights (the quantity that matters):
+    per_tensor     4.6 dB
+    per_channel   15.2 dB
+    group:256     16.9 dB
+    group:128     17.8 dB
+    group:64      18.7 dB
+    group:32      19.8 dB
+  by component (per-channel scales):
+    text encoder           n= 38  kappa  2.93  SQNR  15.3 dB
+    flow                   n=  8  kappa  3.01  SQNR  18.8 dB
+    duration predictor     n= 80  kappa  2.80  SQNR  17.3 dB
+    decoder (HiFi-GAN)     n= 78  kappa  4.05  SQNR  13.5 dB
+
+Kokoro-82M (feedforward): 92 weight tensors, 13.2M weights
+  per-tensor  kappa median  5.72 mean  7.14 p95  20.27  -> W4 SQNR  12.5 dB (median),  10.6 dB (mean)
+  per-channel kappa median  2.74 mean  2.88 p95   4.03  -> W4 SQNR  18.9 dB (median),  18.5 dB (mean)
+  group:128   kappa median  2.74 mean  2.92 p95   3.96  -> W4 SQNR  18.9 dB (median),  18.4 dB (mean)
+  energy-weighted SQNR over all weights (the quantity that matters):
+    per_tensor     6.9 dB
+    per_channel   17.5 dB
+    group:256     18.1 dB
+    group:128     18.6 dB
+    group:64      19.4 dB
+    group:32      20.2 dB
+  by component (per-channel scales):
+    text encoder (BERT)    n= 12  kappa  3.37  SQNR  15.3 dB
+    duration / prosody     n= 18  kappa  2.72  SQNR  17.9 dB
+    text encoder           n=  1  kappa  3.25  SQNR  17.4 dB
+    decoder (ISTFTNet)     n= 61  kappa  2.73  SQNR  19.2 dB

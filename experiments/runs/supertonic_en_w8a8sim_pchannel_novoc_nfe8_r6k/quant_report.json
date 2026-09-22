@@ -1,0 +1,103 @@
+{
+ "mode": "act_fakequant",
+ "act_bits": 8,
+ "act_scheme": "per_channel",
+ "weight_bits": 8,
+ "weight_scheme": "per_channel",
+ "only_weight_ops": true,
+ "components": [
+  "text_encoder",
+  "duration_predictor",
+  "vector_estimator"
+ ],
+ "files": [
+  {
+   "file": "text_encoder.onnx",
+   "weights": {
+    "file": "text_encoder.onnx",
+    "bits": 8,
+    "scheme": "per_channel",
+    "n_tensors_quantized": 50,
+    "params_quantized": 6823424,
+    "params_by_op": {
+     "Conv": 6299136,
+     "MatMul": 524288
+    }
+   },
+   "activations": {
+    "bits": 8,
+    "scheme": "per_channel",
+    "only_weight_ops": true,
+    "n_sites": 50,
+    "n_rank_fallback_per_tensor": 0,
+    "rank_fallback_tensors": [],
+    "opset": 19,
+    "covered_ops": {
+     "Conv": 42,
+     "ConvTranspose": 0,
+     "MatMul": 8,
+     "Gemm": 0
+    }
+   }
+  },
+  {
+   "file": "vector_estimator.onnx",
+   "weights": {
+    "file": "vector_estimator.onnx",
+    "bits": 8,
+    "scheme": "per_channel",
+    "n_tensors_quantized": 124,
+    "params_quantized": 63821824,
+    "params_by_op": {
+     "Conv": 58939392,
+     "MatMul": 4849664,
+     "Gemm": 32768
+    }
+   },
+   "activations": {
+    "bits": 8,
+    "scheme": "per_channel",
+    "only_weight_ops": true,
+    "n_sites": 124,
+    "n_rank_fallback_per_tensor": 0,
+    "rank_fallback_tensors": [],
+    "opset": 19,
+    "covered_ops": {
+     "Conv": 86,
+     "ConvTranspose": 0,
+     "MatMul": 36,
+     "Gemm": 2
+    }
+   }
+  },
+  {
+   "file": "duration_predictor.onnx",
+   "weights": {
+    "file": "duration_predictor.onnx",
+    "bits": 8,
+    "scheme": "per_channel",
+    "n_tensors_quantized": 33,
+    "params_quantized": 325632,
+    "params_by_op": {
+     "Conv": 300928,
+     "Gemm": 24704
+    }
+   },
+   "activations": {
+    "bits": 8,
+    "scheme": "per_channel",
+    "only_weight_ops": true,
+    "n_sites": 33,
+    "n_rank_fallback_per_tensor": 0,
+    "rank_fallback_tensors": [],
+    "opset": 19,
+    "covered_ops": {
+     "Conv": 31,
+     "ConvTranspose": 0,
+     "MatMul": 0,
+     "Gemm": 2
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "rundir": "runs/dia_en_w4_all",
+ "ref_rundir": "runs/dia_en_fp_all",
+ "n": 200,
+ "asr_model": "large-v3",
+ "asr_device": "cuda",
+ "asr_compute_type": "float16",
+ "utmos_mean": 2.4027,
+ "wer_mean": 0.4002,
+ "cer_mean": 0.4586,
+ "sim_mean": 0.6994,
+ "mcd_mean": 675.1574,
+ "eval_wall_s": 529.8
+}

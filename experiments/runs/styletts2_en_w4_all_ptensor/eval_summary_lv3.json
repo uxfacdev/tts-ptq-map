@@ -1,0 +1,14 @@
+{
+ "rundir": "runs/styletts2_en_w4_all_ptensor",
+ "ref_rundir": "runs/styletts2_en_fp_all",
+ "n": 200,
+ "asr_model": "large-v3",
+ "asr_device": "cuda",
+ "asr_compute_type": "float16",
+ "utmos_mean": 1.3462,
+ "wer_mean": 2.053,
+ "cer_mean": 3.3673,
+ "sim_mean": 0.6421,
+ "mcd_mean": 584.828,
+ "eval_wall_s": 714.3
+}

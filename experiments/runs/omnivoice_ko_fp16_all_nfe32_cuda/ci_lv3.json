@@ -1,0 +1,20 @@
+{
+  "run": "omnivoice_ko_fp16_all_nfe32_cuda",
+  "lang": "ko",
+  "n": 200,
+  "utmos": 3.826501,
+  "utmos_lo": 3.7971659875,
+  "utmos_hi": 3.8554295250000004,
+  "wer_macro": 0.1326195,
+  "wer_macro_lo": 0.10918552499999999,
+  "wer_macro_hi": 0.1581191125,
+  "cer_macro": 0.045616000000000004,
+  "cer_macro_lo": 0.031179362500000002,
+  "cer_macro_hi": 0.0631511375,
+  "sim": null,
+  "sim_lo": null,
+  "sim_hi": null,
+  "cer_corpus": 0.04190377651319193,
+  "cer_corpus_lo": 0.030033495619540274,
+  "cer_corpus_hi": 0.05536203317896621
+}

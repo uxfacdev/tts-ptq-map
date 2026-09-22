@@ -1,0 +1,14 @@
+{
+ "rundir": "runs/voxcpm_en_w4_all_ptensor",
+ "ref_rundir": "runs/voxcpm_en_fp_all",
+ "n": 200,
+ "asr_model": "large-v3",
+ "asr_device": "cuda",
+ "asr_compute_type": "float16",
+ "utmos_mean": 1.3462,
+ "wer_mean": 0.9929,
+ "cer_mean": 0.8899,
+ "sim_mean": 0.475,
+ "mcd_mean": 593.3482,
+ "eval_wall_s": 340.0
+}

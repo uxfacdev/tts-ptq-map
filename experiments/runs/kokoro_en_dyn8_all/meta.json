@@ -1,0 +1,23 @@
+{
+ "config": {
+  "model": "kokoro-82m",
+  "runner": "run_kokoro",
+  "lang": "en",
+  "voice": "af_heart",
+  "quant": "dyn8",
+  "scheme": null,
+  "scope": "all",
+  "device": "cpu",
+  "sample_rate": 24000,
+  "load_s": 2.01
+ },
+ "summary": {
+  "n_utts": 200,
+  "total_gen_s": 96.36,
+  "total_audio_s": 1420.78,
+  "rtf_overall": 0.0678,
+  "peak_rss_mb": 2946.4,
+  "platform": "macOS-26.4.1-arm64-arm-64bit",
+  "machine": "arm64"
+ }
+}

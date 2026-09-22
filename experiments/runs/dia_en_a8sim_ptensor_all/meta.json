@@ -1,0 +1,84 @@
+{
+ "config": {
+  "act_report": {
+   "mode": "torch_act_fakequant",
+   "act_bits": 8,
+   "act_scheme": "per_tensor",
+   "n_sites": 48,
+   "per_root": {
+    "model": {
+     "mode": "torch_act_fakequant",
+     "act_bits": 8,
+     "act_scheme": "per_tensor",
+     "n_sites": 0,
+     "n_skipped": 0,
+     "sites_by_type": {},
+     "lstm_modules_not_hooked": 0,
+     "hooked_modules_head": []
+    },
+    "dac": {
+     "mode": "torch_act_fakequant",
+     "act_bits": 8,
+     "act_scheme": "per_tensor",
+     "n_sites": 48,
+     "n_skipped": 30,
+     "sites_by_type": {
+      "Conv1d": 44,
+      "ConvTranspose1d": 4
+     },
+     "lstm_modules_not_hooked": 0,
+     "hooked_modules_head": [
+      "quantizer.quantizers.0.in_proj",
+      "quantizer.quantizers.0.out_proj",
+      "quantizer.quantizers.1.in_proj",
+      "quantizer.quantizers.1.out_proj",
+      "quantizer.quantizers.2.in_proj",
+      "quantizer.quantizers.2.out_proj",
+      "quantizer.quantizers.3.in_proj",
+      "quantizer.quantizers.3.out_proj",
+      "quantizer.quantizers.4.in_proj",
+      "quantizer.quantizers.4.out_proj",
+      "quantizer.quantizers.5.in_proj",
+      "quantizer.quantizers.5.out_proj",
+      "quantizer.quantizers.6.in_proj",
+      "quantizer.quantizers.6.out_proj",
+      "quantizer.quantizers.7.in_proj",
+      "quantizer.quantizers.7.out_proj",
+      "quantizer.quantizers.8.in_proj",
+      "quantizer.quantizers.8.out_proj",
+      "decoder.model.0",
+      "decoder.model.1.block.1"
+     ]
+    }
+   }
+  },
+  "model": "dia-1.6b-0626",
+  "model_id": "nari-labs/Dia-1.6B-0626",
+  "runner": "run_dia",
+  "lang": "en",
+  "quant": "none",
+  "scheme": "per_channel",
+  "scope": "all",
+  "device": "cuda",
+  "dtype": "float16",
+  "sample_rate": 44100,
+  "cfg_scale": 3.0,
+  "temperature": 1.2,
+  "max_tokens": 1500,
+  "audio_prompt": null,
+  "prompt_text": null,
+  "compile": true,
+  "load_s": 5.42,
+  "seed_base": 88000,
+  "quant_report": null
+ },
+ "summary": {
+  "n_utts": 200,
+  "total_gen_s": 1022.68,
+  "total_audio_s": 2361.92,
+  "rtf_overall": 0.433,
+  "peak_rss_mb": 9937.8,
+  "platform": "Linux-6.8.0-100-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64"
+ }
+}

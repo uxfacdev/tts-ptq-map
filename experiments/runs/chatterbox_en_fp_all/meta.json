@@ -1,0 +1,37 @@
+{
+ "config": {
+  "model": "chatterbox",
+  "model_id": "ResembleAI/chatterbox",
+  "runner": "run_chatterbox",
+  "lang": "en",
+  "quant": "none",
+  "scheme": "per_channel",
+  "scope": "all",
+  "device": "cuda",
+  "dtype": "float32",
+  "sample_rate": 24000,
+  "temperature": 0.8,
+  "cfg_weight": 0.5,
+  "max_new_tokens": 1000,
+  "load_s": 27.15,
+  "seed_base": 99000,
+  "component_params": {
+   "t3": 532405248,
+   "s3gen.flow": 112549360,
+   "s3gen.mel2wav": 20821295
+  },
+  "watermark": false,
+  "torchao_report": null,
+  "compile": "none",
+  "quant_report": null
+ },
+ "summary": {
+  "n_utts": 200,
+  "total_gen_s": 501.57,
+  "total_audio_s": 1059.64,
+  "rtf_overall": 0.4733,
+  "peak_rss_mb": 5429.2,
+  "platform": "Linux-6.8.0-100-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64"
+ }
+}

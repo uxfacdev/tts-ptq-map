@@ -1,0 +1,74 @@
+{
+ "config": {
+  "act_report": {
+   "mode": "torch_act_fakequant",
+   "act_bits": 8,
+   "act_scheme": "per_tensor",
+   "n_sites": 209,
+   "per_root": {
+    "model": {
+     "mode": "torch_act_fakequant",
+     "act_bits": 8,
+     "act_scheme": "per_tensor",
+     "n_sites": 209,
+     "n_skipped": 63,
+     "sites_by_type": {
+      "Linear": 190,
+      "ConvTranspose1d": 5,
+      "Conv1d": 14
+     },
+     "lstm_modules_not_hooked": 0,
+     "hooked_modules_head": [
+      "lm_head",
+      "backbone_model.layers.0.self_attn.q_proj",
+      "backbone_model.layers.0.self_attn.k_proj",
+      "backbone_model.layers.0.self_attn.v_proj",
+      "backbone_model.layers.0.self_attn.o_proj",
+      "backbone_model.layers.0.mlp.gate_proj",
+      "backbone_model.layers.0.mlp.up_proj",
+      "backbone_model.layers.0.mlp.down_proj",
+      "backbone_model.layers.1.self_attn.q_proj",
+      "backbone_model.layers.1.self_attn.k_proj",
+      "backbone_model.layers.1.self_attn.v_proj",
+      "backbone_model.layers.1.self_attn.o_proj",
+      "backbone_model.layers.1.mlp.gate_proj",
+      "backbone_model.layers.1.mlp.up_proj",
+      "backbone_model.layers.1.mlp.down_proj",
+      "backbone_model.layers.2.self_attn.q_proj",
+      "backbone_model.layers.2.self_attn.k_proj",
+      "backbone_model.layers.2.self_attn.v_proj",
+      "backbone_model.layers.2.self_attn.o_proj",
+      "backbone_model.layers.2.mlp.gate_proj"
+     ]
+    }
+   }
+  },
+  "model": "csm-1b",
+  "model_id": "sesame/csm-1b",
+  "runner": "run_csm",
+  "lang": "en",
+  "quant": "none",
+  "scheme": "per_channel",
+  "scope": "all",
+  "device": "cuda",
+  "dtype": "bfloat16",
+  "sample_rate": 24000,
+  "max_new_tokens": 1024,
+  "load_s": 6.7,
+  "seed_base": 88000,
+  "n_peak_scaled": 63,
+  "peak_scale_target": 0.95,
+  "torchao_report": null,
+  "compile": "none",
+  "quant_report": null
+ },
+ "summary": {
+  "n_utts": 200,
+  "total_gen_s": 8396.66,
+  "total_audio_s": 3424.18,
+  "rtf_overall": 2.4522,
+  "peak_rss_mb": 11495.0,
+  "platform": "Linux-6.8.0-100-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64"
+ }
+}

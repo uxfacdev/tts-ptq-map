@@ -1,0 +1,47 @@
+{
+ "config": {
+  "model": "kyutai-tts-1.6b-en_fr",
+  "model_id": "kyutai/tts-1.6b-en_fr",
+  "runner": "run_kyutai",
+  "lang": "en",
+  "quant": "w4",
+  "scheme": "group:32",
+  "scope": "depformer",
+  "device": "cuda",
+  "sample_rate": 24000,
+  "voice": "expresso/ex03-ex01_happy_001_channel1_334s.wav",
+  "cfg_coef": 2.0,
+  "temp": 0.6,
+  "load_s": 5.31,
+  "seed_base": 88000,
+  "quant_report": {
+   "scope": "depformer",
+   "bits": 4,
+   "scheme": "group:32",
+   "n_modules_quantized": 221,
+   "quant_params": 488898560,
+   "n_weight_norm_stripped": 0,
+   "per_root": {
+    "lm": {
+     "bits": 4,
+     "scheme": "group:32",
+     "n_modules_quantized": 221,
+     "n_modules_skipped": 134,
+     "n_weight_norm_stripped": 0,
+     "quant_params": 488898560,
+     "total_quantizable_params": 1676574720,
+     "quant_fraction": 0.2916
+    }
+   }
+  }
+ },
+ "summary": {
+  "n_utts": 200,
+  "total_gen_s": 718.76,
+  "total_audio_s": 1476.08,
+  "rtf_overall": 0.4869,
+  "peak_rss_mb": 4785.3,
+  "platform": "Linux-6.8.0-100-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64"
+ }
+}

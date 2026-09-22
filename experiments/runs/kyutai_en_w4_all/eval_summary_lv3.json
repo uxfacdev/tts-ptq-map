@@ -1,0 +1,14 @@
+{
+ "rundir": "runs/kyutai_en_w4_all",
+ "ref_rundir": "runs/kyutai_en_fp_all",
+ "n": 200,
+ "asr_model": "large-v3",
+ "asr_device": "cuda",
+ "asr_compute_type": "float16",
+ "utmos_mean": 1.2697,
+ "wer_mean": 1.1142,
+ "cer_mean": 0.9195,
+ "sim_mean": 0.6232,
+ "mcd_mean": 602.9972,
+ "eval_wall_s": 330.4
+}

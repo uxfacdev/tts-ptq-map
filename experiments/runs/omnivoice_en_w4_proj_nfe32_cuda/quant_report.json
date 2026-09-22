@@ -1,0 +1,14 @@
+{
+ "bits": 4,
+ "scheme": "per_channel",
+ "n_modules_quantized": 1,
+ "n_modules_skipped": 393,
+ "quant_params": 8396800,
+ "total_quantizable_params": 648955552,
+ "quant_fraction": 0.0129,
+ "lm_prefix": "llm",
+ "quantized_modules": [
+  "audio_heads"
+ ],
+ "n_quantized_total": 1
+}

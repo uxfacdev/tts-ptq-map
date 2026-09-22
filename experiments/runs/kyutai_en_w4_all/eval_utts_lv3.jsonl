@@ -1,0 +1,200 @@
+{"id": "s000", "lang": "en", "utmos": 1.2707, "asr_hyp": "I mean, it's nasty.", "wer": 1.0, "cer": 0.8507, "sim_vs_ref": 0.6001, "mcd_vs_ref": 647.851}
+{"id": "s001", "lang": "en", "utmos": 1.2692, "asr_hyp": "We'll be right back.", "wer": 1.0, "cer": 0.9011, "sim_vs_ref": 0.507, "mcd_vs_ref": 577.789}
+{"id": "s002", "lang": "en", "utmos": 1.2393, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.807, "sim_vs_ref": 0.6966, "mcd_vs_ref": 538.056}
+{"id": "s003", "lang": "en", "utmos": 1.3065, "asr_hyp": "Thank you.", "wer": 1.0, "cer": 0.9364, "sim_vs_ref": 0.6912, "mcd_vs_ref": 511.261}
+{"id": "s004", "lang": "en", "utmos": 1.2667, "asr_hyp": "Thank you.", "wer": 1.0, "cer": 0.9091, "sim_vs_ref": 0.536, "mcd_vs_ref": 592.878}
+{"id": "s005", "lang": "en", "utmos": 1.3761, "asr_hyp": "I don't know what you're saying.", "wer": 1.0, "cer": 0.8533, "sim_vs_ref": 0.6997, "mcd_vs_ref": 695.697}
+{"id": "s006", "lang": "en", "utmos": 1.2973, "asr_hyp": "I'll see you next time.", "wer": 1.0, "cer": 0.8889, "sim_vs_ref": 0.5754, "mcd_vs_ref": 615.589}
+{"id": "s007", "lang": "en", "utmos": 1.2552, "asr_hyp": "Thank you very much.", "wer": 1.0, "cer": 0.8816, "sim_vs_ref": 0.71, "mcd_vs_ref": 582.085}
+{"id": "s008", "lang": "en", "utmos": 1.2817, "asr_hyp": "Thank you for watching.", "wer": 0.96, "cer": 0.8938, "sim_vs_ref": 0.6575, "mcd_vs_ref": 645.146}
+{"id": "s009", "lang": "en", "utmos": 1.2977, "asr_hyp": "Thank you for watching.", "wer": 0.9615, "cer": 0.8818, "sim_vs_ref": 0.7056, "mcd_vs_ref": 533.02}
+{"id": "s010", "lang": "en", "utmos": 1.2373, "asr_hyp": "Thank you, sir.", "wer": 1.0, "cer": 0.9375, "sim_vs_ref": 0.6398, "mcd_vs_ref": 587.332}
+{"id": "s011", "lang": "en", "utmos": 1.2626, "asr_hyp": "Thank you.", "wer": 1.0, "cer": 0.9136, "sim_vs_ref": 0.635, "mcd_vs_ref": 594.444}
+{"id": "s012", "lang": "en", "utmos": 1.2933, "asr_hyp": "We'll see you next time.", "wer": 1.0, "cer": 0.8778, "sim_vs_ref": 0.5925, "mcd_vs_ref": 650.186}
+{"id": "s013", "lang": "en", "utmos": 1.2876, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8721, "sim_vs_ref": 0.7106, "mcd_vs_ref": 569.821}
+{"id": "s014", "lang": "en", "utmos": 1.2447, "asr_hyp": "", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.7074, "mcd_vs_ref": 649.862}
+{"id": "s015", "lang": "en", "utmos": 1.2395, "asr_hyp": "We'll see you after.", "wer": 1.0, "cer": 0.875, "sim_vs_ref": 0.7661, "mcd_vs_ref": 619.274}
+{"id": "s016", "lang": "en", "utmos": 1.2384, "asr_hyp": "Thank you.", "wer": 1.0, "cer": 0.9167, "sim_vs_ref": 0.6102, "mcd_vs_ref": 662.086}
+{"id": "s017", "lang": "en", "utmos": 1.257, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8627, "sim_vs_ref": 0.7841, "mcd_vs_ref": 672.243}
+{"id": "s018", "lang": "en", "utmos": 1.2936, "asr_hyp": "", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.6097, "mcd_vs_ref": 562.929}
+{"id": "s019", "lang": "en", "utmos": 1.2886, "asr_hyp": "I don't know what you're talking about.", "wer": 1.0, "cer": 0.8265, "sim_vs_ref": 0.7594, "mcd_vs_ref": 557.939}
+{"id": "s020", "lang": "en", "utmos": 1.3379, "asr_hyp": "Thank you for watching!", "wer": 1.0, "cer": 0.8673, "sim_vs_ref": 0.6357, "mcd_vs_ref": 613.399}
+{"id": "s021", "lang": "en", "utmos": 1.261, "asr_hyp": "I don't know what I'm talking about here. I don't know what I'm talking about here.", "wer": 1.0526, "cer": 0.8, "sim_vs_ref": 0.7582, "mcd_vs_ref": 598.595}
+{"id": "s022", "lang": "en", "utmos": 1.236, "asr_hyp": "We'll be right back.", "wer": 1.0, "cer": 0.878, "sim_vs_ref": 0.8028, "mcd_vs_ref": 588.891}
+{"id": "s023", "lang": "en", "utmos": 1.2751, "asr_hyp": "We will see you next time.", "wer": 1.0, "cer": 0.8636, "sim_vs_ref": 0.6624, "mcd_vs_ref": 563.926}
+{"id": "s024", "lang": "en", "utmos": 1.2746, "asr_hyp": "", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.6867, "mcd_vs_ref": 650.834}
+{"id": "s025", "lang": "en", "utmos": 1.3037, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8736, "sim_vs_ref": 0.5316, "mcd_vs_ref": 549.48}
+{"id": "s026", "lang": "en", "utmos": 1.2617, "asr_hyp": "We'll be right back.", "wer": 1.0, "cer": 0.8, "sim_vs_ref": 0.7814, "mcd_vs_ref": 538.817}
+{"id": "s027", "lang": "en", "utmos": 1.2611, "asr_hyp": "This is a topic that's not subject to a tour, but it's not subject to a tour.", "wer": 1.3571, "cer": 0.8125, "sim_vs_ref": 0.562, "mcd_vs_ref": 632.145}
+{"id": "s028", "lang": "en", "utmos": 1.2558, "asr_hyp": "Thanks for watching!", "wer": 1.0, "cer": 0.859, "sim_vs_ref": 0.6416, "mcd_vs_ref": 584.145}
+{"id": "s029", "lang": "en", "utmos": 1.2562, "asr_hyp": "And I don't know what you're talking about.", "wer": 0.9474, "cer": 0.7935, "sim_vs_ref": 0.7849, "mcd_vs_ref": 545.955}
+{"id": "s030", "lang": "en", "utmos": 1.2627, "asr_hyp": "Thank you for listening. It's our guest. Thank you for listening. It's our guest.", "wer": 1.0, "cer": 0.7327, "sim_vs_ref": 0.5063, "mcd_vs_ref": 616.044}
+{"id": "s031", "lang": "en", "utmos": 1.2863, "asr_hyp": "We'll be right back.", "wer": 1.0, "cer": 0.9224, "sim_vs_ref": 0.593, "mcd_vs_ref": 600.073}
+{"id": "s032", "lang": "en", "utmos": 1.2391, "asr_hyp": "I'll see you next time.", "wer": 1.0, "cer": 0.8548, "sim_vs_ref": 0.5792, "mcd_vs_ref": 596.891}
+{"id": "s033", "lang": "en", "utmos": 1.2421, "asr_hyp": "Thanks for watching.", "wer": 0.9545, "cer": 0.8932, "sim_vs_ref": 0.5951, "mcd_vs_ref": 569.438}
+{"id": "s034", "lang": "en", "utmos": 1.2454, "asr_hyp": "So, good luck in the next one, ladies and gentlemen, and we'll see you in the next one.", "wer": 0.9583, "cer": 0.7736, "sim_vs_ref": 0.5637, "mcd_vs_ref": 715.734}
+{"id": "s035", "lang": "en", "utmos": 1.2524, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8525, "sim_vs_ref": 0.7382, "mcd_vs_ref": 621.311}
+{"id": "s036", "lang": "en", "utmos": 1.2404, "asr_hyp": "Thank you for watching, and I'll see you in the next video.", "wer": 1.1818, "cer": 0.8305, "sim_vs_ref": 0.5982, "mcd_vs_ref": 613.586}
+{"id": "s037", "lang": "en", "utmos": 1.2679, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8812, "sim_vs_ref": 0.7729, "mcd_vs_ref": 615.848}
+{"id": "s038", "lang": "en", "utmos": 1.2376, "asr_hyp": "We'll be right back.", "wer": 1.0, "cer": 0.8095, "sim_vs_ref": 0.4305, "mcd_vs_ref": 600.111}
+{"id": "s039", "lang": "en", "utmos": 1.2286, "asr_hyp": "Thank you for watching this video, and I'll see you in the next one.", "wer": 1.1538, "cer": 0.8448, "sim_vs_ref": 0.656, "mcd_vs_ref": 676.375}
+{"id": "s040", "lang": "en", "utmos": 1.2723, "asr_hyp": "Thank you for watching, and I'll see you in the next video.", "wer": 0.9048, "cer": 0.7475, "sim_vs_ref": 0.5585, "mcd_vs_ref": 603.14}
+{"id": "s041", "lang": "en", "utmos": 1.2871, "asr_hyp": "", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.6331, "mcd_vs_ref": 673.014}
+{"id": "s042", "lang": "en", "utmos": 1.2486, "asr_hyp": "That's right.", "wer": 1.0, "cer": 0.8966, "sim_vs_ref": 0.6936, "mcd_vs_ref": 559.047}
+{"id": "s043", "lang": "en", "utmos": 1.2399, "asr_hyp": "We'll be right back.", "wer": 1.0, "cer": 0.901, "sim_vs_ref": 0.7094, "mcd_vs_ref": 624.283}
+{"id": "s044", "lang": "en", "utmos": 1.2995, "asr_hyp": "", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.5686, "mcd_vs_ref": 589.468}
+{"id": "s045", "lang": "en", "utmos": 1.2991, "asr_hyp": "", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.5299, "mcd_vs_ref": 625.047}
+{"id": "s046", "lang": "en", "utmos": 1.2509, "asr_hyp": "Thank you for listening to this episode of the Game Grumps Podcast.", "wer": 0.9524, "cer": 0.7654, "sim_vs_ref": 0.5637, "mcd_vs_ref": 608.613}
+{"id": "s047", "lang": "en", "utmos": 1.252, "asr_hyp": "We'll be right back.", "wer": 1.0, "cer": 0.8608, "sim_vs_ref": 0.6485, "mcd_vs_ref": 581.08}
+{"id": "s048", "lang": "en", "utmos": 1.2761, "asr_hyp": "Thank you for listening to this podcast. We'll see you next time.", "wer": 1.0, "cer": 0.7745, "sim_vs_ref": 0.8396, "mcd_vs_ref": 617.734}
+{"id": "s049", "lang": "en", "utmos": 1.2505, "asr_hyp": "", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.6029, "mcd_vs_ref": 616.196}
+{"id": "s050", "lang": "en", "utmos": 1.2804, "asr_hyp": "We'll see you next time.", "wer": 1.0, "cer": 0.8803, "sim_vs_ref": 0.6792, "mcd_vs_ref": 609.016}
+{"id": "s051", "lang": "en", "utmos": 1.2988, "asr_hyp": "Thank you for watching, and I'll see you next time.", "wer": 1.0, "cer": 0.8173, "sim_vs_ref": 0.5379, "mcd_vs_ref": 621.889}
+{"id": "s052", "lang": "en", "utmos": 1.2521, "asr_hyp": "I don't know why I'm saying this, but if you heard me say it, I don't know why I'm saying this, but if you heard me say it, I don't know why I'm saying this, but if you heard me say it, I don't know why I'm saying this, but if you heard me say it, I don't know why I'm saying this, but if you heard me say it, I don't know why I'm saying this, but if you heard me say it, I don't know why I'm saying this, but if you heard me say it, I don't know why I'm saying this, but if you heard me say it, I don't know why I'm saying this, but if you heard me say it, I don't know why I'm saying this, but if you heard me say it, I don't know why I'm saying this, but if you heard me say it, I don't know why I'm saying this, but if you heard me say it, I don't know why I'm", "wer": 7.875, "cer": 5.3956, "sim_vs_ref": 0.5743, "mcd_vs_ref": 583.419}
+{"id": "s053", "lang": "en", "utmos": 1.2559, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8667, "sim_vs_ref": 0.6639, "mcd_vs_ref": 609.924}
+{"id": "s054", "lang": "en", "utmos": 1.315, "asr_hyp": "I don't know what I'm saying.", "wer": 0.9286, "cer": 0.814, "sim_vs_ref": 0.6456, "mcd_vs_ref": 593.001}
+{"id": "s055", "lang": "en", "utmos": 1.231, "asr_hyp": "Thank you.", "wer": 1.0, "cer": 0.9221, "sim_vs_ref": 0.5717, "mcd_vs_ref": 606.719}
+{"id": "s056", "lang": "en", "utmos": 1.2399, "asr_hyp": "We'll see you next time.", "wer": 1.0, "cer": 0.8533, "sim_vs_ref": 0.4525, "mcd_vs_ref": 555.611}
+{"id": "s057", "lang": "en", "utmos": 1.2824, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8762, "sim_vs_ref": 0.6525, "mcd_vs_ref": 612.99}
+{"id": "s058", "lang": "en", "utmos": 1.2825, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8807, "sim_vs_ref": 0.6477, "mcd_vs_ref": 556.355}
+{"id": "s059", "lang": "en", "utmos": 1.232, "asr_hyp": "So I'm going to start off with this one. So I'm going to start off with this one.", "wer": 2.2222, "cer": 1.6786, "sim_vs_ref": 0.7244, "mcd_vs_ref": 634.829}
+{"id": "s060", "lang": "en", "utmos": 1.2382, "asr_hyp": "I don't think so.", "wer": 1.0, "cer": 0.881, "sim_vs_ref": 0.5913, "mcd_vs_ref": 604.665}
+{"id": "s061", "lang": "en", "utmos": 1.2357, "asr_hyp": "We'll be right back.", "wer": 1.0, "cer": 0.8293, "sim_vs_ref": 0.668, "mcd_vs_ref": 616.406}
+{"id": "s062", "lang": "en", "utmos": 1.2796, "asr_hyp": "I don't know what's going on here.", "wer": 1.0, "cer": 0.7674, "sim_vs_ref": 0.4293, "mcd_vs_ref": 617.069}
+{"id": "s063", "lang": "en", "utmos": 1.3142, "asr_hyp": "", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.6186, "mcd_vs_ref": 540.294}
+{"id": "s064", "lang": "en", "utmos": 1.3184, "asr_hyp": "Thanks for watching!", "wer": 1.0, "cer": 0.8642, "sim_vs_ref": 0.4698, "mcd_vs_ref": 625.96}
+{"id": "s065", "lang": "en", "utmos": 1.2388, "asr_hyp": "You have to make sure you have the most effort in your activities to get the best out of your day. And if you can't make it, you have to make sure that it's going to be a success.", "wer": 1.8571, "cer": 1.2235, "sim_vs_ref": 0.7013, "mcd_vs_ref": 605.374}
+{"id": "s066", "lang": "en", "utmos": 1.2591, "asr_hyp": "Thank you for watching.", "wer": 0.9375, "cer": 0.8333, "sim_vs_ref": 0.5193, "mcd_vs_ref": 552.971}
+{"id": "s067", "lang": "en", "utmos": 1.2553, "asr_hyp": "I don't know what you're saying. I don't know what you're saying. I don't know what you're saying. I don't know what you're saying. I don't know what you're saying. I don't know what you're saying.", "wer": 2.4, "cer": 1.3333, "sim_vs_ref": 0.7038, "mcd_vs_ref": 576.584}
+{"id": "s068", "lang": "en", "utmos": 1.2447, "asr_hyp": "It's like, you know, it's like, it's like, it's like, it's like, it's like, it's like,", "wer": 1.4, "cer": 0.8833, "sim_vs_ref": 0.5724, "mcd_vs_ref": 612.201}
+{"id": "s069", "lang": "en", "utmos": 1.2594, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8462, "sim_vs_ref": 0.708, "mcd_vs_ref": 683.97}
+{"id": "s070", "lang": "en", "utmos": 1.3137, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8615, "sim_vs_ref": 0.4914, "mcd_vs_ref": 580.092}
+{"id": "s071", "lang": "en", "utmos": 1.2885, "asr_hyp": "", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.7588, "mcd_vs_ref": 639.35}
+{"id": "s072", "lang": "en", "utmos": 1.278, "asr_hyp": "Let's go, let's go.", "wer": 1.0, "cer": 0.88, "sim_vs_ref": 0.4452, "mcd_vs_ref": 591.128}
+{"id": "s073", "lang": "en", "utmos": 1.245, "asr_hyp": "We'll be right back.", "wer": 1.0, "cer": 0.8714, "sim_vs_ref": 0.6697, "mcd_vs_ref": 645.459}
+{"id": "s074", "lang": "en", "utmos": 1.2403, "asr_hyp": "Thank you.", "wer": 1.0, "cer": 0.898, "sim_vs_ref": 0.71, "mcd_vs_ref": 572.952}
+{"id": "s075", "lang": "en", "utmos": 1.2417, "asr_hyp": "Thank you for listening, and I'll see you next time.", "wer": 1.0, "cer": 0.8, "sim_vs_ref": 0.5029, "mcd_vs_ref": 635.036}
+{"id": "s076", "lang": "en", "utmos": 1.2897, "asr_hyp": "Thanks for watching!", "wer": 1.0, "cer": 0.8932, "sim_vs_ref": 0.5799, "mcd_vs_ref": 601.369}
+{"id": "s077", "lang": "en", "utmos": 1.2866, "asr_hyp": "We'll be right back.", "wer": 0.9231, "cer": 0.8511, "sim_vs_ref": 0.5884, "mcd_vs_ref": 631.769}
+{"id": "s078", "lang": "en", "utmos": 1.2786, "asr_hyp": "Thanks for watching!", "wer": 1.0, "cer": 0.8646, "sim_vs_ref": 0.6096, "mcd_vs_ref": 552.237}
+{"id": "s079", "lang": "en", "utmos": 1.2784, "asr_hyp": "Thank you for watching.", "wer": 0.9286, "cer": 0.8312, "sim_vs_ref": 0.6201, "mcd_vs_ref": 551.746}
+{"id": "s080", "lang": "en", "utmos": 1.2994, "asr_hyp": "", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.5286, "mcd_vs_ref": 567.557}
+{"id": "s081", "lang": "en", "utmos": 1.2975, "asr_hyp": "Thank you for watching, and I'll see you in the next one.", "wer": 0.96, "cer": 0.7558, "sim_vs_ref": 0.8114, "mcd_vs_ref": 555.973}
+{"id": "s082", "lang": "en", "utmos": 1.265, "asr_hyp": "No, don't be mad at me, I'm still pissed, and I don't want to be in a relationship with this poor, ugly, stupid, stupid, stupid, stupid, stupid, stupid...", "wer": 1.7222, "cer": 1.2, "sim_vs_ref": 0.6807, "mcd_vs_ref": 666.856}
+{"id": "s083", "lang": "en", "utmos": 1.2909, "asr_hyp": "I don't know what you're talking about.", "wer": 1.0, "cer": 0.8108, "sim_vs_ref": 0.5549, "mcd_vs_ref": 656.192}
+{"id": "s084", "lang": "en", "utmos": 1.2733, "asr_hyp": "We'll be right back.", "wer": 0.9565, "cer": 0.8972, "sim_vs_ref": 0.6415, "mcd_vs_ref": 600.112}
+{"id": "s085", "lang": "en", "utmos": 1.2536, "asr_hyp": "Thank you for listening to this episode of U.S.A. U.S.A. U.S.A.", "wer": 0.9524, "cer": 0.7451, "sim_vs_ref": 0.6333, "mcd_vs_ref": 606.935}
+{"id": "s086", "lang": "en", "utmos": 1.2702, "asr_hyp": "Thank you for watching, and I'll see you in the next video.", "wer": 1.0, "cer": 0.8068, "sim_vs_ref": 0.5803, "mcd_vs_ref": 566.248}
+{"id": "s087", "lang": "en", "utmos": 1.2756, "asr_hyp": "First of all, I would like to thank you for watching this video.", "wer": 1.0, "cer": 0.7654, "sim_vs_ref": 0.6216, "mcd_vs_ref": 636.454}
+{"id": "s088", "lang": "en", "utmos": 1.2805, "asr_hyp": "We'll talk to you next time.", "wer": 1.0, "cer": 0.8506, "sim_vs_ref": 0.4879, "mcd_vs_ref": 572.858}
+{"id": "s089", "lang": "en", "utmos": 1.2313, "asr_hyp": "We've got the plan. We've got your back. We've got your back. We've got your back. We've got your back.", "wer": 1.0455, "cer": 0.8353, "sim_vs_ref": 0.7644, "mcd_vs_ref": 639.68}
+{"id": "s090", "lang": "en", "utmos": 1.2504, "asr_hyp": "Yeah, there's a lot to be said about this thing. It's a little bit of a skill guide, and it's a little bit more interesting. I really like this stuff. It's a little bit of a skill guide. I just love this.", "wer": 2.625, "cer": 1.2043, "sim_vs_ref": 0.7852, "mcd_vs_ref": 611.468}
+{"id": "s091", "lang": "en", "utmos": 1.263, "asr_hyp": "Thank you for watching, and we'll see you next time.", "wer": 0.9545, "cer": 0.7755, "sim_vs_ref": 0.7418, "mcd_vs_ref": 608.092}
+{"id": "s092", "lang": "en", "utmos": 1.2582, "asr_hyp": "", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.5046, "mcd_vs_ref": 542.647}
+{"id": "s093", "lang": "en", "utmos": 1.3062, "asr_hyp": "Thank you.", "wer": 1.0, "cer": 0.9434, "sim_vs_ref": 0.566, "mcd_vs_ref": 620.317}
+{"id": "s094", "lang": "en", "utmos": 1.255, "asr_hyp": "We'll be right back.", "wer": 1.0, "cer": 0.9024, "sim_vs_ref": 0.5923, "mcd_vs_ref": 604.584}
+{"id": "s095", "lang": "en", "utmos": 1.2662, "asr_hyp": "I'm going to put the green light on. I'm going to put the green light on. I'm going to put the green light on.", "wer": 1.7333, "cer": 0.8193, "sim_vs_ref": 0.4979, "mcd_vs_ref": 636.507}
+{"id": "s096", "lang": "en", "utmos": 1.2516, "asr_hyp": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30.", "wer": 1.4286, "cer": 0.9694, "sim_vs_ref": 0.757, "mcd_vs_ref": 602.546}
+{"id": "s097", "lang": "en", "utmos": 1.2521, "asr_hyp": "Oh my god, I can't see.", "wer": 1.0, "cer": 0.8854, "sim_vs_ref": 0.6127, "mcd_vs_ref": 619.438}
+{"id": "s098", "lang": "en", "utmos": 1.296, "asr_hyp": "We'll see you next time.", "wer": 1.0, "cer": 0.8649, "sim_vs_ref": 0.7687, "mcd_vs_ref": 562.546}
+{"id": "s099", "lang": "en", "utmos": 1.2954, "asr_hyp": "We'll see you next time.", "wer": 1.0, "cer": 0.866, "sim_vs_ref": 0.5368, "mcd_vs_ref": 572.496}
+{"id": "s100", "lang": "en", "utmos": 1.3084, "asr_hyp": "Thanks for watching!", "wer": 1.0, "cer": 0.875, "sim_vs_ref": 0.5246, "mcd_vs_ref": 564.594}
+{"id": "s101", "lang": "en", "utmos": 1.2696, "asr_hyp": "Bye.", "wer": 1.0, "cer": 0.971, "sim_vs_ref": 0.6856, "mcd_vs_ref": 610.163}
+{"id": "s102", "lang": "en", "utmos": 1.2531, "asr_hyp": "Thank you for listening.", "wer": 1.0, "cer": 0.8732, "sim_vs_ref": 0.6338, "mcd_vs_ref": 597.519}
+{"id": "s103", "lang": "en", "utmos": 1.2694, "asr_hyp": "experience.", "wer": 1.0, "cer": 0.9216, "sim_vs_ref": 0.5666, "mcd_vs_ref": 684.236}
+{"id": "s104", "lang": "en", "utmos": 1.2726, "asr_hyp": "Thank you.", "wer": 1.0, "cer": 0.9221, "sim_vs_ref": 0.7132, "mcd_vs_ref": 591.482}
+{"id": "s105", "lang": "en", "utmos": 1.2834, "asr_hyp": "We'll be right back.", "wer": 0.95, "cer": 0.9057, "sim_vs_ref": 0.5585, "mcd_vs_ref": 593.37}
+{"id": "s106", "lang": "en", "utmos": 1.2794, "asr_hyp": "See you next time.", "wer": 1.0, "cer": 0.8636, "sim_vs_ref": 0.4799, "mcd_vs_ref": 551.162}
+{"id": "s107", "lang": "en", "utmos": 1.2948, "asr_hyp": "it", "wer": 1.0, "cer": 0.9787, "sim_vs_ref": 0.5084, "mcd_vs_ref": 626.783}
+{"id": "s108", "lang": "en", "utmos": 1.2529, "asr_hyp": "Subtitles by the Amara.org community", "wer": 0.9444, "cer": 0.8022, "sim_vs_ref": 0.5105, "mcd_vs_ref": 660.009}
+{"id": "s109", "lang": "en", "utmos": 1.2588, "asr_hyp": "Thank you.", "wer": 1.0, "cer": 0.9265, "sim_vs_ref": 0.7044, "mcd_vs_ref": 606.513}
+{"id": "s110", "lang": "en", "utmos": 1.2457, "asr_hyp": "Thanks for watching!", "wer": 1.0, "cer": 0.8962, "sim_vs_ref": 0.6729, "mcd_vs_ref": 617.436}
+{"id": "s111", "lang": "en", "utmos": 1.2698, "asr_hyp": "Thank you for watching.", "wer": 0.9412, "cer": 0.8737, "sim_vs_ref": 0.6987, "mcd_vs_ref": 628.776}
+{"id": "s112", "lang": "en", "utmos": 1.2825, "asr_hyp": "We'll see you next time.", "wer": 1.0, "cer": 0.8673, "sim_vs_ref": 0.5368, "mcd_vs_ref": 587.814}
+{"id": "s113", "lang": "en", "utmos": 1.2987, "asr_hyp": "Thank you.", "wer": 1.0, "cer": 0.9375, "sim_vs_ref": 0.5547, "mcd_vs_ref": 618.645}
+{"id": "s114", "lang": "en", "utmos": 1.313, "asr_hyp": "", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.5566, "mcd_vs_ref": 657.109}
+{"id": "s115", "lang": "en", "utmos": 1.2477, "asr_hyp": "That's basically a mixture of two or more metals. Don't forget that there are many other than sounds. I'm going to get a table.", "wer": 0.5, "cer": 0.3298, "sim_vs_ref": 0.6722, "mcd_vs_ref": 717.114}
+{"id": "s116", "lang": "en", "utmos": 1.2319, "asr_hyp": "Thank you so much for watching, and I'll see you in the next one.", "wer": 1.0, "cer": 0.7692, "sim_vs_ref": 0.7704, "mcd_vs_ref": 637.81}
+{"id": "s117", "lang": "en", "utmos": 1.299, "asr_hyp": "Thank you very much for listening, and I'll see you next time.", "wer": 1.0, "cer": 0.8022, "sim_vs_ref": 0.523, "mcd_vs_ref": 522.941}
+{"id": "s118", "lang": "en", "utmos": 1.247, "asr_hyp": "Thank you very much.", "wer": 1.0, "cer": 0.8462, "sim_vs_ref": 0.6111, "mcd_vs_ref": 566.246}
+{"id": "s119", "lang": "en", "utmos": 1.2523, "asr_hyp": "Thank you.", "wer": 1.0, "cer": 0.9315, "sim_vs_ref": 0.5168, "mcd_vs_ref": 593.775}
+{"id": "s120", "lang": "en", "utmos": 1.2624, "asr_hyp": "Thank you.", "wer": 1.0, "cer": 0.8824, "sim_vs_ref": 0.6608, "mcd_vs_ref": 631.265}
+{"id": "s121", "lang": "en", "utmos": 1.2521, "asr_hyp": "Thank you.", "wer": 1.0, "cer": 0.934, "sim_vs_ref": 0.5789, "mcd_vs_ref": 632.767}
+{"id": "s122", "lang": "en", "utmos": 1.2612, "asr_hyp": "I think we're going to need to see how we're going to do this. I think we're going to need to see how we're going to do this.", "wer": 1.3478, "cer": 0.789, "sim_vs_ref": 0.5952, "mcd_vs_ref": 551.99}
+{"id": "s123", "lang": "en", "utmos": 1.2499, "asr_hyp": "I don't know what to expect, but it's going to be a lot of fun. I'm excited to see what it's going to be like. I'm excited to see what it's going to be like. I'm excited to see what it's going to be like.", "wer": 2.6842, "cer": 1.19, "sim_vs_ref": 0.6543, "mcd_vs_ref": 616.504}
+{"id": "s124", "lang": "en", "utmos": 1.2613, "asr_hyp": "Thank you.", "wer": 1.0, "cer": 0.9241, "sim_vs_ref": 0.754, "mcd_vs_ref": 630.634}
+{"id": "s125", "lang": "en", "utmos": 1.2597, "asr_hyp": "Thanks for watching.", "wer": 1.0, "cer": 0.8621, "sim_vs_ref": 0.5018, "mcd_vs_ref": 602.857}
+{"id": "s126", "lang": "en", "utmos": 1.2765, "asr_hyp": "Thank you for watching!", "wer": 1.0, "cer": 0.8879, "sim_vs_ref": 0.6047, "mcd_vs_ref": 608.414}
+{"id": "s127", "lang": "en", "utmos": 1.2327, "asr_hyp": "Don't worry about it, we're going to find a way to get you out of here.", "wer": 1.2143, "cer": 0.7711, "sim_vs_ref": 0.807, "mcd_vs_ref": 608.972}
+{"id": "s128", "lang": "en", "utmos": 1.2288, "asr_hyp": "We'll be right back.", "wer": 1.0, "cer": 0.8986, "sim_vs_ref": 0.6253, "mcd_vs_ref": 664.306}
+{"id": "s129", "lang": "en", "utmos": 1.2831, "asr_hyp": "Thank you for watching!", "wer": 1.0, "cer": 0.8545, "sim_vs_ref": 0.6897, "mcd_vs_ref": 627.518}
+{"id": "s130", "lang": "en", "utmos": 1.2375, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8716, "sim_vs_ref": 0.802, "mcd_vs_ref": 609.474}
+{"id": "s131", "lang": "en", "utmos": 1.2844, "asr_hyp": "up", "wer": 1.0, "cer": 0.9904, "sim_vs_ref": 0.5288, "mcd_vs_ref": 633.973}
+{"id": "s132", "lang": "en", "utmos": 1.2602, "asr_hyp": "We'll see you next time.", "wer": 1.0, "cer": 0.8642, "sim_vs_ref": 0.6031, "mcd_vs_ref": 675.554}
+{"id": "s133", "lang": "en", "utmos": 1.2373, "asr_hyp": "We'll see you next time.", "wer": 1.0, "cer": 0.8625, "sim_vs_ref": 0.6681, "mcd_vs_ref": 610.507}
+{"id": "s134", "lang": "en", "utmos": 1.2378, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8462, "sim_vs_ref": 0.5249, "mcd_vs_ref": 576.894}
+{"id": "s135", "lang": "en", "utmos": 1.2521, "asr_hyp": "And I love you too.", "wer": 0.9412, "cer": 0.8941, "sim_vs_ref": 0.6493, "mcd_vs_ref": 555.908}
+{"id": "s136", "lang": "en", "utmos": 1.2708, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8526, "sim_vs_ref": 0.5106, "mcd_vs_ref": 526.729}
+{"id": "s137", "lang": "en", "utmos": 1.2336, "asr_hyp": "Look, I'll tell you what, as well as I mentioned, I'm not going to be doing this delay right now, but it's going to start to get to my cousin, and she'll be able to teach me how to do it.", "wer": 2.5294, "cer": 1.321, "sim_vs_ref": 0.7126, "mcd_vs_ref": 625.236}
+{"id": "s138", "lang": "en", "utmos": 1.2976, "asr_hyp": "Thanks for watching!", "wer": 1.0, "cer": 0.8866, "sim_vs_ref": 0.5284, "mcd_vs_ref": 490.409}
+{"id": "s139", "lang": "en", "utmos": 1.2329, "asr_hyp": "This has been a production of WGBH.", "wer": 0.9474, "cer": 0.8, "sim_vs_ref": 0.775, "mcd_vs_ref": 592.834}
+{"id": "s140", "lang": "en", "utmos": 1.2542, "asr_hyp": "Thank you so much for watching.", "wer": 1.0, "cer": 0.8293, "sim_vs_ref": 0.7921, "mcd_vs_ref": 563.218}
+{"id": "s141", "lang": "en", "utmos": 1.2725, "asr_hyp": "", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.5163, "mcd_vs_ref": 618.58}
+{"id": "s142", "lang": "en", "utmos": 1.2888, "asr_hyp": "See you next time.", "wer": 1.0, "cer": 0.8839, "sim_vs_ref": 0.6925, "mcd_vs_ref": 589.393}
+{"id": "s143", "lang": "en", "utmos": 1.2992, "asr_hyp": "and", "wer": 0.95, "cer": 0.9691, "sim_vs_ref": 0.5055, "mcd_vs_ref": 644.962}
+{"id": "s144", "lang": "en", "utmos": 1.2703, "asr_hyp": "I'll see you next time.", "wer": 1.0, "cer": 0.8429, "sim_vs_ref": 0.6046, "mcd_vs_ref": 552.99}
+{"id": "s145", "lang": "en", "utmos": 1.2753, "asr_hyp": "We'll see you next time.", "wer": 1.0, "cer": 0.8684, "sim_vs_ref": 0.5064, "mcd_vs_ref": 604.313}
+{"id": "s146", "lang": "en", "utmos": 1.2359, "asr_hyp": "Thank you for watching!", "wer": 1.0, "cer": 0.8485, "sim_vs_ref": 0.7377, "mcd_vs_ref": 572.582}
+{"id": "s147", "lang": "en", "utmos": 1.2644, "asr_hyp": "If I take a position, I'll be surprised if it's going to be the same. Well, if it's going to be the same, I'll be surprised if it's going to be the same.", "wer": 1.8421, "cer": 0.9894, "sim_vs_ref": 0.6204, "mcd_vs_ref": 550.204}
+{"id": "s148", "lang": "en", "utmos": 1.2569, "asr_hyp": "Thank you.", "wer": 1.0, "cer": 0.9238, "sim_vs_ref": 0.5503, "mcd_vs_ref": 630.78}
+{"id": "s149", "lang": "en", "utmos": 1.2346, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8878, "sim_vs_ref": 0.7213, "mcd_vs_ref": 581.455}
+{"id": "s150", "lang": "en", "utmos": 1.2394, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8904, "sim_vs_ref": 0.7477, "mcd_vs_ref": 621.078}
+{"id": "s151", "lang": "en", "utmos": 1.3165, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8796, "sim_vs_ref": 0.5237, "mcd_vs_ref": 591.659}
+{"id": "s152", "lang": "en", "utmos": 1.3031, "asr_hyp": "I don't know.", "wer": 1.0, "cer": 0.9241, "sim_vs_ref": 0.5042, "mcd_vs_ref": 643.722}
+{"id": "s153", "lang": "en", "utmos": 1.259, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8605, "sim_vs_ref": 0.5749, "mcd_vs_ref": 626.546}
+{"id": "s154", "lang": "en", "utmos": 1.2986, "asr_hyp": "Thanks for watching!", "wer": 1.0, "cer": 0.85, "sim_vs_ref": 0.6361, "mcd_vs_ref": 579.017}
+{"id": "s155", "lang": "en", "utmos": 1.2396, "asr_hyp": "Thank you for watching!", "wer": 1.0, "cer": 0.8706, "sim_vs_ref": 0.7365, "mcd_vs_ref": 633.565}
+{"id": "s156", "lang": "en", "utmos": 1.2784, "asr_hyp": "Thanks for watching!", "wer": 1.0, "cer": 0.8936, "sim_vs_ref": 0.5106, "mcd_vs_ref": 566.772}
+{"id": "s157", "lang": "en", "utmos": 1.2721, "asr_hyp": "", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.531, "mcd_vs_ref": 544.711}
+{"id": "s158", "lang": "en", "utmos": 1.2639, "asr_hyp": "", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.6156, "mcd_vs_ref": 647.948}
+{"id": "s159", "lang": "en", "utmos": 1.2696, "asr_hyp": "I don't want to be accepted into the school, so I won't be accepted into the school. I don't want to be accepted into the school, so I won't be accepted into the school.", "wer": 2.0556, "cer": 1.1818, "sim_vs_ref": 0.6233, "mcd_vs_ref": 659.229}
+{"id": "s160", "lang": "en", "utmos": 1.2971, "asr_hyp": "", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.5398, "mcd_vs_ref": 572.977}
+{"id": "s161", "lang": "en", "utmos": 1.2781, "asr_hyp": "We need to get those exoskeletons out of here. We need to get those exoskeletons out of here.", "wer": 1.2, "cer": 0.8289, "sim_vs_ref": 0.4131, "mcd_vs_ref": 652.829}
+{"id": "s162", "lang": "en", "utmos": 1.2913, "asr_hyp": "We'll be right back.", "wer": 1.0, "cer": 0.8958, "sim_vs_ref": 0.6452, "mcd_vs_ref": 554.114}
+{"id": "s163", "lang": "en", "utmos": 1.3181, "asr_hyp": "Thank you for watching!", "wer": 1.0, "cer": 0.8738, "sim_vs_ref": 0.6223, "mcd_vs_ref": 621.958}
+{"id": "s164", "lang": "en", "utmos": 1.3004, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8506, "sim_vs_ref": 0.4459, "mcd_vs_ref": 573.498}
+{"id": "s165", "lang": "en", "utmos": 1.2768, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.9, "sim_vs_ref": 0.6824, "mcd_vs_ref": 611.934}
+{"id": "s166", "lang": "en", "utmos": 1.4654, "asr_hyp": "I need to be able to do this.", "wer": 1.0, "cer": 0.8696, "sim_vs_ref": 0.6263, "mcd_vs_ref": 615.321}
+{"id": "s167", "lang": "en", "utmos": 1.2712, "asr_hyp": "Thank you very much.", "wer": 1.0, "cer": 0.8909, "sim_vs_ref": 0.5932, "mcd_vs_ref": 600.06}
+{"id": "s168", "lang": "en", "utmos": 1.2384, "asr_hyp": "I think that's a pretty good answer.", "wer": 0.9091, "cer": 0.7273, "sim_vs_ref": 0.629, "mcd_vs_ref": 625.705}
+{"id": "s169", "lang": "en", "utmos": 1.2745, "asr_hyp": "Thank you very much.", "wer": 1.0, "cer": 0.8942, "sim_vs_ref": 0.6061, "mcd_vs_ref": 644.15}
+{"id": "s170", "lang": "en", "utmos": 1.268, "asr_hyp": "I don't want to pay you because it's just to fool you, but I don't want to talk to you. I don't want to talk to you because it's just to fool you, but I don't want to talk to you.", "wer": 2.6111, "cer": 1.1758, "sim_vs_ref": 0.5811, "mcd_vs_ref": 660.406}
+{"id": "s171", "lang": "en", "utmos": 1.2795, "asr_hyp": "I don't know what's going on.", "wer": 1.0, "cer": 0.8687, "sim_vs_ref": 0.618, "mcd_vs_ref": 599.863}
+{"id": "s172", "lang": "en", "utmos": 1.2849, "asr_hyp": "See you later.", "wer": 1.0, "cer": 0.8861, "sim_vs_ref": 0.6145, "mcd_vs_ref": 666.501}
+{"id": "s173", "lang": "en", "utmos": 1.2422, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8488, "sim_vs_ref": 0.6376, "mcd_vs_ref": 580.776}
+{"id": "s174", "lang": "en", "utmos": 1.2872, "asr_hyp": "Thanks for watching.", "wer": 1.0, "cer": 0.8571, "sim_vs_ref": 0.4963, "mcd_vs_ref": 596.692}
+{"id": "s175", "lang": "en", "utmos": 1.2549, "asr_hyp": "Thank you.", "wer": 0.9565, "cer": 0.9333, "sim_vs_ref": 0.8295, "mcd_vs_ref": 617.233}
+{"id": "s176", "lang": "en", "utmos": 1.2569, "asr_hyp": "Thank you for watching.", "wer": 0.9545, "cer": 0.8972, "sim_vs_ref": 0.59, "mcd_vs_ref": 563.268}
+{"id": "s177", "lang": "en", "utmos": 1.2582, "asr_hyp": "Thank you for watching.", "wer": 0.9444, "cer": 0.8243, "sim_vs_ref": 0.6709, "mcd_vs_ref": 600.73}
+{"id": "s178", "lang": "en", "utmos": 1.2535, "asr_hyp": "", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.654, "mcd_vs_ref": 583.408}
+{"id": "s179", "lang": "en", "utmos": 1.286, "asr_hyp": "Thanks for watching!", "wer": 1.0, "cer": 0.8962, "sim_vs_ref": 0.6115, "mcd_vs_ref": 688.293}
+{"id": "s180", "lang": "en", "utmos": 1.2538, "asr_hyp": "I don't know.", "wer": 1.0, "cer": 0.9028, "sim_vs_ref": 0.5783, "mcd_vs_ref": 578.576}
+{"id": "s181", "lang": "en", "utmos": 1.2849, "asr_hyp": "Thank you.", "wer": 1.0, "cer": 0.9067, "sim_vs_ref": 0.5875, "mcd_vs_ref": 568.242}
+{"id": "s182", "lang": "en", "utmos": 1.3209, "asr_hyp": "Is it true?", "wer": 0.9524, "cer": 0.9346, "sim_vs_ref": 0.7177, "mcd_vs_ref": 557.446}
+{"id": "s183", "lang": "en", "utmos": 1.2495, "asr_hyp": "Thank you very much.", "wer": 1.0, "cer": 0.8723, "sim_vs_ref": 0.6503, "mcd_vs_ref": 625.009}
+{"id": "s184", "lang": "en", "utmos": 1.2847, "asr_hyp": "We'll be right back.", "wer": 1.0, "cer": 0.887, "sim_vs_ref": 0.5142, "mcd_vs_ref": 586.454}
+{"id": "s185", "lang": "en", "utmos": 1.2703, "asr_hyp": "I'll see you next week. Take care.", "wer": 1.0, "cer": 0.8167, "sim_vs_ref": 0.6976, "mcd_vs_ref": 596.185}
+{"id": "s186", "lang": "en", "utmos": 1.2669, "asr_hyp": "It's too late.", "wer": 1.0, "cer": 0.8919, "sim_vs_ref": 0.6394, "mcd_vs_ref": 529.948}
+{"id": "s187", "lang": "en", "utmos": 1.2805, "asr_hyp": "Thanks for watching!", "wer": 0.9565, "cer": 0.8438, "sim_vs_ref": 0.6087, "mcd_vs_ref": 576.087}
+{"id": "s188", "lang": "en", "utmos": 1.2486, "asr_hyp": "We'll see you next time.", "wer": 1.0, "cer": 0.8818, "sim_vs_ref": 0.6676, "mcd_vs_ref": 522.11}
+{"id": "s189", "lang": "en", "utmos": 1.3001, "asr_hyp": "We'll be right back.", "wer": 1.0, "cer": 0.8952, "sim_vs_ref": 0.5234, "mcd_vs_ref": 590.556}
+{"id": "s190", "lang": "en", "utmos": 1.2455, "asr_hyp": "I don't know if I'm going to be able to do that.", "wer": 1.75, "cer": 0.7955, "sim_vs_ref": 0.5639, "mcd_vs_ref": 616.37}
+{"id": "s191", "lang": "en", "utmos": 1.3327, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8033, "sim_vs_ref": 0.5043, "mcd_vs_ref": 630.308}
+{"id": "s192", "lang": "en", "utmos": 1.2432, "asr_hyp": "Thank you very much.", "wer": 1.0, "cer": 0.913, "sim_vs_ref": 0.676, "mcd_vs_ref": 614.383}
+{"id": "s193", "lang": "en", "utmos": 1.278, "asr_hyp": "", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.8089, "mcd_vs_ref": 646.323}
+{"id": "s194", "lang": "en", "utmos": 1.2779, "asr_hyp": "I'll see you next time.", "wer": 1.0, "cer": 0.85, "sim_vs_ref": 0.6103, "mcd_vs_ref": 577.738}
+{"id": "s195", "lang": "en", "utmos": 1.2907, "asr_hyp": "Thanks for watching!", "wer": 1.0, "cer": 0.875, "sim_vs_ref": 0.558, "mcd_vs_ref": 638.267}
+{"id": "s196", "lang": "en", "utmos": 1.2518, "asr_hyp": "We'll see you next time.", "wer": 1.0, "cer": 0.8269, "sim_vs_ref": 0.4711, "mcd_vs_ref": 598.144}
+{"id": "s197", "lang": "en", "utmos": 1.2436, "asr_hyp": "Thank you for watching, and I'll see you in the next video.", "wer": 1.0, "cer": 0.76, "sim_vs_ref": 0.5411, "mcd_vs_ref": 493.077}
+{"id": "s198", "lang": "en", "utmos": 1.2444, "asr_hyp": "Thank you for watching.", "wer": 0.9545, "cer": 0.8696, "sim_vs_ref": 0.6371, "mcd_vs_ref": 570.267}
+{"id": "s199", "lang": "en", "utmos": 1.2744, "asr_hyp": "Thank you for listening to this episode of Blackboard Warfare. We hope you enjoyed it. We hope you enjoyed it. We hope you enjoyed it. We hope you enjoyed it. We hope you enjoyed it. We hope you enjoyed it. We hope you enjoyed it. We hope you enjoyed it. We hope you enjoyed it.", "wer": 2.5714, "cer": 1.7157, "sim_vs_ref": 0.7498, "mcd_vs_ref": 600.669}

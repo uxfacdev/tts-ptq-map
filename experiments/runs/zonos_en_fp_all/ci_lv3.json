@@ -1,0 +1,20 @@
+{
+  "run": "zonos_en_fp_all",
+  "lang": "en",
+  "n": 200,
+  "utmos": 4.296152,
+  "utmos_lo": 4.277462037499999,
+  "utmos_hi": 4.3131361125000005,
+  "wer_macro": 0.04312049999999999,
+  "wer_macro_lo": 0.029347925,
+  "wer_macro_hi": 0.05927116249999999,
+  "cer_macro": 0.025756,
+  "cer_macro_lo": 0.013710374999999999,
+  "cer_macro_hi": 0.0416216125,
+  "sim": null,
+  "sim_lo": null,
+  "sim_hi": null,
+  "wer_corpus": 0.03835464146748194,
+  "wer_corpus_lo": 0.027056994075052448,
+  "wer_corpus_hi": 0.05128223094170403
+}

@@ -1,0 +1,14 @@
+{
+ "rundir": "runs/zonos_en_w4_lm",
+ "ref_rundir": "runs/zonos_en_fp_all",
+ "n": 200,
+ "asr_model": "large-v3",
+ "asr_device": "cuda",
+ "asr_compute_type": "float16",
+ "utmos_mean": 3.2281,
+ "wer_mean": 0.0822,
+ "cer_mean": 0.0624,
+ "sim_mean": 0.9731,
+ "mcd_mean": 432.7526,
+ "eval_wall_s": 355.8
+}

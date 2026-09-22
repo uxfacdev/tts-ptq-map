@@ -1,0 +1,20 @@
+{
+  "run": "mms_ko_fp32_all",
+  "lang": "ko",
+  "n": 200,
+  "utmos": 3.303026,
+  "utmos_lo": 3.2592867625,
+  "utmos_hi": 3.3448412750000003,
+  "wer_macro": 0.277026,
+  "wer_macro_lo": 0.24863615,
+  "wer_macro_hi": 0.30578666250000003,
+  "cer_macro": 0.1260585,
+  "cer_macro_lo": 0.10745846250000002,
+  "cer_macro_hi": 0.14665562499999998,
+  "sim": null,
+  "sim_lo": null,
+  "sim_hi": null,
+  "cer_corpus": 0.12299534402483187,
+  "cer_corpus_lo": 0.10622329018153989,
+  "cer_corpus_hi": 0.14081792730132625
+}

@@ -1,0 +1,14 @@
+{
+ "rundir": "runs/dia_en_w4_all_ptensor",
+ "ref_rundir": "runs/dia_en_fp_all",
+ "n": 200,
+ "asr_model": "large-v3",
+ "asr_device": "cuda",
+ "asr_compute_type": "float16",
+ "utmos_mean": 1.555,
+ "wer_mean": 0.9959,
+ "cer_mean": 0.8989,
+ "sim_mean": 0.5691,
+ "mcd_mean": 626.6366,
+ "eval_wall_s": 289.2
+}

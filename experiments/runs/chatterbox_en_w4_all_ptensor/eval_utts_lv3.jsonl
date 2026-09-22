@@ -1,0 +1,200 @@
+{"id": "s000", "lang": "en", "utmos": 1.3785, "asr_hyp": "Thank you. Thank you.", "wer": 1.0, "cer": 0.8657, "sim_vs_ref": 0.4211, "mcd_vs_ref": 370.673}
+{"id": "s001", "lang": "en", "utmos": 1.3876, "asr_hyp": "Thank you for watching. Thanks for watching!", "wer": 1.0, "cer": 0.7802, "sim_vs_ref": 0.3247, "mcd_vs_ref": 364.592}
+{"id": "s002", "lang": "en", "utmos": 1.3905, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.807, "sim_vs_ref": 0.3556, "mcd_vs_ref": 911.085}
+{"id": "s003", "lang": "en", "utmos": 1.3797, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8455, "sim_vs_ref": 0.3385, "mcd_vs_ref": 409.633}
+{"id": "s004", "lang": "en", "utmos": 1.4405, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8182, "sim_vs_ref": 0.4391, "mcd_vs_ref": 857.211}
+{"id": "s005", "lang": "en", "utmos": 1.3894, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8533, "sim_vs_ref": 0.331, "mcd_vs_ref": 955.116}
+{"id": "s006", "lang": "en", "utmos": 1.369, "asr_hyp": "Thank you. Thank you.", "wer": 1.0, "cer": 0.8889, "sim_vs_ref": 0.3247, "mcd_vs_ref": 357.72}
+{"id": "s007", "lang": "en", "utmos": 1.4008, "asr_hyp": "Thank you for watching. Thank you.", "wer": 0.95, "cer": 0.8026, "sim_vs_ref": 0.3156, "mcd_vs_ref": 381.63}
+{"id": "s008", "lang": "en", "utmos": 1.402, "asr_hyp": "Thank you. Thank you.", "wer": 1.0, "cer": 0.9027, "sim_vs_ref": 0.3805, "mcd_vs_ref": 395.18}
+{"id": "s009", "lang": "en", "utmos": 1.3853, "asr_hyp": "Thank you. Thank you.", "wer": 1.0, "cer": 0.9, "sim_vs_ref": 0.3531, "mcd_vs_ref": 393.653}
+{"id": "s010", "lang": "en", "utmos": 1.4033, "asr_hyp": "Transcription by CastingWords", "wer": 1.0, "cer": 0.8482, "sim_vs_ref": 0.3372, "mcd_vs_ref": 853.824}
+{"id": "s011", "lang": "en", "utmos": 1.3747, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8272, "sim_vs_ref": 0.3548, "mcd_vs_ref": 396.128}
+{"id": "s012", "lang": "en", "utmos": 1.4503, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8778, "sim_vs_ref": 0.3465, "mcd_vs_ref": 732.02}
+{"id": "s013", "lang": "en", "utmos": 1.379, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8372, "sim_vs_ref": 0.3577, "mcd_vs_ref": 375.988}
+{"id": "s014", "lang": "en", "utmos": 1.3785, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8, "sim_vs_ref": 0.3543, "mcd_vs_ref": 371.559}
+{"id": "s015", "lang": "en", "utmos": 1.4028, "asr_hyp": "Thank you for watching. Thanks for watching!", "wer": 1.0, "cer": 0.7955, "sim_vs_ref": 0.3255, "mcd_vs_ref": 369.394}
+{"id": "s016", "lang": "en", "utmos": 1.3773, "asr_hyp": "Thank you. Thank you.", "wer": 1.0, "cer": 0.875, "sim_vs_ref": 0.3515, "mcd_vs_ref": 333.414}
+{"id": "s017", "lang": "en", "utmos": 1.4603, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8627, "sim_vs_ref": 0.3441, "mcd_vs_ref": 891.645}
+{"id": "s018", "lang": "en", "utmos": 1.376, "asr_hyp": "Thank you for watching.", "wer": 0.9615, "cer": 0.8716, "sim_vs_ref": 0.3533, "mcd_vs_ref": 550.236}
+{"id": "s019", "lang": "en", "utmos": 1.3743, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8265, "sim_vs_ref": 0.3473, "mcd_vs_ref": 383.256}
+{"id": "s020", "lang": "en", "utmos": 1.3946, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8367, "sim_vs_ref": 0.3458, "mcd_vs_ref": 425.138}
+{"id": "s021", "lang": "en", "utmos": 1.3578, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8125, "sim_vs_ref": 0.3242, "mcd_vs_ref": 378.024}
+{"id": "s022", "lang": "en", "utmos": 1.3805, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8293, "sim_vs_ref": 0.3209, "mcd_vs_ref": 352.784}
+{"id": "s023", "lang": "en", "utmos": 1.3816, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8333, "sim_vs_ref": 0.435, "mcd_vs_ref": 365.961}
+{"id": "s024", "lang": "en", "utmos": 1.4003, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8608, "sim_vs_ref": 0.3385, "mcd_vs_ref": 887.208}
+{"id": "s025", "lang": "en", "utmos": 1.399, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8736, "sim_vs_ref": 0.3493, "mcd_vs_ref": 488.973}
+{"id": "s026", "lang": "en", "utmos": 1.3376, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.7556, "sim_vs_ref": 0.3087, "mcd_vs_ref": 380.474}
+{"id": "s027", "lang": "en", "utmos": 1.3831, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.7875, "sim_vs_ref": 0.34, "mcd_vs_ref": 372.723}
+{"id": "s028", "lang": "en", "utmos": 1.3517, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.859, "sim_vs_ref": 0.328, "mcd_vs_ref": 857.272}
+{"id": "s029", "lang": "en", "utmos": 1.3896, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8261, "sim_vs_ref": 0.3622, "mcd_vs_ref": 410.809}
+{"id": "s030", "lang": "en", "utmos": 1.3618, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8614, "sim_vs_ref": 0.3441, "mcd_vs_ref": 428.366}
+{"id": "s031", "lang": "en", "utmos": 1.3726, "asr_hyp": "Thank you. Thank you.", "wer": 1.0, "cer": 0.8966, "sim_vs_ref": 0.3431, "mcd_vs_ref": 354.546}
+{"id": "s032", "lang": "en", "utmos": 1.371, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.7742, "sim_vs_ref": 0.3642, "mcd_vs_ref": 361.502}
+{"id": "s033", "lang": "en", "utmos": 1.378, "asr_hyp": "Thank you for watching. Thank you.", "wer": 0.9545, "cer": 0.8641, "sim_vs_ref": 0.2899, "mcd_vs_ref": 408.745}
+{"id": "s034", "lang": "en", "utmos": 1.3941, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8868, "sim_vs_ref": 0.3646, "mcd_vs_ref": 456.968}
+{"id": "s035", "lang": "en", "utmos": 1.4762, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8525, "sim_vs_ref": 0.3631, "mcd_vs_ref": 507.902}
+{"id": "s036", "lang": "en", "utmos": 1.3537, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8475, "sim_vs_ref": 0.3191, "mcd_vs_ref": 804.572}
+{"id": "s037", "lang": "en", "utmos": 1.3843, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8614, "sim_vs_ref": 0.2914, "mcd_vs_ref": 363.656}
+{"id": "s038", "lang": "en", "utmos": 1.3724, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.7619, "sim_vs_ref": 0.3796, "mcd_vs_ref": 329.447}
+{"id": "s039", "lang": "en", "utmos": 1.4038, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8448, "sim_vs_ref": 0.3453, "mcd_vs_ref": 926.563}
+{"id": "s040", "lang": "en", "utmos": 1.3848, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8788, "sim_vs_ref": 0.3731, "mcd_vs_ref": 444.888}
+{"id": "s041", "lang": "en", "utmos": 1.375, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8313, "sim_vs_ref": 0.315, "mcd_vs_ref": 367.691}
+{"id": "s042", "lang": "en", "utmos": 1.3724, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8506, "sim_vs_ref": 0.3752, "mcd_vs_ref": 838.921}
+{"id": "s043", "lang": "en", "utmos": 1.3877, "asr_hyp": "Thank you for watching. Thank you.", "wer": 0.9545, "cer": 0.8614, "sim_vs_ref": 0.328, "mcd_vs_ref": 377.006}
+{"id": "s044", "lang": "en", "utmos": 1.3813, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8542, "sim_vs_ref": 0.3129, "mcd_vs_ref": 899.167}
+{"id": "s045", "lang": "en", "utmos": 1.4819, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8615, "sim_vs_ref": 0.3514, "mcd_vs_ref": 786.696}
+{"id": "s046", "lang": "en", "utmos": 1.3711, "asr_hyp": "Thank you. Thank you.", "wer": 1.0, "cer": 0.8889, "sim_vs_ref": 0.359, "mcd_vs_ref": 374.613}
+{"id": "s047", "lang": "en", "utmos": 1.4092, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8228, "sim_vs_ref": 0.358, "mcd_vs_ref": 360.063}
+{"id": "s048", "lang": "en", "utmos": 1.3745, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8333, "sim_vs_ref": 0.3232, "mcd_vs_ref": 398.866}
+{"id": "s049", "lang": "en", "utmos": 1.379, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8421, "sim_vs_ref": 0.3203, "mcd_vs_ref": 444.674}
+{"id": "s050", "lang": "en", "utmos": 1.4168, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8889, "sim_vs_ref": 0.3561, "mcd_vs_ref": 897.514}
+{"id": "s051", "lang": "en", "utmos": 1.3852, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.875, "sim_vs_ref": 0.3087, "mcd_vs_ref": 429.265}
+{"id": "s052", "lang": "en", "utmos": 1.3913, "asr_hyp": "Thank you for watching. Thank you.", "wer": 0.9583, "cer": 0.8132, "sim_vs_ref": 0.2963, "mcd_vs_ref": 370.104}
+{"id": "s053", "lang": "en", "utmos": 1.3933, "asr_hyp": "Thank you for watching. Thank you.", "wer": 0.9375, "cer": 0.7867, "sim_vs_ref": 0.3473, "mcd_vs_ref": 379.468}
+{"id": "s054", "lang": "en", "utmos": 1.3907, "asr_hyp": "Thank you for watching.", "wer": 0.9286, "cer": 0.8372, "sim_vs_ref": 0.4242, "mcd_vs_ref": 333.835}
+{"id": "s055", "lang": "en", "utmos": 1.3885, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.7922, "sim_vs_ref": 0.3314, "mcd_vs_ref": 407.058}
+{"id": "s056", "lang": "en", "utmos": 1.3592, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8533, "sim_vs_ref": 0.3213, "mcd_vs_ref": 382.204}
+{"id": "s057", "lang": "en", "utmos": 1.3941, "asr_hyp": "Thank you. Thank you.", "wer": 1.0, "cer": 0.9048, "sim_vs_ref": 0.3066, "mcd_vs_ref": 409.295}
+{"id": "s058", "lang": "en", "utmos": 1.4542, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8807, "sim_vs_ref": 0.3955, "mcd_vs_ref": 881.928}
+{"id": "s059", "lang": "en", "utmos": 1.5756, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8214, "sim_vs_ref": 0.605, "mcd_vs_ref": 698.329}
+{"id": "s060", "lang": "en", "utmos": 1.377, "asr_hyp": "Thank you. Thank you.", "wer": 1.0, "cer": 0.881, "sim_vs_ref": 0.3305, "mcd_vs_ref": 377.409}
+{"id": "s061", "lang": "en", "utmos": 1.4564, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.7561, "sim_vs_ref": 0.3796, "mcd_vs_ref": 894.393}
+{"id": "s062", "lang": "en", "utmos": 1.3818, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.814, "sim_vs_ref": 0.3406, "mcd_vs_ref": 333.777}
+{"id": "s063", "lang": "en", "utmos": 1.4832, "asr_hyp": "Transcription by CastingWords", "wer": 1.0, "cer": 0.8046, "sim_vs_ref": 0.3599, "mcd_vs_ref": 936.974}
+{"id": "s064", "lang": "en", "utmos": 1.426, "asr_hyp": "Transcription by CastingWords", "wer": 1.0, "cer": 0.8148, "sim_vs_ref": 0.2878, "mcd_vs_ref": 886.36}
+{"id": "s065", "lang": "en", "utmos": 1.3895, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8471, "sim_vs_ref": 0.2864, "mcd_vs_ref": 404.787}
+{"id": "s066", "lang": "en", "utmos": 1.3631, "asr_hyp": "Thank you for watching. Thank you.", "wer": 0.9375, "cer": 0.803, "sim_vs_ref": 0.2958, "mcd_vs_ref": 309.437}
+{"id": "s067", "lang": "en", "utmos": 1.4174, "asr_hyp": "Transcription by CastingWords", "wer": 1.0, "cer": 0.8333, "sim_vs_ref": 0.3561, "mcd_vs_ref": 545.066}
+{"id": "s068", "lang": "en", "utmos": 1.3723, "asr_hyp": "Thank you for watching. Thank you.", "wer": 0.8667, "cer": 0.8167, "sim_vs_ref": 0.3236, "mcd_vs_ref": 346.819}
+{"id": "s069", "lang": "en", "utmos": 1.4156, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8462, "sim_vs_ref": 0.284, "mcd_vs_ref": 902.884}
+{"id": "s070", "lang": "en", "utmos": 1.3653, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8615, "sim_vs_ref": 0.3325, "mcd_vs_ref": 817.336}
+{"id": "s071", "lang": "en", "utmos": 2.1372, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8471, "sim_vs_ref": 0.3576, "mcd_vs_ref": 919.214}
+{"id": "s072", "lang": "en", "utmos": 1.3843, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.82, "sim_vs_ref": 0.3673, "mcd_vs_ref": 375.096}
+{"id": "s073", "lang": "en", "utmos": 1.3681, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8143, "sim_vs_ref": 0.3417, "mcd_vs_ref": 360.405}
+{"id": "s074", "lang": "en", "utmos": 1.4671, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8367, "sim_vs_ref": 0.361, "mcd_vs_ref": 935.296}
+{"id": "s075", "lang": "en", "utmos": 1.4298, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.825, "sim_vs_ref": 0.4102, "mcd_vs_ref": 851.627}
+{"id": "s076", "lang": "en", "utmos": 1.5088, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8835, "sim_vs_ref": 0.327, "mcd_vs_ref": 901.385}
+{"id": "s077", "lang": "en", "utmos": 1.3865, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.7447, "sim_vs_ref": 0.3982, "mcd_vs_ref": 394.054}
+{"id": "s078", "lang": "en", "utmos": 1.3834, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8542, "sim_vs_ref": 0.3278, "mcd_vs_ref": 417.28}
+{"id": "s079", "lang": "en", "utmos": 1.4868, "asr_hyp": "Thank you for watching.", "wer": 0.9286, "cer": 0.8312, "sim_vs_ref": 0.3524, "mcd_vs_ref": 886.152}
+{"id": "s080", "lang": "en", "utmos": 1.3751, "asr_hyp": "Thank you. Thank you.", "wer": 1.0, "cer": 0.8824, "sim_vs_ref": 0.3197, "mcd_vs_ref": 339.15}
+{"id": "s081", "lang": "en", "utmos": 1.3631, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8256, "sim_vs_ref": 0.3526, "mcd_vs_ref": 405.086}
+{"id": "s082", "lang": "en", "utmos": 1.3578, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.7857, "sim_vs_ref": 0.3135, "mcd_vs_ref": 343.612}
+{"id": "s083", "lang": "en", "utmos": 1.3793, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8378, "sim_vs_ref": 0.3417, "mcd_vs_ref": 360.741}
+{"id": "s084", "lang": "en", "utmos": 1.3774, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8131, "sim_vs_ref": 0.3672, "mcd_vs_ref": 418.638}
+{"id": "s085", "lang": "en", "utmos": 1.3901, "asr_hyp": "Thank you for watching. Thank you.", "wer": 0.9524, "cer": 0.8333, "sim_vs_ref": 0.3643, "mcd_vs_ref": 378.593}
+{"id": "s086", "lang": "en", "utmos": 1.3879, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8409, "sim_vs_ref": 0.3026, "mcd_vs_ref": 358.073}
+{"id": "s087", "lang": "en", "utmos": 1.37, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8642, "sim_vs_ref": 0.3674, "mcd_vs_ref": 419.075}
+{"id": "s088", "lang": "en", "utmos": 1.3451, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8736, "sim_vs_ref": 0.3121, "mcd_vs_ref": 477.998}
+{"id": "s089", "lang": "en", "utmos": 1.3706, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8118, "sim_vs_ref": 0.4626, "mcd_vs_ref": 377.761}
+{"id": "s090", "lang": "en", "utmos": 1.3688, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8387, "sim_vs_ref": 0.347, "mcd_vs_ref": 368.812}
+{"id": "s091", "lang": "en", "utmos": 1.375, "asr_hyp": "Thank you for watching. Thank you.", "wer": 0.9545, "cer": 0.8367, "sim_vs_ref": 0.3703, "mcd_vs_ref": 346.513}
+{"id": "s092", "lang": "en", "utmos": 1.3729, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8247, "sim_vs_ref": 0.3401, "mcd_vs_ref": 384.429}
+{"id": "s093", "lang": "en", "utmos": 1.4383, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8868, "sim_vs_ref": 0.3642, "mcd_vs_ref": 830.629}
+{"id": "s094", "lang": "en", "utmos": 1.387, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8415, "sim_vs_ref": 0.3043, "mcd_vs_ref": 427.653}
+{"id": "s095", "lang": "en", "utmos": 1.3707, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8434, "sim_vs_ref": 0.3234, "mcd_vs_ref": 359.042}
+{"id": "s096", "lang": "en", "utmos": 1.4007, "asr_hyp": "Thank you for watching. Thank you.", "wer": 0.9048, "cer": 0.7857, "sim_vs_ref": 0.3244, "mcd_vs_ref": 382.068}
+{"id": "s097", "lang": "en", "utmos": 1.4141, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.875, "sim_vs_ref": 0.3213, "mcd_vs_ref": 896.972}
+{"id": "s098", "lang": "en", "utmos": 1.3751, "asr_hyp": "Thank you. Thank you.", "wer": 1.0, "cer": 0.9009, "sim_vs_ref": 0.325, "mcd_vs_ref": 344.381}
+{"id": "s099", "lang": "en", "utmos": 1.3757, "asr_hyp": "Thank you. Thank you.", "wer": 1.0, "cer": 0.8866, "sim_vs_ref": 0.3676, "mcd_vs_ref": 414.453}
+{"id": "s100", "lang": "en", "utmos": 1.3844, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8462, "sim_vs_ref": 0.3922, "mcd_vs_ref": 404.86}
+{"id": "s101", "lang": "en", "utmos": 1.3444, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8116, "sim_vs_ref": 0.3444, "mcd_vs_ref": 405.498}
+{"id": "s102", "lang": "en", "utmos": 1.3862, "asr_hyp": "Thank you. Thank you.", "wer": 1.0, "cer": 0.8592, "sim_vs_ref": 0.3896, "mcd_vs_ref": 412.838}
+{"id": "s103", "lang": "en", "utmos": 1.4101, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8725, "sim_vs_ref": 0.3217, "mcd_vs_ref": 496.763}
+{"id": "s104", "lang": "en", "utmos": 1.3814, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8701, "sim_vs_ref": 0.4179, "mcd_vs_ref": 506.55}
+{"id": "s105", "lang": "en", "utmos": 1.4159, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8491, "sim_vs_ref": 0.3054, "mcd_vs_ref": 393.717}
+{"id": "s106", "lang": "en", "utmos": 1.3834, "asr_hyp": "Transcription by CastingWords", "wer": 0.9375, "cer": 0.803, "sim_vs_ref": 0.302, "mcd_vs_ref": 844.454}
+{"id": "s107", "lang": "en", "utmos": 1.3852, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8191, "sim_vs_ref": 0.3585, "mcd_vs_ref": 369.455}
+{"id": "s108", "lang": "en", "utmos": 1.429, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8681, "sim_vs_ref": 0.3097, "mcd_vs_ref": 896.339}
+{"id": "s109", "lang": "en", "utmos": 1.3942, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.7941, "sim_vs_ref": 0.3328, "mcd_vs_ref": 332.351}
+{"id": "s110", "lang": "en", "utmos": 1.3812, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8868, "sim_vs_ref": 0.3249, "mcd_vs_ref": 773.097}
+{"id": "s111", "lang": "en", "utmos": 1.3742, "asr_hyp": "Thank you for watching.", "wer": 0.9412, "cer": 0.8737, "sim_vs_ref": 0.2964, "mcd_vs_ref": 954.879}
+{"id": "s112", "lang": "en", "utmos": 1.3773, "asr_hyp": "Thank you. Thanks for watching!", "wer": 1.0, "cer": 0.8367, "sim_vs_ref": 0.3509, "mcd_vs_ref": 395.643}
+{"id": "s113", "lang": "en", "utmos": 1.3626, "asr_hyp": "Thank you. Thanks for watching!", "wer": 1.0, "cer": 0.825, "sim_vs_ref": 0.3156, "mcd_vs_ref": 381.756}
+{"id": "s114", "lang": "en", "utmos": 1.4003, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8308, "sim_vs_ref": 0.4263, "mcd_vs_ref": 400.491}
+{"id": "s115", "lang": "en", "utmos": 1.4385, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8936, "sim_vs_ref": 0.3468, "mcd_vs_ref": 700.287}
+{"id": "s116", "lang": "en", "utmos": 1.3619, "asr_hyp": "Thank you. Thank you.", "wer": 1.0, "cer": 0.8974, "sim_vs_ref": 0.3222, "mcd_vs_ref": 367.072}
+{"id": "s117", "lang": "en", "utmos": 1.375, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8242, "sim_vs_ref": 0.2995, "mcd_vs_ref": 380.152}
+{"id": "s118", "lang": "en", "utmos": 1.3826, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8269, "sim_vs_ref": 0.3279, "mcd_vs_ref": 366.84}
+{"id": "s119", "lang": "en", "utmos": 1.3803, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.863, "sim_vs_ref": 0.3741, "mcd_vs_ref": 379.065}
+{"id": "s120", "lang": "en", "utmos": 1.362, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.7843, "sim_vs_ref": 0.389, "mcd_vs_ref": 401.51}
+{"id": "s121", "lang": "en", "utmos": 1.3925, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8491, "sim_vs_ref": 0.3424, "mcd_vs_ref": 404.366}
+{"id": "s122", "lang": "en", "utmos": 1.3885, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8532, "sim_vs_ref": 0.3014, "mcd_vs_ref": 428.52}
+{"id": "s123", "lang": "en", "utmos": 1.3858, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.85, "sim_vs_ref": 0.3342, "mcd_vs_ref": 427.185}
+{"id": "s124", "lang": "en", "utmos": 1.3703, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8101, "sim_vs_ref": 0.3124, "mcd_vs_ref": 360.057}
+{"id": "s125", "lang": "en", "utmos": 1.3759, "asr_hyp": "Thank you. Thank you.", "wer": 1.0, "cer": 0.8966, "sim_vs_ref": 0.3176, "mcd_vs_ref": 393.723}
+{"id": "s126", "lang": "en", "utmos": 1.3635, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8879, "sim_vs_ref": 0.3246, "mcd_vs_ref": 433.958}
+{"id": "s127", "lang": "en", "utmos": 1.372, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8554, "sim_vs_ref": 0.3686, "mcd_vs_ref": 460.696}
+{"id": "s128", "lang": "en", "utmos": 1.4566, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8551, "sim_vs_ref": 0.3257, "mcd_vs_ref": 940.958}
+{"id": "s129", "lang": "en", "utmos": 1.373, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8, "sim_vs_ref": 0.3478, "mcd_vs_ref": 374.663}
+{"id": "s130", "lang": "en", "utmos": 1.3614, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8624, "sim_vs_ref": 0.3548, "mcd_vs_ref": 412.865}
+{"id": "s131", "lang": "en", "utmos": 1.372, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8462, "sim_vs_ref": 0.3235, "mcd_vs_ref": 395.181}
+{"id": "s132", "lang": "en", "utmos": 1.3649, "asr_hyp": "Thank you for watching. Thank you.", "wer": 0.95, "cer": 0.8272, "sim_vs_ref": 0.369, "mcd_vs_ref": 411.13}
+{"id": "s133", "lang": "en", "utmos": 1.4837, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8625, "sim_vs_ref": 0.3156, "mcd_vs_ref": 844.791}
+{"id": "s134", "lang": "en", "utmos": 1.3908, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8462, "sim_vs_ref": 0.3461, "mcd_vs_ref": 382.442}
+{"id": "s135", "lang": "en", "utmos": 1.3766, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8353, "sim_vs_ref": 0.3535, "mcd_vs_ref": 428.926}
+{"id": "s136", "lang": "en", "utmos": 1.3643, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8526, "sim_vs_ref": 0.3434, "mcd_vs_ref": 426.174}
+{"id": "s137", "lang": "en", "utmos": 1.3626, "asr_hyp": "Thank you for watching.", "wer": 0.9412, "cer": 0.8519, "sim_vs_ref": 0.3574, "mcd_vs_ref": 397.325}
+{"id": "s138", "lang": "en", "utmos": 1.4281, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8763, "sim_vs_ref": 0.3532, "mcd_vs_ref": 913.479}
+{"id": "s139", "lang": "en", "utmos": 1.6184, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8267, "sim_vs_ref": 0.324, "mcd_vs_ref": 915.369}
+{"id": "s140", "lang": "en", "utmos": 1.3665, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8537, "sim_vs_ref": 0.3941, "mcd_vs_ref": 743.153}
+{"id": "s141", "lang": "en", "utmos": 1.3985, "asr_hyp": "Thank you. Thank you.", "wer": 1.0, "cer": 0.8765, "sim_vs_ref": 0.3712, "mcd_vs_ref": 379.131}
+{"id": "s142", "lang": "en", "utmos": 1.3964, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8839, "sim_vs_ref": 0.3109, "mcd_vs_ref": 564.772}
+{"id": "s143", "lang": "en", "utmos": 1.3728, "asr_hyp": "Thank you. Thank you.", "wer": 1.0, "cer": 0.8763, "sim_vs_ref": 0.2988, "mcd_vs_ref": 386.254}
+{"id": "s144", "lang": "en", "utmos": 1.6704, "asr_hyp": "Transcription by CastingWords", "wer": 1.0, "cer": 0.7857, "sim_vs_ref": 0.368, "mcd_vs_ref": 943.678}
+{"id": "s145", "lang": "en", "utmos": 1.4856, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8421, "sim_vs_ref": 0.3336, "mcd_vs_ref": 882.302}
+{"id": "s146", "lang": "en", "utmos": 1.414, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8485, "sim_vs_ref": 0.3245, "mcd_vs_ref": 428.325}
+{"id": "s147", "lang": "en", "utmos": 1.395, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8085, "sim_vs_ref": 0.3066, "mcd_vs_ref": 370.569}
+{"id": "s148", "lang": "en", "utmos": 1.5438, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8571, "sim_vs_ref": 0.3266, "mcd_vs_ref": 851.843}
+{"id": "s149", "lang": "en", "utmos": 1.356, "asr_hyp": "Thank you. Thank you.", "wer": 1.0, "cer": 0.9082, "sim_vs_ref": 0.359, "mcd_vs_ref": 369.637}
+{"id": "s150", "lang": "en", "utmos": 1.393, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8904, "sim_vs_ref": 0.3633, "mcd_vs_ref": 402.805}
+{"id": "s151", "lang": "en", "utmos": 1.5339, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8796, "sim_vs_ref": 0.3026, "mcd_vs_ref": 918.03}
+{"id": "s152", "lang": "en", "utmos": 1.38, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8734, "sim_vs_ref": 0.3548, "mcd_vs_ref": 446.219}
+{"id": "s153", "lang": "en", "utmos": 1.503, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8605, "sim_vs_ref": 0.296, "mcd_vs_ref": 846.41}
+{"id": "s154", "lang": "en", "utmos": 1.6008, "asr_hyp": "Thank you for watching!", "wer": 0.95, "cer": 0.85, "sim_vs_ref": 0.5521, "mcd_vs_ref": 950.211}
+{"id": "s155", "lang": "en", "utmos": 1.3846, "asr_hyp": "Thank you. Thank you.", "wer": 1.0, "cer": 0.8706, "sim_vs_ref": 0.369, "mcd_vs_ref": 379.366}
+{"id": "s156", "lang": "en", "utmos": 1.3887, "asr_hyp": "Thank you for watching. Thanks for watching!", "wer": 1.0, "cer": 0.8085, "sim_vs_ref": 0.2996, "mcd_vs_ref": 416.78}
+{"id": "s157", "lang": "en", "utmos": 1.3784, "asr_hyp": "Thank you for watching. Thank you.", "wer": 0.9091, "cer": 0.8125, "sim_vs_ref": 0.3026, "mcd_vs_ref": 354.827}
+{"id": "s158", "lang": "en", "utmos": 1.4034, "asr_hyp": "Thank you. Thank you.", "wer": 1.0, "cer": 0.907, "sim_vs_ref": 0.34, "mcd_vs_ref": 409.088}
+{"id": "s159", "lang": "en", "utmos": 1.3609, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8523, "sim_vs_ref": 0.3757, "mcd_vs_ref": 408.504}
+{"id": "s160", "lang": "en", "utmos": 1.3876, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.82, "sim_vs_ref": 0.373, "mcd_vs_ref": 394.754}
+{"id": "s161", "lang": "en", "utmos": 1.4323, "asr_hyp": "Thank you for watching.", "wer": 0.9333, "cer": 0.8421, "sim_vs_ref": 0.2986, "mcd_vs_ref": 440.89}
+{"id": "s162", "lang": "en", "utmos": 1.8973, "asr_hyp": "Transcription by CastingWords", "wer": 1.0, "cer": 0.8125, "sim_vs_ref": 0.6045, "mcd_vs_ref": 901.81}
+{"id": "s163", "lang": "en", "utmos": 1.3979, "asr_hyp": "Transcription by CastingWords", "wer": 1.0, "cer": 0.7961, "sim_vs_ref": 0.417, "mcd_vs_ref": 877.309}
+{"id": "s164", "lang": "en", "utmos": 1.3861, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8391, "sim_vs_ref": 0.3375, "mcd_vs_ref": 371.51}
+{"id": "s165", "lang": "en", "utmos": 1.367, "asr_hyp": "Thank you. Thank you.", "wer": 1.0, "cer": 0.9, "sim_vs_ref": 0.3293, "mcd_vs_ref": 411.234}
+{"id": "s166", "lang": "en", "utmos": 1.375, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8783, "sim_vs_ref": 0.3659, "mcd_vs_ref": 418.943}
+{"id": "s167", "lang": "en", "utmos": 1.3931, "asr_hyp": "Thank you for watching. Thank you.", "wer": 0.9615, "cer": 0.8636, "sim_vs_ref": 0.3271, "mcd_vs_ref": 404.928}
+{"id": "s168", "lang": "en", "utmos": 1.3799, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.7273, "sim_vs_ref": 0.2628, "mcd_vs_ref": 318.552}
+{"id": "s169", "lang": "en", "utmos": 1.4037, "asr_hyp": "Thank you. Thank you.", "wer": 1.0, "cer": 0.8942, "sim_vs_ref": 0.3204, "mcd_vs_ref": 386.563}
+{"id": "s170", "lang": "en", "utmos": 1.3326, "asr_hyp": "Thank you for watching.", "wer": 0.9444, "cer": 0.8791, "sim_vs_ref": 0.3146, "mcd_vs_ref": 475.705}
+{"id": "s171", "lang": "en", "utmos": 1.3883, "asr_hyp": "Thank you. Thank you.", "wer": 1.0, "cer": 0.8889, "sim_vs_ref": 0.3062, "mcd_vs_ref": 369.954}
+{"id": "s172", "lang": "en", "utmos": 1.382, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.7975, "sim_vs_ref": 0.3651, "mcd_vs_ref": 368.043}
+{"id": "s173", "lang": "en", "utmos": 1.3871, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.814, "sim_vs_ref": 0.3386, "mcd_vs_ref": 381.777}
+{"id": "s174", "lang": "en", "utmos": 1.394, "asr_hyp": "Thank you for watching.", "wer": 0.9412, "cer": 0.8429, "sim_vs_ref": 0.3622, "mcd_vs_ref": 350.369}
+{"id": "s175", "lang": "en", "utmos": 1.3747, "asr_hyp": "Thank you for watching. Thank you.", "wer": 0.9565, "cer": 0.8381, "sim_vs_ref": 0.4027, "mcd_vs_ref": 426.023}
+{"id": "s176", "lang": "en", "utmos": 1.3702, "asr_hyp": "Thank you. Thank you.", "wer": 0.9545, "cer": 0.8972, "sim_vs_ref": 0.3689, "mcd_vs_ref": 358.91}
+{"id": "s177", "lang": "en", "utmos": 1.3701, "asr_hyp": "Thank you for watching.", "wer": 0.9444, "cer": 0.8243, "sim_vs_ref": 0.3234, "mcd_vs_ref": 386.985}
+{"id": "s178", "lang": "en", "utmos": 1.3611, "asr_hyp": "Thank you for watching.", "wer": 0.9474, "cer": 0.8082, "sim_vs_ref": 0.3342, "mcd_vs_ref": 401.324}
+{"id": "s179", "lang": "en", "utmos": 1.3691, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8868, "sim_vs_ref": 0.3521, "mcd_vs_ref": 492.175}
+{"id": "s180", "lang": "en", "utmos": 1.4903, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8333, "sim_vs_ref": 0.2886, "mcd_vs_ref": 888.562}
+{"id": "s181", "lang": "en", "utmos": 1.3554, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8533, "sim_vs_ref": 0.2976, "mcd_vs_ref": 893.784}
+{"id": "s182", "lang": "en", "utmos": 1.4107, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8879, "sim_vs_ref": 0.3407, "mcd_vs_ref": 846.398}
+{"id": "s183", "lang": "en", "utmos": 1.4083, "asr_hyp": "Transcription by CastingWords", "wer": 1.0, "cer": 0.7979, "sim_vs_ref": 0.4076, "mcd_vs_ref": 554.371}
+{"id": "s184", "lang": "en", "utmos": 1.3685, "asr_hyp": "Thank you. Thank you.", "wer": 1.0, "cer": 0.8783, "sim_vs_ref": 0.3506, "mcd_vs_ref": 396.142}
+{"id": "s185", "lang": "en", "utmos": 1.3676, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8667, "sim_vs_ref": 0.3094, "mcd_vs_ref": 895.998}
+{"id": "s186", "lang": "en", "utmos": 1.3692, "asr_hyp": "Thank you. Thank you.", "wer": 1.0, "cer": 0.8784, "sim_vs_ref": 0.3538, "mcd_vs_ref": 376.347}
+{"id": "s187", "lang": "en", "utmos": 1.3784, "asr_hyp": "Thank you. Thank you.", "wer": 0.9565, "cer": 0.875, "sim_vs_ref": 0.3754, "mcd_vs_ref": 367.806}
+{"id": "s188", "lang": "en", "utmos": 1.3771, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8364, "sim_vs_ref": 0.3308, "mcd_vs_ref": 391.449}
+{"id": "s189", "lang": "en", "utmos": 1.3173, "asr_hyp": "Thank you for watching.", "wer": 0.9583, "cer": 0.8762, "sim_vs_ref": 0.324, "mcd_vs_ref": 830.12}
+{"id": "s190", "lang": "en", "utmos": 1.3728, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8182, "sim_vs_ref": 0.3239, "mcd_vs_ref": 340.609}
+{"id": "s191", "lang": "en", "utmos": 1.374, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8033, "sim_vs_ref": 0.3319, "mcd_vs_ref": 366.536}
+{"id": "s192", "lang": "en", "utmos": 1.398, "asr_hyp": "Thank you for watching. Thank you.", "wer": 1.0, "cer": 0.8587, "sim_vs_ref": 0.357, "mcd_vs_ref": 387.624}
+{"id": "s193", "lang": "en", "utmos": 1.3612, "asr_hyp": "Thank you for watching.", "wer": 0.9167, "cer": 0.8667, "sim_vs_ref": 0.3523, "mcd_vs_ref": 465.936}
+{"id": "s194", "lang": "en", "utmos": 1.416, "asr_hyp": "Thank you.", "wer": 1.0, "cer": 0.9375, "sim_vs_ref": 0.3318, "mcd_vs_ref": 871.16}
+{"id": "s195", "lang": "en", "utmos": 1.366, "asr_hyp": "Thank you for watching.", "wer": 0.9545, "cer": 0.875, "sim_vs_ref": 0.316, "mcd_vs_ref": 466.241}
+{"id": "s196", "lang": "en", "utmos": 1.3612, "asr_hyp": "Thank you for watching.", "wer": 0.9, "cer": 0.7308, "sim_vs_ref": 0.3022, "mcd_vs_ref": 385.482}
+{"id": "s197", "lang": "en", "utmos": 1.4462, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8533, "sim_vs_ref": 0.3372, "mcd_vs_ref": 843.046}
+{"id": "s198", "lang": "en", "utmos": 1.3907, "asr_hyp": "Thank you for watching.", "wer": 0.9545, "cer": 0.8696, "sim_vs_ref": 0.2686, "mcd_vs_ref": 895.866}
+{"id": "s199", "lang": "en", "utmos": 1.386, "asr_hyp": "Thank you for watching.", "wer": 1.0, "cer": 0.8529, "sim_vs_ref": 0.3649, "mcd_vs_ref": 515.562}

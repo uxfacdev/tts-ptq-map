@@ -1,0 +1,1304 @@
+{
+ "seed": 20260918,
+ "pool": [
+  "s002",
+  "s036",
+  "s068",
+  "s074",
+  "s146",
+  "s196"
+ ],
+ "n_mos_sentences": 3,
+ "n_pair_sentences": 2,
+ "clips": {
+  "c001": {
+   "run": "supertonic_en_fp32_all_nfe8_r6k",
+   "sent": "s002",
+   "model": "Supertonic",
+   "label": "fp32",
+   "fp": true,
+   "utmos": 4.4679
+  },
+  "c002": {
+   "run": "supertonic_en_fp32_all_nfe8_r6k",
+   "sent": "s036",
+   "model": "Supertonic",
+   "label": "fp32",
+   "fp": true,
+   "utmos": 4.4672
+  },
+  "c003": {
+   "run": "supertonic_en_fp32_all_nfe8_r6k",
+   "sent": "s068",
+   "model": "Supertonic",
+   "label": "fp32",
+   "fp": true,
+   "utmos": 4.4933
+  },
+  "c004": {
+   "run": "supertonic_en_w4sim_novoc_g128_nfe8_r6k",
+   "sent": "s002",
+   "model": "Supertonic",
+   "label": "recipe W4 g128, vocoder fp",
+   "fp": false,
+   "utmos": 4.3214
+  },
+  "c005": {
+   "run": "supertonic_en_w4sim_novoc_g128_nfe8_r6k",
+   "sent": "s036",
+   "model": "Supertonic",
+   "label": "recipe W4 g128, vocoder fp",
+   "fp": false,
+   "utmos": 3.9205
+  },
+  "c006": {
+   "run": "supertonic_en_w4sim_novoc_g128_nfe8_r6k",
+   "sent": "s068",
+   "model": "Supertonic",
+   "label": "recipe W4 g128, vocoder fp",
+   "fp": false,
+   "utmos": 4.4226
+  },
+  "c007": {
+   "run": "supertonic_en_w4nbits_novoc_nfe8_r6k",
+   "sent": "s002",
+   "model": "Supertonic",
+   "label": "real int4 MatMulNBits, vocoder fp",
+   "fp": false,
+   "utmos": 4.4337
+  },
+  "c008": {
+   "run": "supertonic_en_w4nbits_novoc_nfe8_r6k",
+   "sent": "s036",
+   "model": "Supertonic",
+   "label": "real int4 MatMulNBits, vocoder fp",
+   "fp": false,
+   "utmos": 4.4228
+  },
+  "c009": {
+   "run": "supertonic_en_w4nbits_novoc_nfe8_r6k",
+   "sent": "s068",
+   "model": "Supertonic",
+   "label": "real int4 MatMulNBits, vocoder fp",
+   "fp": false,
+   "utmos": 3.9881
+  },
+  "c010": {
+   "run": "supertonic_en_dyn8_novoc_nfe8_r6k",
+   "sent": "s002",
+   "model": "Supertonic",
+   "label": "real int8, vocoder fp",
+   "fp": false,
+   "utmos": 4.4286
+  },
+  "c011": {
+   "run": "supertonic_en_dyn8_novoc_nfe8_r6k",
+   "sent": "s036",
+   "model": "Supertonic",
+   "label": "real int8, vocoder fp",
+   "fp": false,
+   "utmos": 4.4558
+  },
+  "c012": {
+   "run": "supertonic_en_dyn8_novoc_nfe8_r6k",
+   "sent": "s068",
+   "model": "Supertonic",
+   "label": "real int8, vocoder fp",
+   "fp": false,
+   "utmos": 4.4591
+  },
+  "c013": {
+   "run": "supertonic_en_w4sim_all_nfe8_r6k",
+   "sent": "s002",
+   "model": "Supertonic",
+   "label": "W4 all (collapse)",
+   "fp": false,
+   "utmos": 1.4671
+  },
+  "c014": {
+   "run": "supertonic_en_w4sim_all_nfe8_r6k",
+   "sent": "s036",
+   "model": "Supertonic",
+   "label": "W4 all (collapse)",
+   "fp": false,
+   "utmos": 1.6593
+  },
+  "c015": {
+   "run": "supertonic_en_w4sim_all_nfe8_r6k",
+   "sent": "s068",
+   "model": "Supertonic",
+   "label": "W4 all (collapse)",
+   "fp": false,
+   "utmos": 1.8293
+  },
+  "c016": {
+   "run": "omnivoice_en_fp16_all_nfe32_cuda",
+   "sent": "s074",
+   "model": "OmniVoice",
+   "label": "fp16",
+   "fp": true,
+   "utmos": 4.5272
+  },
+  "c017": {
+   "run": "omnivoice_en_fp16_all_nfe32_cuda",
+   "sent": "s146",
+   "model": "OmniVoice",
+   "label": "fp16",
+   "fp": true,
+   "utmos": 4.4389
+  },
+  "c018": {
+   "run": "omnivoice_en_fp16_all_nfe32_cuda",
+   "sent": "s196",
+   "model": "OmniVoice",
+   "label": "fp16",
+   "fp": true,
+   "utmos": 4.4153
+  },
+  "c019": {
+   "run": "omnivoice_en_mixed_lm4head8_g128_nfe32_cuda",
+   "sent": "s074",
+   "model": "OmniVoice",
+   "label": "recipe LM W4 g128, head W8",
+   "fp": false,
+   "utmos": 4.4731
+  },
+  "c020": {
+   "run": "omnivoice_en_mixed_lm4head8_g128_nfe32_cuda",
+   "sent": "s146",
+   "model": "OmniVoice",
+   "label": "recipe LM W4 g128, head W8",
+   "fp": false,
+   "utmos": 4.4245
+  },
+  "c021": {
+   "run": "omnivoice_en_mixed_lm4head8_g128_nfe32_cuda",
+   "sent": "s196",
+   "model": "OmniVoice",
+   "label": "recipe LM W4 g128, head W8",
+   "fp": false,
+   "utmos": 4.173
+  },
+  "c022": {
+   "run": "omnivoice_en_int4wo_lm_nfe32_cuda",
+   "sent": "s074",
+   "model": "OmniVoice",
+   "label": "real int4 LM",
+   "fp": false,
+   "utmos": 4.3903
+  },
+  "c023": {
+   "run": "omnivoice_en_int4wo_lm_nfe32_cuda",
+   "sent": "s146",
+   "model": "OmniVoice",
+   "label": "real int4 LM",
+   "fp": false,
+   "utmos": 4.3729
+  },
+  "c024": {
+   "run": "omnivoice_en_int4wo_lm_nfe32_cuda",
+   "sent": "s196",
+   "model": "OmniVoice",
+   "label": "real int4 LM",
+   "fp": false,
+   "utmos": 3.7459
+  },
+  "c025": {
+   "run": "omnivoice_en_w4g128_all_nfe32_cuda",
+   "sent": "s074",
+   "model": "OmniVoice",
+   "label": "W4 g128 all",
+   "fp": false,
+   "utmos": 3.4702
+  },
+  "c026": {
+   "run": "omnivoice_en_w4g128_all_nfe32_cuda",
+   "sent": "s146",
+   "model": "OmniVoice",
+   "label": "W4 g128 all",
+   "fp": false,
+   "utmos": 3.9727
+  },
+  "c027": {
+   "run": "omnivoice_en_w4g128_all_nfe32_cuda",
+   "sent": "s196",
+   "model": "OmniVoice",
+   "label": "W4 g128 all",
+   "fp": false,
+   "utmos": 3.7013
+  },
+  "c028": {
+   "run": "omnivoice_en_w4_all_nfe32_cuda",
+   "sent": "s074",
+   "model": "OmniVoice",
+   "label": "W4 per-channel all",
+   "fp": false,
+   "utmos": 1.3009
+  },
+  "c029": {
+   "run": "omnivoice_en_w4_all_nfe32_cuda",
+   "sent": "s146",
+   "model": "OmniVoice",
+   "label": "W4 per-channel all",
+   "fp": false,
+   "utmos": 3.0891
+  },
+  "c030": {
+   "run": "omnivoice_en_w4_all_nfe32_cuda",
+   "sent": "s196",
+   "model": "OmniVoice",
+   "label": "W4 per-channel all",
+   "fp": false,
+   "utmos": 2.4546
+  },
+  "c031": {
+   "run": "kokoro_en_fp32_all",
+   "sent": "s002",
+   "model": "Kokoro",
+   "label": "fp32",
+   "fp": true,
+   "utmos": 4.4946
+  },
+  "c032": {
+   "run": "kokoro_en_fp32_all",
+   "sent": "s036",
+   "model": "Kokoro",
+   "label": "fp32",
+   "fp": true,
+   "utmos": 4.5086
+  },
+  "c033": {
+   "run": "kokoro_en_fp32_all",
+   "sent": "s068",
+   "model": "Kokoro",
+   "label": "fp32",
+   "fp": true,
+   "utmos": 4.4962
+  },
+  "c034": {
+   "run": "kokoro_en_dyn8_all",
+   "sent": "s002",
+   "model": "Kokoro",
+   "label": "real int8 all",
+   "fp": false,
+   "utmos": 4.5036
+  },
+  "c035": {
+   "run": "kokoro_en_dyn8_all",
+   "sent": "s036",
+   "model": "Kokoro",
+   "label": "real int8 all",
+   "fp": false,
+   "utmos": 4.4989
+  },
+  "c036": {
+   "run": "kokoro_en_dyn8_all",
+   "sent": "s068",
+   "model": "Kokoro",
+   "label": "real int8 all",
+   "fp": false,
+   "utmos": 4.4995
+  },
+  "c037": {
+   "run": "kokoro_en_w4_all_g128",
+   "sent": "s002",
+   "model": "Kokoro",
+   "label": "W4 g128 all",
+   "fp": false,
+   "utmos": 4.4968
+  },
+  "c038": {
+   "run": "kokoro_en_w4_all_g128",
+   "sent": "s036",
+   "model": "Kokoro",
+   "label": "W4 g128 all",
+   "fp": false,
+   "utmos": 4.496
+  },
+  "c039": {
+   "run": "kokoro_en_w4_all_g128",
+   "sent": "s068",
+   "model": "Kokoro",
+   "label": "W4 g128 all",
+   "fp": false,
+   "utmos": 4.4988
+  },
+  "c040": {
+   "run": "f5_en_fp32_all_nfe32",
+   "sent": "s074",
+   "model": "F5-TTS",
+   "label": "fp32",
+   "fp": true,
+   "utmos": 4.5032
+  },
+  "c041": {
+   "run": "f5_en_fp32_all_nfe32",
+   "sent": "s146",
+   "model": "F5-TTS",
+   "label": "fp32",
+   "fp": true,
+   "utmos": 4.3861
+  },
+  "c042": {
+   "run": "f5_en_fp32_all_nfe32",
+   "sent": "s196",
+   "model": "F5-TTS",
+   "label": "fp32",
+   "fp": true,
+   "utmos": 4.4907
+  },
+  "c043": {
+   "run": "f5_en_w4_vocoder_gptq_g128_nfe32",
+   "sent": "s074",
+   "model": "F5-TTS",
+   "label": "vocoder W4 g128 GPTQ",
+   "fp": false,
+   "utmos": 4.4613
+  },
+  "c044": {
+   "run": "f5_en_w4_vocoder_gptq_g128_nfe32",
+   "sent": "s146",
+   "model": "F5-TTS",
+   "label": "vocoder W4 g128 GPTQ",
+   "fp": false,
+   "utmos": 4.2681
+  },
+  "c045": {
+   "run": "f5_en_w4_vocoder_gptq_g128_nfe32",
+   "sent": "s196",
+   "model": "F5-TTS",
+   "label": "vocoder W4 g128 GPTQ",
+   "fp": false,
+   "utmos": 4.4439
+  },
+  "c046": {
+   "run": "f5_en_w4_vocoder_nfe32",
+   "sent": "s074",
+   "model": "F5-TTS",
+   "label": "vocoder W4 per-channel",
+   "fp": false,
+   "utmos": 3.879
+  },
+  "c047": {
+   "run": "f5_en_w4_vocoder_nfe32",
+   "sent": "s146",
+   "model": "F5-TTS",
+   "label": "vocoder W4 per-channel",
+   "fp": false,
+   "utmos": 3.3549
+  },
+  "c048": {
+   "run": "f5_en_w4_vocoder_nfe32",
+   "sent": "s196",
+   "model": "F5-TTS",
+   "label": "vocoder W4 per-channel",
+   "fp": false,
+   "utmos": 3.7464
+  },
+  "c049": {
+   "run": "f5_en_w4_all_nfe32",
+   "sent": "s074",
+   "model": "F5-TTS",
+   "label": "W4 all",
+   "fp": false,
+   "utmos": 3.4143
+  },
+  "c050": {
+   "run": "f5_en_w4_all_nfe32",
+   "sent": "s146",
+   "model": "F5-TTS",
+   "label": "W4 all",
+   "fp": false,
+   "utmos": 2.9564
+  },
+  "c051": {
+   "run": "f5_en_w4_all_nfe32",
+   "sent": "s196",
+   "model": "F5-TTS",
+   "label": "W4 all",
+   "fp": false,
+   "utmos": 3.2709
+  },
+  "c052": {
+   "run": "kyutai_en_fp_all",
+   "sent": "s002",
+   "model": "Kyutai",
+   "label": "fp",
+   "fp": true,
+   "utmos": 4.2912
+  },
+  "c053": {
+   "run": "kyutai_en_fp_all",
+   "sent": "s036",
+   "model": "Kyutai",
+   "label": "fp",
+   "fp": true,
+   "utmos": 4.0803
+  },
+  "c054": {
+   "run": "kyutai_en_fp_all",
+   "sent": "s068",
+   "model": "Kyutai",
+   "label": "fp",
+   "fp": true,
+   "utmos": 4.2521
+  },
+  "c055": {
+   "run": "kyutai_en_w4_depformer_gptq_g128",
+   "sent": "s002",
+   "model": "Kyutai",
+   "label": "depth transformer W4 g128 GPTQ",
+   "fp": false,
+   "utmos": 4.203
+  },
+  "c056": {
+   "run": "kyutai_en_w4_depformer_gptq_g128",
+   "sent": "s036",
+   "model": "Kyutai",
+   "label": "depth transformer W4 g128 GPTQ",
+   "fp": false,
+   "utmos": 4.2085
+  },
+  "c057": {
+   "run": "kyutai_en_w4_depformer_gptq_g128",
+   "sent": "s068",
+   "model": "Kyutai",
+   "label": "depth transformer W4 g128 GPTQ",
+   "fp": false,
+   "utmos": 3.8878
+  },
+  "c058": {
+   "run": "kyutai_en_mixed_dep8codec8",
+   "sent": "s002",
+   "model": "Kyutai",
+   "label": "recipe depth transformer and codec W8",
+   "fp": false,
+   "utmos": 3.8698
+  },
+  "c059": {
+   "run": "kyutai_en_mixed_dep8codec8",
+   "sent": "s036",
+   "model": "Kyutai",
+   "label": "recipe depth transformer and codec W8",
+   "fp": false,
+   "utmos": 3.6021
+  },
+  "c060": {
+   "run": "kyutai_en_mixed_dep8codec8",
+   "sent": "s068",
+   "model": "Kyutai",
+   "label": "recipe depth transformer and codec W8",
+   "fp": false,
+   "utmos": 4.0146
+  },
+  "c061": {
+   "run": "kyutai_en_w4_depformer",
+   "sent": "s002",
+   "model": "Kyutai",
+   "label": "depth transformer W4 (collapse)",
+   "fp": false,
+   "utmos": 1.2394
+  },
+  "c062": {
+   "run": "kyutai_en_w4_depformer",
+   "sent": "s036",
+   "model": "Kyutai",
+   "label": "depth transformer W4 (collapse)",
+   "fp": false,
+   "utmos": 1.2343
+  },
+  "c063": {
+   "run": "kyutai_en_w4_depformer",
+   "sent": "s068",
+   "model": "Kyutai",
+   "label": "depth transformer W4 (collapse)",
+   "fp": false,
+   "utmos": 1.2484
+  },
+  "c064": {
+   "run": "chatterbox_en_fp_all",
+   "sent": "s074",
+   "model": "Chatterbox",
+   "label": "fp",
+   "fp": true,
+   "utmos": 4.4467
+  },
+  "c065": {
+   "run": "chatterbox_en_fp_all",
+   "sent": "s146",
+   "model": "Chatterbox",
+   "label": "fp",
+   "fp": true,
+   "utmos": 4.0321
+  },
+  "c066": {
+   "run": "chatterbox_en_fp_all",
+   "sent": "s196",
+   "model": "Chatterbox",
+   "label": "fp",
+   "fp": true,
+   "utmos": 4.463
+  },
+  "c067": {
+   "run": "chatterbox_en_mixed_t3-4_s3gen8",
+   "sent": "s074",
+   "model": "Chatterbox",
+   "label": "recipe T3 W4, S3Gen W8",
+   "fp": false,
+   "utmos": 4.4761
+  },
+  "c068": {
+   "run": "chatterbox_en_mixed_t3-4_s3gen8",
+   "sent": "s146",
+   "model": "Chatterbox",
+   "label": "recipe T3 W4, S3Gen W8",
+   "fp": false,
+   "utmos": 4.412
+  },
+  "c069": {
+   "run": "chatterbox_en_mixed_t3-4_s3gen8",
+   "sent": "s196",
+   "model": "Chatterbox",
+   "label": "recipe T3 W4, S3Gen W8",
+   "fp": false,
+   "utmos": 4.3926
+  },
+  "c070": {
+   "run": "chatterbox_en_w4_flow",
+   "sent": "s074",
+   "model": "Chatterbox",
+   "label": "flow decoder W4",
+   "fp": false,
+   "utmos": 2.0575
+  },
+  "c071": {
+   "run": "chatterbox_en_w4_flow",
+   "sent": "s146",
+   "model": "Chatterbox",
+   "label": "flow decoder W4",
+   "fp": false,
+   "utmos": 2.0581
+  },
+  "c072": {
+   "run": "chatterbox_en_w4_flow",
+   "sent": "s196",
+   "model": "Chatterbox",
+   "label": "flow decoder W4",
+   "fp": false,
+   "utmos": 2.9756
+  },
+  "c073": {
+   "run": "chatterbox_en_w4_all",
+   "sent": "s074",
+   "model": "Chatterbox",
+   "label": "W4 all (collapse)",
+   "fp": false,
+   "utmos": 1.3904
+  },
+  "c074": {
+   "run": "chatterbox_en_w4_all",
+   "sent": "s146",
+   "model": "Chatterbox",
+   "label": "W4 all (collapse)",
+   "fp": false,
+   "utmos": 1.3316
+  },
+  "c075": {
+   "run": "chatterbox_en_w4_all",
+   "sent": "s196",
+   "model": "Chatterbox",
+   "label": "W4 all (collapse)",
+   "fp": false,
+   "utmos": 1.383
+  },
+  "c076": {
+   "run": "voxcpm_en_fp_all",
+   "sent": "s002",
+   "model": "VoxCPM",
+   "label": "fp",
+   "fp": true,
+   "utmos": 4.3845
+  },
+  "c077": {
+   "run": "voxcpm_en_fp_all",
+   "sent": "s036",
+   "model": "VoxCPM",
+   "label": "fp",
+   "fp": true,
+   "utmos": 4.3051
+  },
+  "c078": {
+   "run": "voxcpm_en_fp_all",
+   "sent": "s068",
+   "model": "VoxCPM",
+   "label": "fp",
+   "fp": true,
+   "utmos": 3.5361
+  },
+  "c079": {
+   "run": "voxcpm_en_mixed_lm4g128_dit8_vae8",
+   "sent": "s002",
+   "model": "VoxCPM",
+   "label": "recipe DiT and VAE W8, rest W4 g128",
+   "fp": false,
+   "utmos": 3.4965
+  },
+  "c080": {
+   "run": "voxcpm_en_mixed_lm4g128_dit8_vae8",
+   "sent": "s036",
+   "model": "VoxCPM",
+   "label": "recipe DiT and VAE W8, rest W4 g128",
+   "fp": false,
+   "utmos": 3.5865
+  },
+  "c081": {
+   "run": "voxcpm_en_mixed_lm4g128_dit8_vae8",
+   "sent": "s068",
+   "model": "VoxCPM",
+   "label": "recipe DiT and VAE W8, rest W4 g128",
+   "fp": false,
+   "utmos": 3.5822
+  },
+  "c082": {
+   "run": "voxcpm_en_w4_dit_gptq_g128",
+   "sent": "s002",
+   "model": "VoxCPM",
+   "label": "DiT W4 g128 GPTQ",
+   "fp": false,
+   "utmos": 4.0582
+  },
+  "c083": {
+   "run": "voxcpm_en_w4_dit_gptq_g128",
+   "sent": "s036",
+   "model": "VoxCPM",
+   "label": "DiT W4 g128 GPTQ",
+   "fp": false,
+   "utmos": 3.535
+  },
+  "c084": {
+   "run": "voxcpm_en_w4_dit_gptq_g128",
+   "sent": "s068",
+   "model": "VoxCPM",
+   "label": "DiT W4 g128 GPTQ",
+   "fp": false,
+   "utmos": 3.5373
+  },
+  "c085": {
+   "run": "voxcpm_en_w4_dit",
+   "sent": "s002",
+   "model": "VoxCPM",
+   "label": "DiT W4 (collapse)",
+   "fp": false,
+   "utmos": 1.2616
+  },
+  "c086": {
+   "run": "voxcpm_en_w4_dit",
+   "sent": "s036",
+   "model": "VoxCPM",
+   "label": "DiT W4 (collapse)",
+   "fp": false,
+   "utmos": 1.2586
+  },
+  "c087": {
+   "run": "voxcpm_en_w4_dit",
+   "sent": "s068",
+   "model": "VoxCPM",
+   "label": "DiT W4 (collapse)",
+   "fp": false,
+   "utmos": 1.2432
+  },
+  "c088": {
+   "run": "orpheus_en_fp_all",
+   "sent": "s074",
+   "model": "Orpheus",
+   "label": "fp",
+   "fp": true,
+   "utmos": 3.9644
+  },
+  "c089": {
+   "run": "orpheus_en_fp_all",
+   "sent": "s146",
+   "model": "Orpheus",
+   "label": "fp",
+   "fp": true,
+   "utmos": 4.2254
+  },
+  "c090": {
+   "run": "orpheus_en_fp_all",
+   "sent": "s196",
+   "model": "Orpheus",
+   "label": "fp",
+   "fp": true,
+   "utmos": 4.191
+  },
+  "c091": {
+   "run": "orpheus_en_int4wo_compiled",
+   "sent": "s074",
+   "model": "Orpheus",
+   "label": "real int4 LM",
+   "fp": false,
+   "utmos": 4.4107
+  },
+  "c092": {
+   "run": "orpheus_en_int4wo_compiled",
+   "sent": "s146",
+   "model": "Orpheus",
+   "label": "real int4 LM",
+   "fp": false,
+   "utmos": 4.3514
+  },
+  "c093": {
+   "run": "orpheus_en_int4wo_compiled",
+   "sent": "s196",
+   "model": "Orpheus",
+   "label": "real int4 LM",
+   "fp": false,
+   "utmos": 4.1526
+  },
+  "c094": {
+   "run": "orpheus_en_w4_all",
+   "sent": "s074",
+   "model": "Orpheus",
+   "label": "W4 all",
+   "fp": false,
+   "utmos": 4.149
+  },
+  "c095": {
+   "run": "orpheus_en_w4_all",
+   "sent": "s146",
+   "model": "Orpheus",
+   "label": "W4 all",
+   "fp": false,
+   "utmos": 3.6523
+  },
+  "c096": {
+   "run": "orpheus_en_w4_all",
+   "sent": "s196",
+   "model": "Orpheus",
+   "label": "W4 all",
+   "fp": false,
+   "utmos": 3.8675
+  },
+  "c097": {
+   "run": "supertonic_en_fp32_all_nfe8_r6k",
+   "sent": "s074",
+   "model": "Supertonic",
+   "label": "fp32",
+   "fp": true,
+   "utmos": 4.495
+  },
+  "c098": {
+   "run": "supertonic_en_w4sim_novoc_g128_nfe8_r6k",
+   "sent": "s074",
+   "model": "Supertonic",
+   "label": "recipe W4 g128, vocoder fp",
+   "fp": false,
+   "utmos": 4.4487
+  },
+  "c099": {
+   "run": "supertonic_en_fp32_all_nfe8_r6k",
+   "sent": "s146",
+   "model": "Supertonic",
+   "label": "fp32",
+   "fp": true,
+   "utmos": 4.538
+  },
+  "c100": {
+   "run": "supertonic_en_w4sim_novoc_g128_nfe8_r6k",
+   "sent": "s146",
+   "model": "Supertonic",
+   "label": "recipe W4 g128, vocoder fp",
+   "fp": false,
+   "utmos": 4.3786
+  },
+  "c101": {
+   "run": "supertonic_en_w4nbits_novoc_nfe8_r6k",
+   "sent": "s074",
+   "model": "Supertonic",
+   "label": "real int4 MatMulNBits, vocoder fp",
+   "fp": false,
+   "utmos": 4.4915
+  },
+  "c102": {
+   "run": "supertonic_en_w4nbits_novoc_nfe8_r6k",
+   "sent": "s146",
+   "model": "Supertonic",
+   "label": "real int4 MatMulNBits, vocoder fp",
+   "fp": false,
+   "utmos": 4.4552
+  },
+  "c103": {
+   "run": "omnivoice_en_fp16_all_nfe32_cuda",
+   "sent": "s002",
+   "model": "OmniVoice",
+   "label": "fp16",
+   "fp": true,
+   "utmos": 4.1691
+  },
+  "c104": {
+   "run": "omnivoice_en_mixed_lm4head8_g128_nfe32_cuda",
+   "sent": "s002",
+   "model": "OmniVoice",
+   "label": "recipe LM W4 g128, head W8",
+   "fp": false,
+   "utmos": 3.9109
+  },
+  "c105": {
+   "run": "omnivoice_en_fp16_all_nfe32_cuda",
+   "sent": "s036",
+   "model": "OmniVoice",
+   "label": "fp16",
+   "fp": true,
+   "utmos": 4.4425
+  },
+  "c106": {
+   "run": "omnivoice_en_mixed_lm4head8_g128_nfe32_cuda",
+   "sent": "s036",
+   "model": "OmniVoice",
+   "label": "recipe LM W4 g128, head W8",
+   "fp": false,
+   "utmos": 3.8752
+  },
+  "c107": {
+   "run": "omnivoice_en_int4wo_lm_nfe32_cuda",
+   "sent": "s002",
+   "model": "OmniVoice",
+   "label": "real int4 LM",
+   "fp": false,
+   "utmos": 3.802
+  },
+  "c108": {
+   "run": "omnivoice_en_int4wo_lm_nfe32_cuda",
+   "sent": "s036",
+   "model": "OmniVoice",
+   "label": "real int4 LM",
+   "fp": false,
+   "utmos": 4.3457
+  },
+  "c109": {
+   "run": "kokoro_en_fp32_all",
+   "sent": "s074",
+   "model": "Kokoro",
+   "label": "fp32",
+   "fp": true,
+   "utmos": 4.5257
+  },
+  "c110": {
+   "run": "kokoro_en_dyn8_all",
+   "sent": "s074",
+   "model": "Kokoro",
+   "label": "real int8 all",
+   "fp": false,
+   "utmos": 4.5254
+  },
+  "c111": {
+   "run": "kokoro_en_fp32_all",
+   "sent": "s146",
+   "model": "Kokoro",
+   "label": "fp32",
+   "fp": true,
+   "utmos": 4.4607
+  },
+  "c112": {
+   "run": "kokoro_en_dyn8_all",
+   "sent": "s146",
+   "model": "Kokoro",
+   "label": "real int8 all",
+   "fp": false,
+   "utmos": 4.5241
+  },
+  "c113": {
+   "run": "f5_en_fp32_all_nfe32",
+   "sent": "s002",
+   "model": "F5-TTS",
+   "label": "fp32",
+   "fp": true,
+   "utmos": 4.4589
+  },
+  "c114": {
+   "run": "f5_en_w4_vocoder_gptq_g128_nfe32",
+   "sent": "s002",
+   "model": "F5-TTS",
+   "label": "vocoder W4 g128 GPTQ",
+   "fp": false,
+   "utmos": 4.4204
+  },
+  "c115": {
+   "run": "f5_en_fp32_all_nfe32",
+   "sent": "s036",
+   "model": "F5-TTS",
+   "label": "fp32",
+   "fp": true,
+   "utmos": 4.4435
+  },
+  "c116": {
+   "run": "f5_en_w4_vocoder_gptq_g128_nfe32",
+   "sent": "s036",
+   "model": "F5-TTS",
+   "label": "vocoder W4 g128 GPTQ",
+   "fp": false,
+   "utmos": 4.4015
+  },
+  "c117": {
+   "run": "kyutai_en_fp_all",
+   "sent": "s074",
+   "model": "Kyutai",
+   "label": "fp",
+   "fp": true,
+   "utmos": 3.9717
+  },
+  "c118": {
+   "run": "kyutai_en_w4_depformer_gptq_g128",
+   "sent": "s074",
+   "model": "Kyutai",
+   "label": "depth transformer W4 g128 GPTQ",
+   "fp": false,
+   "utmos": 4.3281
+  },
+  "c119": {
+   "run": "kyutai_en_fp_all",
+   "sent": "s146",
+   "model": "Kyutai",
+   "label": "fp",
+   "fp": true,
+   "utmos": 4.2735
+  },
+  "c120": {
+   "run": "kyutai_en_w4_depformer_gptq_g128",
+   "sent": "s146",
+   "model": "Kyutai",
+   "label": "depth transformer W4 g128 GPTQ",
+   "fp": false,
+   "utmos": 4.1592
+  },
+  "c121": {
+   "run": "chatterbox_en_fp_all",
+   "sent": "s002",
+   "model": "Chatterbox",
+   "label": "fp",
+   "fp": true,
+   "utmos": 4.445
+  },
+  "c122": {
+   "run": "chatterbox_en_mixed_t3-4_s3gen8",
+   "sent": "s002",
+   "model": "Chatterbox",
+   "label": "recipe T3 W4, S3Gen W8",
+   "fp": false,
+   "utmos": 4.4298
+  },
+  "c123": {
+   "run": "chatterbox_en_fp_all",
+   "sent": "s036",
+   "model": "Chatterbox",
+   "label": "fp",
+   "fp": true,
+   "utmos": 4.4896
+  },
+  "c124": {
+   "run": "chatterbox_en_mixed_t3-4_s3gen8",
+   "sent": "s036",
+   "model": "Chatterbox",
+   "label": "recipe T3 W4, S3Gen W8",
+   "fp": false,
+   "utmos": 4.4485
+  },
+  "c125": {
+   "run": "voxcpm_en_fp_all",
+   "sent": "s074",
+   "model": "VoxCPM",
+   "label": "fp",
+   "fp": true,
+   "utmos": 3.8642
+  },
+  "c126": {
+   "run": "voxcpm_en_mixed_lm4g128_dit8_vae8",
+   "sent": "s074",
+   "model": "VoxCPM",
+   "label": "recipe DiT and VAE W8, rest W4 g128",
+   "fp": false,
+   "utmos": 1.9748
+  },
+  "c127": {
+   "run": "voxcpm_en_fp_all",
+   "sent": "s146",
+   "model": "VoxCPM",
+   "label": "fp",
+   "fp": true,
+   "utmos": 4.3212
+  },
+  "c128": {
+   "run": "voxcpm_en_mixed_lm4g128_dit8_vae8",
+   "sent": "s146",
+   "model": "VoxCPM",
+   "label": "recipe DiT and VAE W8, rest W4 g128",
+   "fp": false,
+   "utmos": 2.4076
+  },
+  "c129": {
+   "run": "orpheus_en_fp_all",
+   "sent": "s002",
+   "model": "Orpheus",
+   "label": "fp",
+   "fp": true,
+   "utmos": 4.0391
+  },
+  "c130": {
+   "run": "orpheus_en_int4wo_compiled",
+   "sent": "s002",
+   "model": "Orpheus",
+   "label": "real int4 LM",
+   "fp": false,
+   "utmos": 4.315
+  },
+  "c131": {
+   "run": "orpheus_en_fp_all",
+   "sent": "s036",
+   "model": "Orpheus",
+   "label": "fp",
+   "fp": true,
+   "utmos": 4.3088
+  },
+  "c132": {
+   "run": "orpheus_en_int4wo_compiled",
+   "sent": "s036",
+   "model": "Orpheus",
+   "label": "real int4 LM",
+   "fp": false,
+   "utmos": 4.2772
+  }
+ },
+ "mos_items": [
+  "c001",
+  "c002",
+  "c003",
+  "c004",
+  "c005",
+  "c006",
+  "c007",
+  "c008",
+  "c009",
+  "c010",
+  "c011",
+  "c012",
+  "c013",
+  "c014",
+  "c015",
+  "c016",
+  "c017",
+  "c018",
+  "c019",
+  "c020",
+  "c021",
+  "c022",
+  "c023",
+  "c024",
+  "c025",
+  "c026",
+  "c027",
+  "c028",
+  "c029",
+  "c030",
+  "c031",
+  "c032",
+  "c033",
+  "c034",
+  "c035",
+  "c036",
+  "c037",
+  "c038",
+  "c039",
+  "c040",
+  "c041",
+  "c042",
+  "c043",
+  "c044",
+  "c045",
+  "c046",
+  "c047",
+  "c048",
+  "c049",
+  "c050",
+  "c051",
+  "c052",
+  "c053",
+  "c054",
+  "c055",
+  "c056",
+  "c057",
+  "c058",
+  "c059",
+  "c060",
+  "c061",
+  "c062",
+  "c063",
+  "c064",
+  "c065",
+  "c066",
+  "c067",
+  "c068",
+  "c069",
+  "c070",
+  "c071",
+  "c072",
+  "c073",
+  "c074",
+  "c075",
+  "c076",
+  "c077",
+  "c078",
+  "c079",
+  "c080",
+  "c081",
+  "c082",
+  "c083",
+  "c084",
+  "c085",
+  "c086",
+  "c087",
+  "c088",
+  "c089",
+  "c090",
+  "c091",
+  "c092",
+  "c093",
+  "c094",
+  "c095",
+  "c096"
+ ],
+ "repeats": [
+  "c040",
+  "c020"
+ ],
+ "pairs": [
+  {
+   "id": "p01",
+   "fp": "c097",
+   "cand": "c098",
+   "sent": "s074"
+  },
+  {
+   "id": "p02",
+   "fp": "c099",
+   "cand": "c100",
+   "sent": "s146"
+  },
+  {
+   "id": "p03",
+   "fp": "c097",
+   "cand": "c101",
+   "sent": "s074"
+  },
+  {
+   "id": "p04",
+   "fp": "c099",
+   "cand": "c102",
+   "sent": "s146"
+  },
+  {
+   "id": "p05",
+   "fp": "c103",
+   "cand": "c104",
+   "sent": "s002"
+  },
+  {
+   "id": "p06",
+   "fp": "c105",
+   "cand": "c106",
+   "sent": "s036"
+  },
+  {
+   "id": "p07",
+   "fp": "c103",
+   "cand": "c107",
+   "sent": "s002"
+  },
+  {
+   "id": "p08",
+   "fp": "c105",
+   "cand": "c108",
+   "sent": "s036"
+  },
+  {
+   "id": "p09",
+   "fp": "c109",
+   "cand": "c110",
+   "sent": "s074"
+  },
+  {
+   "id": "p10",
+   "fp": "c111",
+   "cand": "c112",
+   "sent": "s146"
+  },
+  {
+   "id": "p11",
+   "fp": "c113",
+   "cand": "c114",
+   "sent": "s002"
+  },
+  {
+   "id": "p12",
+   "fp": "c115",
+   "cand": "c116",
+   "sent": "s036"
+  },
+  {
+   "id": "p13",
+   "fp": "c117",
+   "cand": "c118",
+   "sent": "s074"
+  },
+  {
+   "id": "p14",
+   "fp": "c119",
+   "cand": "c120",
+   "sent": "s146"
+  },
+  {
+   "id": "p15",
+   "fp": "c121",
+   "cand": "c122",
+   "sent": "s002"
+  },
+  {
+   "id": "p16",
+   "fp": "c123",
+   "cand": "c124",
+   "sent": "s036"
+  },
+  {
+   "id": "p17",
+   "fp": "c125",
+   "cand": "c126",
+   "sent": "s074"
+  },
+  {
+   "id": "p18",
+   "fp": "c127",
+   "cand": "c128",
+   "sent": "s146"
+  },
+  {
+   "id": "p19",
+   "fp": "c129",
+   "cand": "c130",
+   "sent": "s002"
+  },
+  {
+   "id": "p20",
+   "fp": "c131",
+   "cand": "c132",
+   "sent": "s036"
+  }
+ ],
+ "encoding": "ffmpeg loudnorm I=-23 TP=-2 LRA=11, libmp3lame 128k, native sample rate",
+ "texts": {
+  "s002": "The find also grants insight into the evolution of feathers in birds.",
+  "s036": "The show originally featured amateur voice actors, local to East Texas.",
+  "s068": "When you call someone who is thousands of miles away, you are using a satellite.",
+  "s074": "So, it is likely that the notation was added simply as a label.",
+  "s146": "Smaller tournaments and matches can also be seen here at other times of the year.",
+  "s196": "They also define routes for popular hiking and cycling trails."
+ }
+}

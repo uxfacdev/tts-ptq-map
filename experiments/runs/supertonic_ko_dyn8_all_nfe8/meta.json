@@ -1,0 +1,31 @@
+{
+ "config": {
+  "model": "supertonic-3",
+  "runner": "run_supertonic",
+  "lang": "ko",
+  "voice": "F3",
+  "steps": 8,
+  "quant": "dyn8",
+  "components": [
+   "text_encoder",
+   "duration_predictor",
+   "vector_estimator",
+   "vocoder"
+  ],
+  "scheme": null,
+  "bits_map": null,
+  "sample_rate": 44100,
+  "load_s": 0.48,
+  "threads": null,
+  "seed_base": 77000
+ },
+ "summary": {
+  "n_utts": 200,
+  "total_gen_s": 568.31,
+  "total_audio_s": 1713.98,
+  "rtf_overall": 0.3316,
+  "peak_rss_mb": 379.5,
+  "platform": "macOS-26.4.1-arm64-arm-64bit",
+  "machine": "arm64"
+ }
+}

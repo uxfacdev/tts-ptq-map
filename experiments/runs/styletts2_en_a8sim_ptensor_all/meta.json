@@ -1,0 +1,190 @@
+{
+ "config": {
+  "act_report": {
+   "mode": "torch_act_fakequant",
+   "act_bits": 8,
+   "act_scheme": "per_tensor",
+   "n_sites": 196,
+   "per_root": {
+    "text_encoder": {
+     "mode": "torch_act_fakequant",
+     "act_bits": 8,
+     "act_scheme": "per_tensor",
+     "n_sites": 3,
+     "n_skipped": 0,
+     "sites_by_type": {
+      "Conv1d": 3
+     },
+     "lstm_modules_not_hooked": 1,
+     "hooked_modules_head": [
+      "cnn.0.0",
+      "cnn.1.0",
+      "cnn.2.0"
+     ]
+    },
+    "bert": {
+     "mode": "torch_act_fakequant",
+     "act_bits": 8,
+     "act_scheme": "per_tensor",
+     "n_sites": 8,
+     "n_skipped": 0,
+     "sites_by_type": {
+      "Linear": 8
+     },
+     "lstm_modules_not_hooked": 0,
+     "hooked_modules_head": [
+      "encoder.embedding_hidden_mapping_in",
+      "encoder.albert_layer_groups.0.albert_layers.0.attention.query",
+      "encoder.albert_layer_groups.0.albert_layers.0.attention.key",
+      "encoder.albert_layer_groups.0.albert_layers.0.attention.value",
+      "encoder.albert_layer_groups.0.albert_layers.0.attention.dense",
+      "encoder.albert_layer_groups.0.albert_layers.0.ffn",
+      "encoder.albert_layer_groups.0.albert_layers.0.ffn_output",
+      "pooler"
+     ]
+    },
+    "bert_encoder": {
+     "mode": "torch_act_fakequant",
+     "act_bits": 8,
+     "act_scheme": "per_tensor",
+     "n_sites": 1,
+     "n_skipped": 0,
+     "sites_by_type": {
+      "Linear": 1
+     },
+     "lstm_modules_not_hooked": 0,
+     "hooked_modules_head": [
+      ""
+     ]
+    },
+    "predictor": {
+     "mode": "torch_act_fakequant",
+     "act_bits": 8,
+     "act_scheme": "per_tensor",
+     "n_sites": 34,
+     "n_skipped": 0,
+     "sites_by_type": {
+      "Linear": 16,
+      "Conv1d": 16,
+      "ConvTranspose1d": 2
+     },
+     "lstm_modules_not_hooked": 5,
+     "hooked_modules_head": [
+      "text_encoder.lstms.1.fc",
+      "text_encoder.lstms.3.fc",
+      "text_encoder.lstms.5.fc",
+      "duration_proj.linear_layer",
+      "F0.0.conv1",
+      "F0.0.conv2",
+      "F0.0.norm1.fc",
+      "F0.0.norm2.fc",
+      "F0.1.conv1",
+      "F0.1.conv2",
+      "F0.1.norm1.fc",
+      "F0.1.norm2.fc",
+      "F0.1.conv1x1",
+      "F0.1.pool",
+      "F0.2.conv1",
+      "F0.2.conv2",
+      "F0.2.norm1.fc",
+      "F0.2.norm2.fc",
+      "N.0.conv1",
+      "N.0.conv2"
+     ]
+    },
+    "diffusion": {
+     "mode": "torch_act_fakequant",
+     "act_bits": 8,
+     "act_scheme": "per_tensor",
+     "n_sites": 19,
+     "n_skipped": 0,
+     "sites_by_type": {
+      "Linear": 18,
+      "Conv1d": 1
+     },
+     "lstm_modules_not_hooked": 0,
+     "hooked_modules_head": [
+      "diffusion.net.blocks.0.attention.to_q",
+      "diffusion.net.blocks.0.attention.to_kv",
+      "diffusion.net.blocks.0.attention.attention.to_out",
+      "diffusion.net.blocks.0.feed_forward.0",
+      "diffusion.net.blocks.0.feed_forward.2",
+      "diffusion.net.blocks.1.attention.to_q",
+      "diffusion.net.blocks.1.attention.to_kv",
+      "diffusion.net.blocks.1.attention.attention.to_out",
+      "diffusion.net.blocks.1.feed_forward.0",
+      "diffusion.net.blocks.1.feed_forward.2",
+      "diffusion.net.blocks.2.attention.to_q",
+      "diffusion.net.blocks.2.attention.to_kv",
+      "diffusion.net.blocks.2.attention.attention.to_out",
+      "diffusion.net.blocks.2.feed_forward.0",
+      "diffusion.net.blocks.2.feed_forward.2",
+      "diffusion.net.to_out.1",
+      "diffusion.net.to_mapping.0",
+      "diffusion.net.to_mapping.2",
+      "diffusion.net.to_time.0.1"
+     ]
+    },
+    "decoder": {
+     "mode": "torch_act_fakequant",
+     "act_bits": 8,
+     "act_scheme": "per_tensor",
+     "n_sites": 131,
+     "n_skipped": 0,
+     "sites_by_type": {
+      "Conv1d": 69,
+      "Linear": 59,
+      "ConvTranspose1d": 3
+     },
+     "lstm_modules_not_hooked": 0,
+     "hooked_modules_head": [
+      "decode.0.conv1",
+      "decode.0.conv2",
+      "decode.0.norm1.fc",
+      "decode.0.norm2.fc",
+      "decode.0.conv1x1",
+      "decode.1.conv1",
+      "decode.1.conv2",
+      "decode.1.norm1.fc",
+      "decode.1.norm2.fc",
+      "decode.1.conv1x1",
+      "decode.2.conv1",
+      "decode.2.conv2",
+      "decode.2.norm1.fc",
+      "decode.2.norm2.fc",
+      "decode.2.conv1x1",
+      "decode.3.conv1",
+      "decode.3.conv2",
+      "decode.3.norm1.fc",
+      "decode.3.norm2.fc",
+      "decode.3.conv1x1"
+     ]
+    }
+   }
+  },
+  "model": "styletts2-ljspeech",
+  "model_id": "yl4579/StyleTTS2-LJSpeech",
+  "runner": "run_styletts2",
+  "lang": "en",
+  "quant": "none",
+  "scheme": "per_channel",
+  "scope": "all",
+  "device": "cuda",
+  "dtype": "float32",
+  "sample_rate": 24000,
+  "diffusion_steps": 5,
+  "embedding_scale": 1.0,
+  "load_s": 2.41,
+  "seed_base": 88000,
+  "quant_report": null
+ },
+ "summary": {
+  "n_utts": 200,
+  "total_gen_s": 24.86,
+  "total_audio_s": 1590.75,
+  "rtf_overall": 0.0156,
+  "peak_rss_mb": 3843.8,
+  "platform": "Linux-6.8.0-100-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64"
+ }
+}

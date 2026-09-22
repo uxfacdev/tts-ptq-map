@@ -1,0 +1,14 @@
+{
+ "rundir": "runs/kokoro_en_w4_decoder_g128_r6k",
+ "ref_rundir": "runs/kokoro_en_fp32_all_r6k",
+ "n": 200,
+ "asr_model": "large-v3",
+ "asr_device": "cuda",
+ "asr_compute_type": "float16",
+ "utmos_mean": 4.4908,
+ "wer_mean": 0.0286,
+ "cer_mean": 0.0212,
+ "sim_mean": 0.9853,
+ "mcd_mean": 109.9564,
+ "eval_wall_s": 366.9
+}

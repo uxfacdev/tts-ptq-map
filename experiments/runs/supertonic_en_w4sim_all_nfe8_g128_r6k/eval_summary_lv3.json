@@ -1,0 +1,14 @@
+{
+ "rundir": "runs/supertonic_en_w4sim_all_nfe8_g128_r6k",
+ "ref_rundir": "runs/supertonic_en_fp32_all_nfe8_r6k",
+ "n": 200,
+ "asr_model": "large-v3",
+ "asr_device": "cuda",
+ "asr_compute_type": "float16",
+ "utmos_mean": 1.6718,
+ "wer_mean": 0.0378,
+ "cer_mean": 0.0233,
+ "sim_mean": 0.9161,
+ "mcd_mean": 555.121,
+ "eval_wall_s": 386.8
+}

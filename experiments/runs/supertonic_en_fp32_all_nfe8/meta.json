@@ -1,0 +1,24 @@
+{
+ "config": {
+  "model": "supertonic-3",
+  "runner": "run_supertonic",
+  "lang": "en",
+  "voice": "M1",
+  "steps": 8,
+  "quant": "none",
+  "components": null,
+  "sample_rate": 44100,
+  "load_s": 0.44,
+  "threads": null,
+  "seed_base": 77000
+ },
+ "summary": {
+  "n_utts": 200,
+  "total_gen_s": 1658.06,
+  "total_audio_s": 1532.73,
+  "rtf_overall": 1.0818,
+  "peak_rss_mb": 626.5,
+  "platform": "macOS-26.2-arm64-arm-64bit",
+  "machine": "arm64"
+ }
+}

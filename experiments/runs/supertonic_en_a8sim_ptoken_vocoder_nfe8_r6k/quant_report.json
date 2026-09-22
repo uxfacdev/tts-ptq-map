@@ -1,0 +1,31 @@
+{
+ "mode": "act_fakequant",
+ "act_bits": 8,
+ "act_scheme": "per_token",
+ "weight_bits": null,
+ "weight_scheme": "per_channel",
+ "only_weight_ops": true,
+ "components": [
+  "vocoder"
+ ],
+ "files": [
+  {
+   "file": "vocoder.onnx",
+   "activations": {
+    "bits": 8,
+    "scheme": "per_token",
+    "only_weight_ops": true,
+    "n_sites": 33,
+    "n_rank_fallback_per_tensor": 0,
+    "rank_fallback_tensors": [],
+    "opset": 19,
+    "covered_ops": {
+     "Conv": 33,
+     "ConvTranspose": 0,
+     "MatMul": 0,
+     "Gemm": 0
+    }
+   }
+  }
+ ]
+}

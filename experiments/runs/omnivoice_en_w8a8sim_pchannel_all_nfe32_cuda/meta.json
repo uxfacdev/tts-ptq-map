@@ -1,0 +1,36 @@
+{
+ "config": {
+  "compile": "none",
+  "dtype": "float16",
+  "torchao_report": null,
+  "model": "omnivoice-0.6b",
+  "runner": "run_omnivoice",
+  "lang": "en",
+  "mode": "auto",
+  "num_step": 32,
+  "quant": "a8sim",
+  "quant_dir": null,
+  "calibration": null,
+  "scheme": "act:per_channel+w8:per_channel",
+  "scope": "all",
+  "mixed_spec": null,
+  "device": "cuda",
+  "sample_rate": 24000,
+  "load_s": 2.24,
+  "seed_base": 88000,
+  "act_scheme": "per_channel",
+  "act_bits": 8,
+  "act_scope": "all",
+  "act_weights": "w8",
+  "act_weight_scope": "all"
+ },
+ "summary": {
+  "n_utts": 200,
+  "total_gen_s": 320.71,
+  "total_audio_s": 1234.56,
+  "rtf_overall": 0.2598,
+  "peak_rss_mb": 3525.8,
+  "platform": "Linux-6.8.0-100-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64"
+ }
+}

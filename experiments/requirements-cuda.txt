@@ -1,0 +1,18 @@
+# GPU box (CUDA) venv - GPTQ/AWQ calibration + mass re-scoring.
+# Install into a FRESH venv (never the Mac venv311). Pin exact versions at
+# first install and record them in your environment notes.
+# torch: DO NOT pip-install - it comes arch-matched from the NGC base image
+#        (see gpu/Dockerfile). Installing it here breaks Blackwell support.
+transformers
+datasets
+accelerate
+gptqmodel        # GPTQ-W4 g128 for the OmniVoice/Qwen3 LM backbone
+llmcompressor    # AWQ / SmoothQuant path (vLLM project)
+omnivoice==0.2.1
+faster-whisper   # large-v3-turbo re-scoring on GPU
+jiwer
+whisper-normalizer
+librosa
+soundfile
+safetensors
+pynvml           # NVML energy counter for eval/timing_campaign_cuda.py

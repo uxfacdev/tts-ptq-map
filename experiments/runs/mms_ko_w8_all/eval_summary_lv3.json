@@ -1,0 +1,14 @@
+{
+ "rundir": "runs/mms_ko_w8_all",
+ "ref_rundir": "runs/mms_ko_fp32_all",
+ "n": 200,
+ "asr_model": "large-v3",
+ "asr_device": "cuda",
+ "asr_compute_type": "float16",
+ "utmos_mean": 3.3106,
+ "wer_mean": 0.2805,
+ "cer_mean": 0.1264,
+ "sim_mean": 0.9963,
+ "mcd_mean": 79.3388,
+ "eval_wall_s": 428.1
+}

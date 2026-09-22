@@ -1,0 +1,51 @@
+{
+ "config": {
+  "model": "dia-1.6b-0626",
+  "model_id": "nari-labs/Dia-1.6B-0626",
+  "runner": "run_dia",
+  "lang": "en",
+  "quant": "w4",
+  "scheme": "per_channel",
+  "scope": "lm",
+  "device": "cuda",
+  "dtype": "float16",
+  "sample_rate": 44100,
+  "cfg_scale": 3.0,
+  "temperature": 1.2,
+  "max_tokens": 1500,
+  "audio_prompt": null,
+  "prompt_text": null,
+  "compile": true,
+  "load_s": 14.31,
+  "seed_base": 88000,
+  "quant_report": {
+   "scope": "lm",
+   "bits": 4,
+   "scheme": "per_channel",
+   "n_modules_quantized": 181,
+   "quant_params": 1340153856,
+   "n_weight_norm_stripped": 0,
+   "per_root": {
+    "model": {
+     "bits": 4,
+     "scheme": "per_channel",
+     "n_modules_quantized": 181,
+     "n_modules_skipped": 72,
+     "n_weight_norm_stripped": 0,
+     "quant_params": 1340153856,
+     "total_quantizable_params": 1591812096,
+     "quant_fraction": 0.8419
+    }
+   }
+  }
+ },
+ "summary": {
+  "n_utts": 200,
+  "total_gen_s": 2191.97,
+  "total_audio_s": 2185.68,
+  "rtf_overall": 1.0029,
+  "peak_rss_mb": 9933.5,
+  "platform": "Linux-6.8.0-100-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64"
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "config": {
+  "act_report": {
+   "mode": "torch_act_fakequant",
+   "act_bits": 8,
+   "act_scheme": "per_tensor",
+   "n_sites": 405,
+   "per_root": {
+    "lm": {
+     "mode": "torch_act_fakequant",
+     "act_bits": 8,
+     "act_scheme": "per_tensor",
+     "n_sites": 355,
+     "n_skipped": 0,
+     "sites_by_type": {
+      "Linear": 355
+     },
+     "lstm_modules_not_hooked": 0,
+     "hooked_modules_head": [
+      "text_emb.out1",
+      "text_emb.out2",
+      "text_linear",
+      "transformer.layers.0.self_attn.out_projs.0",
+      "transformer.layers.0.self_attn.in_projs.0",
+      "transformer.layers.0.gating.linear_in",
+      "transformer.layers.0.gating.linear_out",
+      "transformer.layers.0.cross_attention.out_projs.0",
+      "transformer.layers.0.cross_attention.in_projs.0",
+      "transformer.layers.1.self_attn.out_projs.0",
+      "transformer.layers.1.self_attn.in_projs.0",
+      "transformer.layers.1.gating.linear_in",
+      "transformer.layers.1.gating.linear_out",
+      "transformer.layers.1.cross_attention.out_projs.0",
+      "transformer.layers.1.cross_attention.in_projs.0",
+      "transformer.layers.2.self_attn.out_projs.0",
+      "transformer.layers.2.self_attn.in_projs.0",
+      "transformer.layers.2.gating.linear_in",
+      "transformer.layers.2.gating.linear_out",
+      "transformer.layers.2.cross_attention.out_projs.0"
+     ]
+    },
+    "mimi": {
+     "mode": "torch_act_fakequant",
+     "act_bits": 8,
+     "act_scheme": "per_tensor",
+     "n_sites": 50,
+     "n_skipped": 48,
+     "sites_by_type": {
+      "Conv1d": 14,
+      "ConvTranspose1d": 4,
+      "Linear": 32
+     },
+     "lstm_modules_not_hooked": 0,
+     "hooked_modules_head": [
+      "decoder.model.0.conv.conv",
+      "decoder.model.2.convtr.convtr",
+      "decoder.model.3.block.1.conv.conv",
+      "decoder.model.3.block.3.conv.conv",
+      "decoder.model.5.convtr.convtr",
+      "decoder.model.6.block.1.conv.conv",
+      "decoder.model.6.block.3.conv.conv",
+      "decoder.model.8.convtr.convtr",
+      "decoder.model.9.block.1.conv.conv",
+      "decoder.model.9.block.3.conv.conv",
+      "decoder.model.11.convtr.convtr",
+      "decoder.model.12.block.1.conv.conv",
+      "decoder.model.12.block.3.conv.conv",
+      "decoder.model.14.conv.conv",
+      "decoder_transformer.transformer.layers.0.self_attn.out_projs.0",
+      "decoder_transformer.transformer.layers.0.self_attn.in_projs.0",
+      "decoder_transformer.transformer.layers.0.linear1",
+      "decoder_transformer.transformer.layers.0.linear2",
+      "decoder_transformer.transformer.layers.1.self_attn.out_projs.0",
+      "decoder_transformer.transformer.layers.1.self_attn.in_projs.0"
+     ]
+    }
+   }
+  },
+  "model": "kyutai-tts-1.6b-en_fr",
+  "model_id": "kyutai/tts-1.6b-en_fr",
+  "runner": "run_kyutai",
+  "lang": "en",
+  "quant": "none",
+  "scheme": "per_channel",
+  "scope": "all",
+  "device": "cuda",
+  "sample_rate": 24000,
+  "voice": "expresso/ex03-ex01_happy_001_channel1_334s.wav",
+  "cfg_coef": 2.0,
+  "temp": 0.6,
+  "load_s": 3.5,
+  "seed_base": 88000,
+  "cuda_graph": true,
+  "torchao_report": null,
+  "compile": "none",
+  "quant_report": null
+ },
+ "summary": {
+  "n_utts": 200,
+  "total_gen_s": 485.12,
+  "total_audio_s": 1466.24,
+  "rtf_overall": 0.3309,
+  "peak_rss_mb": 4787.9,
+  "platform": "Linux-6.8.0-100-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64"
+ }
+}

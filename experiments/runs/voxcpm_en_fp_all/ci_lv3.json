@@ -1,0 +1,20 @@
+{
+  "run": "voxcpm_en_fp_all",
+  "lang": "en",
+  "n": 200,
+  "utmos": 4.150557,
+  "utmos_lo": 4.0879177250000005,
+  "utmos_hi": 4.2091064375,
+  "wer_macro": 0.042945000000000004,
+  "wer_macro_lo": 0.025484912499999998,
+  "wer_macro_hi": 0.06367919999999999,
+  "cer_macro": 0.0315395,
+  "cer_macro_lo": 0.016325637499999997,
+  "cer_macro_hi": 0.04942765,
+  "sim": null,
+  "sim_lo": null,
+  "sim_hi": null,
+  "wer_corpus": 0.04085603112840467,
+  "wer_corpus_lo": 0.02405402976933251,
+  "wer_corpus_hi": 0.06119087287409163
+}

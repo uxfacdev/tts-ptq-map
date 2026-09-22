@@ -1,0 +1,14 @@
+{
+ "rundir": "runs/omnivoice_en_w4_all_nfe8",
+ "ref_rundir": "runs/omnivoice_en_fp16_all_nfe8",
+ "n": 200,
+ "asr_model": "large-v3",
+ "asr_device": "cuda",
+ "asr_compute_type": "float16",
+ "utmos_mean": 1.9165,
+ "wer_mean": 0.0667,
+ "cer_mean": 0.0439,
+ "sim_mean": 0.7792,
+ "mcd_mean": 560.5325,
+ "eval_wall_s": 292.8
+}

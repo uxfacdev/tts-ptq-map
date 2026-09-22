@@ -1,0 +1,20 @@
+{
+  "run": "chatterbox_en_fp_all",
+  "lang": "en",
+  "n": 200,
+  "utmos": 4.4207935,
+  "utmos_lo": 4.406897375000001,
+  "utmos_hi": 4.4332215125,
+  "wer_macro": 0.0351815,
+  "wer_macro_lo": 0.021312849999999998,
+  "wer_macro_hi": 0.052633287499999994,
+  "cer_macro": 0.0204785,
+  "cer_macro_lo": 0.008765900000000002,
+  "cer_macro_hi": 0.03593986249999999,
+  "sim": null,
+  "sim_lo": null,
+  "sim_hi": null,
+  "wer_corpus": 0.0311284046692607,
+  "wer_corpus_lo": 0.02001082971695354,
+  "wer_corpus_hi": 0.04460362528201543
+}

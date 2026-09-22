@@ -1,0 +1,41 @@
+{
+ "config": {
+  "model": "orpheus-3b-0.1-ft",
+  "model_id": "canopylabs/orpheus-3b-0.1-ft",
+  "codec": "hubertsiuzdak/snac_24khz",
+  "runner": "run_orpheus",
+  "lang": "en",
+  "quant": "none",
+  "scheme": "per_channel",
+  "scope": "all",
+  "device": "cuda",
+  "dtype": "bfloat16",
+  "sample_rate": 24000,
+  "voice": "tara",
+  "temperature": 0.6,
+  "top_p": 0.8,
+  "repetition_penalty": 1.1,
+  "max_new_tokens": 1200,
+  "load_s": 5.73,
+  "seed_base": 88000,
+  "torchao_report": {
+   "mode": "int4wo",
+   "exclude": null,
+   "n_linear": 197,
+   "linear_params": 3300691968,
+   "quantize_s": 0.14,
+   "torchao_version": "0.18.0"
+  },
+  "compile": "lm",
+  "quant_report": null
+ },
+ "summary": {
+  "n_utts": 200,
+  "total_gen_s": 846.05,
+  "total_audio_s": 1435.99,
+  "rtf_overall": 0.5892,
+  "peak_rss_mb": 22968.2,
+  "platform": "Linux-6.8.0-100-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64"
+ }
+}

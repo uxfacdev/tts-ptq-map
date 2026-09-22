@@ -1,0 +1,37 @@
+{
+ "config": {
+  "model": "mms-tts-ko",
+  "model_id": "facebook/mms-tts-kor",
+  "runner": "run_mms",
+  "lang": "ko",
+  "quant": "w4",
+  "scheme": "per_channel",
+  "scope": "nodecoder",
+  "device": "cuda",
+  "dtype": "float32",
+  "sample_rate": 16000,
+  "load_s": 1.99,
+  "seed_base": 88000,
+  "romanized": true,
+  "digits_spelled": false,
+  "quant_report": {
+   "bits": 4,
+   "scheme": "per_channel",
+   "n_modules_quantized": 157,
+   "n_modules_skipped": 112,
+   "n_weight_norm_stripped": 64,
+   "quant_params": 14624832,
+   "total_quantizable_params": 36155872,
+   "quant_fraction": 0.4045
+  }
+ },
+ "summary": {
+  "n_utts": 200,
+  "total_gen_s": 20.88,
+  "total_audio_s": 1370.8,
+  "rtf_overall": 0.0152,
+  "peak_rss_mb": 2713.6,
+  "platform": "Linux-6.8.0-100-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64"
+ }
+}

@@ -1,0 +1,20 @@
+{
+  "run": "orpheus_en_fp_all",
+  "lang": "en",
+  "n": 200,
+  "utmos": 4.2533035,
+  "utmos_lo": 4.233560000000001,
+  "utmos_hi": 4.271888162500001,
+  "wer_macro": 0.037076000000000005,
+  "wer_macro_lo": 0.0240819125,
+  "wer_macro_hi": 0.0524410875,
+  "cer_macro": 0.0252395,
+  "cer_macro_lo": 0.013197924999999998,
+  "cer_macro_hi": 0.040655025000000004,
+  "sim": null,
+  "sim_lo": null,
+  "sim_hi": null,
+  "wer_corpus": 0.03446359088382435,
+  "wer_corpus_lo": 0.02367679495196407,
+  "wer_corpus_hi": 0.046866730882076144
+}

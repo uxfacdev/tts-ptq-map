@@ -1,0 +1,13 @@
+{
+ "mode": "torch_dynamic_int8",
+ "scope": "all",
+ "quantized_modules": {
+  "Linear": 84,
+  "LSTM": 6
+ },
+ "fp_modules_remaining": {
+  "Conv1d": 88,
+  "ConvTranspose1d": 5
+ },
+ "note": "torch dynamic quant covers Linear/LSTM only; convs stay fp32 by construction (coverage limit, not a choice)"
+}

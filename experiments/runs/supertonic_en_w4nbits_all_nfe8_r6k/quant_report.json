@@ -1,0 +1,65 @@
+{
+ "mode": "ort_matmulnbits_w4_b128_pwrewrite",
+ "bits": 4,
+ "block_size": 128,
+ "symmetric": true,
+ "pointwise_rewrite": true,
+ "files": [
+  {
+   "file": "text_encoder.onnx",
+   "params_float_total": 9000960,
+   "pointwise_convs_rewritten": 36,
+   "params_moved_to_matmul": 6291456,
+   "MatMulNBits": 44,
+   "MatMul_left": 20,
+   "Conv_left_fp32": 6,
+   "params_int4": 6815744,
+   "int4_fraction": 0.7572,
+   "bytes": 12816173,
+   "bytes_fp32": 36416150,
+   "build_s": 0.9
+  },
+  {
+   "file": "vocoder.onnx",
+   "params_float_total": 25338418,
+   "pointwise_convs_rewritten": 21,
+   "params_moved_to_matmul": 22020096,
+   "MatMulNBits": 21,
+   "MatMul_left": 0,
+   "Conv_left_fp32": 12,
+   "params_int4": 22020096,
+   "int4_fraction": 0.869,
+   "bytes": 25061450,
+   "bytes_fp32": 101424195,
+   "build_s": 0.9
+  },
+  {
+   "file": "vector_estimator.onnx",
+   "params_float_total": 64013449,
+   "pointwise_convs_rewritten": 58,
+   "params_moved_to_matmul": 58867712,
+   "MatMulNBits": 94,
+   "MatMul_left": 16,
+   "Conv_left_fp32": 28,
+   "params_int4": 63717376,
+   "int4_fraction": 0.9954,
+   "bytes": 35708801,
+   "bytes_fp32": 256534781,
+   "build_s": 2.9
+  },
+  {
+   "file": "duration_predictor.onnx",
+   "params_float_total": 864706,
+   "pointwise_convs_rewritten": 25,
+   "params_moved_to_matmul": 299008,
+   "MatMulNBits": 25,
+   "MatMul_left": 8,
+   "Conv_left_fp32": 6,
+   "params_int4": 299008,
+   "int4_fraction": 0.3458,
+   "bytes": 2775751,
+   "bytes_fp32": 3700147,
+   "build_s": 0.3
+  }
+ ]
+}

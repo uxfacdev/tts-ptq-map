@@ -1,0 +1,14 @@
+{
+ "rundir": "runs/supertonic_en_dyn8_novoc_nfe8",
+ "ref_rundir": "runs/supertonic_en_fp32_all_nfe8",
+ "n": 200,
+ "asr_model": "large-v3",
+ "asr_device": "cuda",
+ "asr_compute_type": "float16",
+ "utmos_mean": 4.4328,
+ "wer_mean": 0.0301,
+ "cer_mean": 0.0183,
+ "sim_mean": 0.9887,
+ "mcd_mean": 156.644,
+ "eval_wall_s": 287.8
+}

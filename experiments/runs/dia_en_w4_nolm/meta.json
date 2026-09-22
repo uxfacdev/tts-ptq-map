@@ -1,0 +1,62 @@
+{
+ "config": {
+  "act_report": null,
+  "model": "dia-1.6b-0626",
+  "model_id": "nari-labs/Dia-1.6B-0626",
+  "runner": "run_dia",
+  "lang": "en",
+  "quant": "w4",
+  "scheme": "per_channel",
+  "scope": "nolm",
+  "device": "cuda",
+  "dtype": "float16",
+  "sample_rate": 44100,
+  "cfg_scale": 3.0,
+  "temperature": 1.2,
+  "max_tokens": 1500,
+  "audio_prompt": null,
+  "prompt_text": null,
+  "compile": true,
+  "load_s": 5.58,
+  "seed_base": 88000,
+  "quant_report": {
+   "scope": "nolm",
+   "bits": 4,
+   "scheme": "per_channel",
+   "n_modules_quantized": 120,
+   "quant_params": 305873568,
+   "n_weight_norm_stripped": 78,
+   "per_root": {
+    "model": {
+     "bits": 4,
+     "scheme": "per_channel",
+     "n_modules_quantized": 72,
+     "n_modules_skipped": 181,
+     "n_weight_norm_stripped": 0,
+     "quant_params": 251658240,
+     "total_quantizable_params": 1591812096,
+     "quant_fraction": 0.1581
+    },
+    "dac": {
+     "bits": 4,
+     "scheme": "per_channel",
+     "n_modules_quantized": 48,
+     "n_modules_skipped": 30,
+     "n_weight_norm_stripped": 78,
+     "quant_params": 54215328,
+     "total_quantizable_params": 76498016,
+     "quant_fraction": 0.7087
+    }
+   }
+  }
+ },
+ "summary": {
+  "n_utts": 200,
+  "total_gen_s": 1048.16,
+  "total_audio_s": 2499.49,
+  "rtf_overall": 0.4193,
+  "peak_rss_mb": 9935.7,
+  "platform": "Linux-6.8.0-100-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64"
+ }
+}

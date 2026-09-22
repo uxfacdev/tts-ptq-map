@@ -1,0 +1,5 @@
+__pycache__/
+runs/*/wav/
+runs/*/utts.jsonl
+runs/*/*.log
+runs/listening_test*/

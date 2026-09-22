@@ -1,0 +1,40 @@
+{
+ "config": {
+  "model": "csm-1b",
+  "model_id": "sesame/csm-1b",
+  "runner": "run_csm",
+  "lang": "en",
+  "quant": "w4",
+  "scheme": "per_channel",
+  "scope": "codec",
+  "device": "cuda",
+  "dtype": "bfloat16",
+  "sample_rate": 24000,
+  "max_new_tokens": 1024,
+  "load_s": 7.39,
+  "seed_base": 88000,
+  "n_peak_scaled": 3,
+  "peak_scale_target": 0.95,
+  "torchao_report": null,
+  "compile": "none",
+  "quant_report": {
+   "bits": 4,
+   "scheme": "per_channel",
+   "n_modules_quantized": 67,
+   "n_modules_skipped": 205,
+   "n_weight_norm_stripped": 0,
+   "quant_params": 40413376,
+   "total_quantizable_params": 1169777280,
+   "quant_fraction": 0.0345
+  }
+ },
+ "summary": {
+  "n_utts": 200,
+  "total_gen_s": 3772.31,
+  "total_audio_s": 1508.96,
+  "rtf_overall": 2.4999,
+  "peak_rss_mb": 11495.0,
+  "platform": "Linux-6.8.0-100-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64"
+ }
+}

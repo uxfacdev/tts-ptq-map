@@ -1,0 +1,29 @@
+{
+ "config": {
+  "model": "omnivoice-0.6b",
+  "runner": "run_omnivoice",
+  "lang": "en",
+  "mode": "auto",
+  "num_step": 32,
+  "quant": "w4",
+  "quant_dir": null,
+  "calibration": null,
+  "scheme": "per_channel",
+  "scope": "head",
+  "mixed_spec": null,
+  "device": "cuda",
+  "dtype": "float16",
+  "sample_rate": 24000,
+  "load_s": 2.22,
+  "seed_base": 88000
+ },
+ "summary": {
+  "n_utts": 200,
+  "total_gen_s": 155.39,
+  "total_audio_s": 1261.55,
+  "rtf_overall": 0.1232,
+  "peak_rss_mb": 3528.6,
+  "platform": "Linux-6.8.0-100-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64"
+ }
+}

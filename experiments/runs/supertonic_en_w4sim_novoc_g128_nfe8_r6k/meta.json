@@ -1,0 +1,39 @@
+{
+ "config": {
+  "model": "supertonic-3",
+  "runner": "run_supertonic",
+  "lang": "en",
+  "voice": "M1",
+  "steps": 8,
+  "quant": "w4sim",
+  "components": [
+   "text_encoder",
+   "duration_predictor",
+   "vector_estimator"
+  ],
+  "scheme": "group:128",
+  "calib_method": null,
+  "calib_n": null,
+  "calib_set": null,
+  "smooth_alpha": null,
+  "smooth_calib_n": null,
+  "bits_map": null,
+  "act_scheme": null,
+  "act_bits": null,
+  "act_weights": null,
+  "act_cover": null,
+  "sample_rate": 44100,
+  "load_s": 1.9,
+  "threads": null,
+  "seed_base": 77000
+ },
+ "summary": {
+  "n_utts": 200,
+  "total_gen_s": 1025.75,
+  "total_audio_s": 1453.04,
+  "rtf_overall": 0.7059,
+  "peak_rss_mb": 1053.9,
+  "platform": "Linux-6.8.0-100-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64"
+ }
+}

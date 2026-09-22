@@ -1,0 +1,56 @@
+{
+ "bits": 4,
+ "scheme": "group:128",
+ "components": [
+  "text_encoder",
+  "duration_predictor",
+  "vector_estimator",
+  "vocoder"
+ ],
+ "files": [
+  {
+   "file": "text_encoder.onnx",
+   "bits": 4,
+   "scheme": "group:128",
+   "n_tensors_quantized": 50,
+   "params_quantized": 6823424,
+   "params_by_op": {
+    "Conv": 6299136,
+    "MatMul": 524288
+   }
+  },
+  {
+   "file": "vocoder.onnx",
+   "bits": 4,
+   "scheme": "group:128",
+   "n_tensors_quantized": 33,
+   "params_quantized": 25287680,
+   "params_by_op": {
+    "Conv": 25287680
+   }
+  },
+  {
+   "file": "vector_estimator.onnx",
+   "bits": 4,
+   "scheme": "group:128",
+   "n_tensors_quantized": 124,
+   "params_quantized": 63821824,
+   "params_by_op": {
+    "Conv": 58939392,
+    "MatMul": 4849664,
+    "Gemm": 32768
+   }
+  },
+  {
+   "file": "duration_predictor.onnx",
+   "bits": 4,
+   "scheme": "group:128",
+   "n_tensors_quantized": 33,
+   "params_quantized": 325632,
+   "params_by_op": {
+    "Conv": 300928,
+    "Gemm": 24704
+   }
+  }
+ ]
+}

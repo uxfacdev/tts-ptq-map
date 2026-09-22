@@ -1,0 +1,14 @@
+{
+ "rundir": "runs/f5_en_w4_novoc_nfe32",
+ "ref_rundir": "runs/f5_en_fp32_all_nfe32",
+ "n": 200,
+ "asr_model": "large-v3",
+ "asr_device": "cuda",
+ "asr_compute_type": "float16",
+ "utmos_mean": 3.9558,
+ "wer_mean": 0.0354,
+ "cer_mean": 0.0233,
+ "sim_mean": 0.9785,
+ "mcd_mean": 197.8905,
+ "eval_wall_s": 360.0
+}

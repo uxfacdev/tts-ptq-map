@@ -1,0 +1,20 @@
+{
+  "run": "supertonic_ko_fp32_all_nfe8",
+  "lang": "ko",
+  "n": 200,
+  "utmos": 4.1027895,
+  "utmos_lo": 4.0799763625,
+  "utmos_hi": 4.1252015375,
+  "wer_macro": 0.13239599999999999,
+  "wer_macro_lo": 0.10998446249999999,
+  "wer_macro_hi": 0.15671311249999997,
+  "cer_macro": 0.05244250000000001,
+  "cer_macro_lo": 0.036225925000000006,
+  "cer_macro_hi": 0.071462575,
+  "sim": null,
+  "sim_lo": null,
+  "sim_hi": null,
+  "cer_corpus": 0.04785307811691671,
+  "cer_corpus_lo": 0.03426040057124127,
+  "cer_corpus_hi": 0.06314717329074758
+}

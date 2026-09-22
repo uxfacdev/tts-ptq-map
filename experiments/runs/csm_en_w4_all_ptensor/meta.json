@@ -1,0 +1,40 @@
+{
+ "config": {
+  "model": "csm-1b",
+  "model_id": "sesame/csm-1b",
+  "runner": "run_csm",
+  "lang": "en",
+  "quant": "w4",
+  "scheme": "per_tensor",
+  "scope": "all",
+  "device": "cuda",
+  "dtype": "bfloat16",
+  "sample_rate": 24000,
+  "max_new_tokens": 256,
+  "load_s": 7.55,
+  "seed_base": 88000,
+  "n_peak_scaled": 0,
+  "peak_scale_target": 0.95,
+  "torchao_report": null,
+  "compile": "none",
+  "quant_report": {
+   "bits": 4,
+   "scheme": "per_tensor",
+   "n_modules_quantized": 209,
+   "n_modules_skipped": 63,
+   "n_weight_norm_stripped": 0,
+   "quant_params": 1130938560,
+   "total_quantizable_params": 1169777280,
+   "quant_fraction": 0.9668
+  }
+ },
+ "summary": {
+  "n_utts": 200,
+  "total_gen_s": 11286.27,
+  "total_audio_s": 4016.08,
+  "rtf_overall": 2.8103,
+  "peak_rss_mb": 11492.7,
+  "platform": "Linux-6.8.0-100-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "rundir": "runs/omnivoice_en_mixed_lm4head8_g128_nfe32_cuda",
+ "ref_rundir": "runs/omnivoice_en_fp16_all_nfe32_cuda",
+ "n": 200,
+ "asr_model": "large-v3",
+ "asr_device": "cuda",
+ "asr_compute_type": "float16",
+ "utmos_mean": 4.291,
+ "wer_mean": 0.0579,
+ "cer_mean": 0.0266,
+ "sim_mean": 0.8706,
+ "mcd_mean": 417.0582,
+ "eval_wall_s": 329.9
+}

@@ -1,0 +1,20 @@
+{
+  "run": "mms_en_fp32_all",
+  "lang": "en",
+  "n": 200,
+  "utmos": 4.1470125,
+  "utmos_lo": 4.1220619375,
+  "utmos_hi": 4.1706576250000005,
+  "wer_macro": 0.0987985,
+  "wer_macro_lo": 0.0788868125,
+  "wer_macro_hi": 0.1199100125,
+  "cer_macro": 0.048336500000000004,
+  "cer_macro_lo": 0.034859850000000005,
+  "cer_macro_hi": 0.064880575,
+  "sim": null,
+  "sim_lo": null,
+  "sim_hi": null,
+  "wer_corpus": 0.09032795997776542,
+  "wer_corpus_lo": 0.07290110955735825,
+  "wer_corpus_hi": 0.10851512766983266
+}

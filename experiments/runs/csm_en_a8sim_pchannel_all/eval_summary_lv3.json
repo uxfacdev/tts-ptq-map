@@ -1,0 +1,14 @@
+{
+ "rundir": "runs/csm_en_a8sim_pchannel_all",
+ "ref_rundir": "runs/csm_en_fp_all",
+ "n": 200,
+ "asr_model": "large-v3",
+ "asr_device": "cuda",
+ "asr_compute_type": "float16",
+ "utmos_mean": 3.8537,
+ "wer_mean": 0.0644,
+ "cer_mean": 0.0445,
+ "sim_mean": 0.8432,
+ "mcd_mean": 403.1405,
+ "eval_wall_s": 218.9
+}

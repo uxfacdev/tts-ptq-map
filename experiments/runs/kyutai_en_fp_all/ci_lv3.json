@@ -1,0 +1,20 @@
+{
+  "run": "kyutai_en_fp_all",
+  "lang": "en",
+  "n": 200,
+  "utmos": 4.2326805,
+  "utmos_lo": 4.213062875,
+  "utmos_hi": 4.251597100000001,
+  "wer_macro": 0.033621,
+  "wer_macro_lo": 0.0206769125,
+  "wer_macro_hi": 0.049135262499999985,
+  "cer_macro": 0.0221795,
+  "cer_macro_lo": 0.0101838875,
+  "cer_macro_hi": 0.0375028375,
+  "sim": null,
+  "sim_lo": null,
+  "sim_hi": null,
+  "wer_corpus": 0.03029460811561979,
+  "wer_corpus_lo": 0.019736842105263157,
+  "wer_corpus_hi": 0.0424226783669912
+}

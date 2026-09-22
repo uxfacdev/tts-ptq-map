@@ -1,0 +1,14 @@
+{
+ "rundir": "runs/supertonic_en_a8sim_ptensor_vocoder_nfe8_r6k",
+ "ref_rundir": "runs/supertonic_en_fp32_all_nfe8_r6k",
+ "n": 200,
+ "asr_model": "large-v3",
+ "asr_device": "cuda",
+ "asr_compute_type": "float16",
+ "utmos_mean": 1.4936,
+ "wer_mean": 1.2947,
+ "cer_mean": 0.8593,
+ "sim_mean": 0.7455,
+ "mcd_mean": 577.69,
+ "eval_wall_s": 440.3
+}

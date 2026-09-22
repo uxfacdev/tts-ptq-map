@@ -1,0 +1,14 @@
+{
+ "rundir": "runs/csm_en_w4_nocodec",
+ "ref_rundir": "runs/csm_en_fp_all",
+ "n": 200,
+ "asr_model": "large-v3",
+ "asr_device": "cuda",
+ "asr_compute_type": "float16",
+ "utmos_mean": 1.6154,
+ "wer_mean": 0.4391,
+ "cer_mean": 0.3478,
+ "sim_mean": 0.6985,
+ "mcd_mean": 706.5369,
+ "eval_wall_s": 679.0
+}

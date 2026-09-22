@@ -1,0 +1,200 @@
+{"id": "s000", "lang": "ko", "utmos": 1.5759, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9231, "sim_vs_ref": 0.4409, "mcd_vs_ref": 643.084}
+{"id": "s001", "lang": "ko", "utmos": 1.5151, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9737, "sim_vs_ref": 0.6352, "mcd_vs_ref": 657.069}
+{"id": "s002", "lang": "ko", "utmos": 1.3042, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.931, "sim_vs_ref": 0.6619, "mcd_vs_ref": 646.8}
+{"id": "s003", "lang": "ko", "utmos": 1.4344, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9792, "sim_vs_ref": 0.3519, "mcd_vs_ref": 633.837}
+{"id": "s004", "lang": "ko", "utmos": 1.3356, "asr_hyp": "감사합니다.", "wer": 1.0, "cer": 0.9091, "sim_vs_ref": 0.4059, "mcd_vs_ref": 616.251}
+{"id": "s005", "lang": "ko", "utmos": 1.6219, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9231, "sim_vs_ref": 0.3619, "mcd_vs_ref": 659.583}
+{"id": "s006", "lang": "ko", "utmos": 1.4666, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9512, "sim_vs_ref": 0.4132, "mcd_vs_ref": 611.456}
+{"id": "s007", "lang": "ko", "utmos": 1.4249, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9744, "sim_vs_ref": 0.3824, "mcd_vs_ref": 567.906}
+{"id": "s008", "lang": "ko", "utmos": 1.4518, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9722, "sim_vs_ref": 0.5767, "mcd_vs_ref": 675.345}
+{"id": "s009", "lang": "ko", "utmos": 1.4053, "asr_hyp": "한글자막 by 한효정", "wer": 1.0, "cer": 0.9762, "sim_vs_ref": 0.3775, "mcd_vs_ref": 598.587}
+{"id": "s010", "lang": "ko", "utmos": 1.4801, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9492, "sim_vs_ref": 0.3463, "mcd_vs_ref": 632.452}
+{"id": "s011", "lang": "ko", "utmos": 1.3774, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.4741, "mcd_vs_ref": 555.438}
+{"id": "s012", "lang": "ko", "utmos": 1.5314, "asr_hyp": "시청해주셔서 감사합니다.", "wer": 1.0, "cer": 0.9412, "sim_vs_ref": 0.4963, "mcd_vs_ref": 618.109}
+{"id": "s013", "lang": "ko", "utmos": 1.4228, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.95, "sim_vs_ref": 0.3263, "mcd_vs_ref": 579.864}
+{"id": "s014", "lang": "ko", "utmos": 1.6288, "asr_hyp": "다음 영상에서 만나요", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.4088, "mcd_vs_ref": 583.998}
+{"id": "s015", "lang": "ko", "utmos": 1.3275, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.6586, "mcd_vs_ref": 661.759}
+{"id": "s016", "lang": "ko", "utmos": 1.5073, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.3307, "mcd_vs_ref": 626.381}
+{"id": "s017", "lang": "ko", "utmos": 1.5074, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9762, "sim_vs_ref": 0.4457, "mcd_vs_ref": 608.338}
+{"id": "s018", "lang": "ko", "utmos": 1.5005, "asr_hyp": "감사합니다.", "wer": 1.0, "cer": 0.9318, "sim_vs_ref": 0.4063, "mcd_vs_ref": 613.593}
+{"id": "s019", "lang": "ko", "utmos": 1.306, "asr_hyp": "자막 제공 배달의민족", "wer": 1.0, "cer": 0.975, "sim_vs_ref": 0.7104, "mcd_vs_ref": 702.411}
+{"id": "s020", "lang": "ko", "utmos": 1.4204, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9512, "sim_vs_ref": 0.3462, "mcd_vs_ref": 590.925}
+{"id": "s021", "lang": "ko", "utmos": 1.3825, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9394, "sim_vs_ref": 0.5306, "mcd_vs_ref": 668.828}
+{"id": "s022", "lang": "ko", "utmos": 1.3193, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.459, "mcd_vs_ref": 624.302}
+{"id": "s023", "lang": "ko", "utmos": 1.4688, "asr_hyp": "시청해주셔서 감사합니다.", "wer": 1.0, "cer": 0.973, "sim_vs_ref": 0.4518, "mcd_vs_ref": 605.513}
+{"id": "s024", "lang": "ko", "utmos": 1.6828, "asr_hyp": "시청해주셔서 감사합니다.", "wer": 1.0, "cer": 0.963, "sim_vs_ref": 0.4576, "mcd_vs_ref": 649.301}
+{"id": "s025", "lang": "ko", "utmos": 1.4332, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9412, "sim_vs_ref": 0.3276, "mcd_vs_ref": 635.541}
+{"id": "s026", "lang": "ko", "utmos": 1.6146, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.4747, "mcd_vs_ref": 617.8}
+{"id": "s027", "lang": "ko", "utmos": 1.4334, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9688, "sim_vs_ref": 0.6734, "mcd_vs_ref": 641.507}
+{"id": "s028", "lang": "ko", "utmos": 1.3898, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.302, "mcd_vs_ref": 566.954}
+{"id": "s029", "lang": "ko", "utmos": 1.296, "asr_hyp": "자막 제공 배달의민족", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.7152, "mcd_vs_ref": 649.546}
+{"id": "s030", "lang": "ko", "utmos": 1.6217, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.5033, "mcd_vs_ref": 643.726}
+{"id": "s031", "lang": "ko", "utmos": 1.5255, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9483, "sim_vs_ref": 0.4677, "mcd_vs_ref": 634.018}
+{"id": "s032", "lang": "ko", "utmos": 1.3291, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9259, "sim_vs_ref": 0.4584, "mcd_vs_ref": 592.563}
+{"id": "s033", "lang": "ko", "utmos": 1.3071, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9655, "sim_vs_ref": 0.6299, "mcd_vs_ref": 653.694}
+{"id": "s034", "lang": "ko", "utmos": 1.445, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9667, "sim_vs_ref": 0.3718, "mcd_vs_ref": 670.997}
+{"id": "s035", "lang": "ko", "utmos": 1.3876, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.3807, "mcd_vs_ref": 630.327}
+{"id": "s036", "lang": "ko", "utmos": 1.4416, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.3543, "mcd_vs_ref": 621.45}
+{"id": "s037", "lang": "ko", "utmos": 1.3336, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.95, "sim_vs_ref": 0.4881, "mcd_vs_ref": 656.149}
+{"id": "s038", "lang": "ko", "utmos": 1.4315, "asr_hyp": "다음 영상에서 만나요", "wer": 1.0, "cer": 0.9474, "sim_vs_ref": 0.3515, "mcd_vs_ref": 646.319}
+{"id": "s039", "lang": "ko", "utmos": 1.3139, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9459, "sim_vs_ref": 0.4625, "mcd_vs_ref": 662.644}
+{"id": "s040", "lang": "ko", "utmos": 1.6071, "asr_hyp": "다음 영상에서 만나요", "wer": 1.0, "cer": 0.9348, "sim_vs_ref": 0.4877, "mcd_vs_ref": 633.104}
+{"id": "s041", "lang": "ko", "utmos": 1.5518, "asr_hyp": "시청해주셔서 감사합니다.", "wer": 1.0, "cer": 0.9268, "sim_vs_ref": 0.3625, "mcd_vs_ref": 565.167}
+{"id": "s042", "lang": "ko", "utmos": 1.4119, "asr_hyp": "시청해주셔서 감사합니다.", "wer": 1.0, "cer": 0.9474, "sim_vs_ref": 0.3307, "mcd_vs_ref": 649.55}
+{"id": "s043", "lang": "ko", "utmos": 1.4961, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9615, "sim_vs_ref": 0.5511, "mcd_vs_ref": 585.354}
+{"id": "s044", "lang": "ko", "utmos": 1.5779, "asr_hyp": "한글자막 by 한효정", "wer": 1.0, "cer": 0.9778, "sim_vs_ref": 0.4504, "mcd_vs_ref": 627.13}
+{"id": "s045", "lang": "ko", "utmos": 1.4507, "asr_hyp": "", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.412, "mcd_vs_ref": 606.851}
+{"id": "s046", "lang": "ko", "utmos": 1.5165, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9024, "sim_vs_ref": 0.4222, "mcd_vs_ref": 638.172}
+{"id": "s047", "lang": "ko", "utmos": 1.5125, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9744, "sim_vs_ref": 0.4621, "mcd_vs_ref": 612.923}
+{"id": "s048", "lang": "ko", "utmos": 1.5192, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9583, "sim_vs_ref": 0.3571, "mcd_vs_ref": 567.43}
+{"id": "s049", "lang": "ko", "utmos": 1.4292, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9773, "sim_vs_ref": 0.3518, "mcd_vs_ref": 595.212}
+{"id": "s050", "lang": "ko", "utmos": 1.474, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9524, "sim_vs_ref": 0.3915, "mcd_vs_ref": 572.983}
+{"id": "s051", "lang": "ko", "utmos": 1.5592, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9362, "sim_vs_ref": 0.3802, "mcd_vs_ref": 625.018}
+{"id": "s052", "lang": "ko", "utmos": 1.4773, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9189, "sim_vs_ref": 0.3407, "mcd_vs_ref": 632.649}
+{"id": "s053", "lang": "ko", "utmos": 1.4525, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9565, "sim_vs_ref": 0.7061, "mcd_vs_ref": 609.863}
+{"id": "s054", "lang": "ko", "utmos": 1.5356, "asr_hyp": "다음 영상에서 만나요", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.4014, "mcd_vs_ref": 609.722}
+{"id": "s055", "lang": "ko", "utmos": 1.6096, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9688, "sim_vs_ref": 0.467, "mcd_vs_ref": 609.824}
+{"id": "s056", "lang": "ko", "utmos": 1.4137, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9444, "sim_vs_ref": 0.3604, "mcd_vs_ref": 584.99}
+{"id": "s057", "lang": "ko", "utmos": 1.52, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.374, "mcd_vs_ref": 606.536}
+{"id": "s058", "lang": "ko", "utmos": 1.432, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9362, "sim_vs_ref": 0.3728, "mcd_vs_ref": 623.524}
+{"id": "s059", "lang": "ko", "utmos": 1.3133, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9444, "sim_vs_ref": 0.4653, "mcd_vs_ref": 633.688}
+{"id": "s060", "lang": "ko", "utmos": 1.5986, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9583, "sim_vs_ref": 0.455, "mcd_vs_ref": 638.967}
+{"id": "s061", "lang": "ko", "utmos": 1.5323, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9286, "sim_vs_ref": 0.4843, "mcd_vs_ref": 704.469}
+{"id": "s062", "lang": "ko", "utmos": 1.4312, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.96, "sim_vs_ref": 0.4031, "mcd_vs_ref": 571.464}
+{"id": "s063", "lang": "ko", "utmos": 1.301, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9697, "sim_vs_ref": 0.5629, "mcd_vs_ref": 662.209}
+{"id": "s064", "lang": "ko", "utmos": 1.5938, "asr_hyp": "시청해주셔서 감사합니다.", "wer": 1.0, "cer": 0.9286, "sim_vs_ref": 0.3858, "mcd_vs_ref": 556.508}
+{"id": "s065", "lang": "ko", "utmos": 1.5177, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9524, "sim_vs_ref": 0.6144, "mcd_vs_ref": 633.558}
+{"id": "s066", "lang": "ko", "utmos": 1.3052, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9706, "sim_vs_ref": 0.7367, "mcd_vs_ref": 624.774}
+{"id": "s067", "lang": "ko", "utmos": 1.5979, "asr_hyp": "다음 영상에서 만나요", "wer": 1.0, "cer": 0.9429, "sim_vs_ref": 0.3517, "mcd_vs_ref": 635.097}
+{"id": "s068", "lang": "ko", "utmos": 1.6075, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.963, "sim_vs_ref": 0.4428, "mcd_vs_ref": 610.591}
+{"id": "s069", "lang": "ko", "utmos": 1.4804, "asr_hyp": "다음 영상에서 만나요", "wer": 1.0, "cer": 0.931, "sim_vs_ref": 0.3388, "mcd_vs_ref": 649.493}
+{"id": "s070", "lang": "ko", "utmos": 1.4123, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9722, "sim_vs_ref": 0.3685, "mcd_vs_ref": 631.13}
+{"id": "s071", "lang": "ko", "utmos": 1.3503, "asr_hyp": "시청해주셔서 감사합니다.", "wer": 1.0, "cer": 0.9394, "sim_vs_ref": 0.3463, "mcd_vs_ref": 603.221}
+{"id": "s072", "lang": "ko", "utmos": 1.5641, "asr_hyp": "시청해주셔서 감사합니다.", "wer": 1.0, "cer": 0.8571, "sim_vs_ref": 0.3082, "mcd_vs_ref": 601.173}
+{"id": "s073", "lang": "ko", "utmos": 1.3197, "asr_hyp": "자막 제공 및 자막 제공 및 광고를 포함하고 있습니다.", "wer": 1.0, "cer": 0.9032, "sim_vs_ref": 0.6608, "mcd_vs_ref": 649.291}
+{"id": "s074", "lang": "ko", "utmos": 1.4028, "asr_hyp": "시청해주셔서 감사합니다.", "wer": 1.0, "cer": 0.9474, "sim_vs_ref": 0.4445, "mcd_vs_ref": 622.866}
+{"id": "s075", "lang": "ko", "utmos": 1.5618, "asr_hyp": "다음 영상에서 만나요", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.557, "mcd_vs_ref": 690.873}
+{"id": "s076", "lang": "ko", "utmos": 1.429, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9677, "sim_vs_ref": 0.3422, "mcd_vs_ref": 601.948}
+{"id": "s077", "lang": "ko", "utmos": 1.4561, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.3817, "mcd_vs_ref": 636.607}
+{"id": "s078", "lang": "ko", "utmos": 1.4683, "asr_hyp": "시청해주셔서 감사합니다.", "wer": 1.0, "cer": 0.8529, "sim_vs_ref": 0.4284, "mcd_vs_ref": 609.241}
+{"id": "s079", "lang": "ko", "utmos": 1.5392, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.931, "sim_vs_ref": 0.6467, "mcd_vs_ref": 670.079}
+{"id": "s080", "lang": "ko", "utmos": 1.3786, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.3512, "mcd_vs_ref": 610.585}
+{"id": "s081", "lang": "ko", "utmos": 1.4929, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9608, "sim_vs_ref": 0.45, "mcd_vs_ref": 583.131}
+{"id": "s082", "lang": "ko", "utmos": 1.3346, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9697, "sim_vs_ref": 0.7241, "mcd_vs_ref": 652.094}
+{"id": "s083", "lang": "ko", "utmos": 1.6224, "asr_hyp": "감사합니다.", "wer": 1.0, "cer": 0.9211, "sim_vs_ref": 0.4532, "mcd_vs_ref": 649.337}
+{"id": "s084", "lang": "ko", "utmos": 1.5884, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9767, "sim_vs_ref": 0.4611, "mcd_vs_ref": 652.739}
+{"id": "s085", "lang": "ko", "utmos": 1.4831, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9722, "sim_vs_ref": 0.546, "mcd_vs_ref": 646.119}
+{"id": "s086", "lang": "ko", "utmos": 1.3687, "asr_hyp": "시청해주셔서 감사합니다.", "wer": 1.0, "cer": 0.875, "sim_vs_ref": 0.4215, "mcd_vs_ref": 545.235}
+{"id": "s087", "lang": "ko", "utmos": 1.6374, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9429, "sim_vs_ref": 0.438, "mcd_vs_ref": 591.134}
+{"id": "s088", "lang": "ko", "utmos": 1.5017, "asr_hyp": "시청해주셔서 감사합니다.", "wer": 1.0, "cer": 0.9677, "sim_vs_ref": 0.38, "mcd_vs_ref": 659.779}
+{"id": "s089", "lang": "ko", "utmos": 1.5571, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9286, "sim_vs_ref": 0.6619, "mcd_vs_ref": 637.34}
+{"id": "s090", "lang": "ko", "utmos": 1.5377, "asr_hyp": "시청해주셔서 감사합니다.", "wer": 1.0, "cer": 0.9231, "sim_vs_ref": 0.3716, "mcd_vs_ref": 574.219}
+{"id": "s091", "lang": "ko", "utmos": 1.5248, "asr_hyp": "감사합니다.", "wer": 1.0, "cer": 0.9286, "sim_vs_ref": 0.4974, "mcd_vs_ref": 613.034}
+{"id": "s092", "lang": "ko", "utmos": 1.4035, "asr_hyp": "시청해주셔서 감사합니다.", "wer": 1.0, "cer": 0.8919, "sim_vs_ref": 0.3637, "mcd_vs_ref": 616.993}
+{"id": "s093", "lang": "ko", "utmos": 1.4758, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9459, "sim_vs_ref": 0.4644, "mcd_vs_ref": 635.65}
+{"id": "s094", "lang": "ko", "utmos": 1.3944, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9375, "sim_vs_ref": 0.3617, "mcd_vs_ref": 656.544}
+{"id": "s095", "lang": "ko", "utmos": 1.4019, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9459, "sim_vs_ref": 0.3658, "mcd_vs_ref": 623.66}
+{"id": "s096", "lang": "ko", "utmos": 1.5597, "asr_hyp": "시청해주셔서 감사합니다.", "wer": 1.0, "cer": 0.9348, "sim_vs_ref": 0.5219, "mcd_vs_ref": 599.1}
+{"id": "s097", "lang": "ko", "utmos": 1.6223, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9459, "sim_vs_ref": 0.6228, "mcd_vs_ref": 698.933}
+{"id": "s098", "lang": "ko", "utmos": 1.5005, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.963, "sim_vs_ref": 0.708, "mcd_vs_ref": 648.347}
+{"id": "s099", "lang": "ko", "utmos": 1.3343, "asr_hyp": "자막 제공 배달의민족", "wer": 1.0, "cer": 0.9535, "sim_vs_ref": 0.6843, "mcd_vs_ref": 656.13}
+{"id": "s100", "lang": "ko", "utmos": 1.456, "asr_hyp": "시청해주셔서 감사합니다.", "wer": 1.0, "cer": 0.9362, "sim_vs_ref": 0.3076, "mcd_vs_ref": 633.398}
+{"id": "s101", "lang": "ko", "utmos": 1.3839, "asr_hyp": "다음 영상에서 만나요", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.2628, "mcd_vs_ref": 611.796}
+{"id": "s102", "lang": "ko", "utmos": 1.32, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9231, "sim_vs_ref": 0.5734, "mcd_vs_ref": 665.885}
+{"id": "s103", "lang": "ko", "utmos": 1.4061, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9677, "sim_vs_ref": 0.3756, "mcd_vs_ref": 600.362}
+{"id": "s104", "lang": "ko", "utmos": 1.502, "asr_hyp": "시청해주셔서 감사합니다.", "wer": 1.0, "cer": 0.9231, "sim_vs_ref": 0.3784, "mcd_vs_ref": 583.181}
+{"id": "s105", "lang": "ko", "utmos": 1.3891, "asr_hyp": "시청해주셔서 감사합니다.", "wer": 1.0, "cer": 0.9636, "sim_vs_ref": 0.2969, "mcd_vs_ref": 596.289}
+{"id": "s106", "lang": "ko", "utmos": 1.4843, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.51, "mcd_vs_ref": 651.259}
+{"id": "s107", "lang": "ko", "utmos": 1.5672, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.95, "sim_vs_ref": 0.4396, "mcd_vs_ref": 622.96}
+{"id": "s108", "lang": "ko", "utmos": 1.5857, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9412, "sim_vs_ref": 0.3856, "mcd_vs_ref": 648.567}
+{"id": "s109", "lang": "ko", "utmos": 1.4589, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9722, "sim_vs_ref": 0.3543, "mcd_vs_ref": 634.207}
+{"id": "s110", "lang": "ko", "utmos": 1.4945, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9773, "sim_vs_ref": 0.4618, "mcd_vs_ref": 638.467}
+{"id": "s111", "lang": "ko", "utmos": 1.5382, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9444, "sim_vs_ref": 0.5233, "mcd_vs_ref": 632.794}
+{"id": "s112", "lang": "ko", "utmos": 1.4853, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9512, "sim_vs_ref": 0.3843, "mcd_vs_ref": 585.198}
+{"id": "s113", "lang": "ko", "utmos": 1.2989, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.871, "sim_vs_ref": 0.4947, "mcd_vs_ref": 676.497}
+{"id": "s114", "lang": "ko", "utmos": 1.5311, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9756, "sim_vs_ref": 0.7105, "mcd_vs_ref": 661.817}
+{"id": "s115", "lang": "ko", "utmos": 1.5857, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.925, "sim_vs_ref": 0.664, "mcd_vs_ref": 662.511}
+{"id": "s116", "lang": "ko", "utmos": 1.4915, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9767, "sim_vs_ref": 0.4639, "mcd_vs_ref": 610.052}
+{"id": "s117", "lang": "ko", "utmos": 1.3925, "asr_hyp": "시청해주셔서 감사합니다.", "wer": 1.0, "cer": 0.9189, "sim_vs_ref": 0.3978, "mcd_vs_ref": 593.062}
+{"id": "s118", "lang": "ko", "utmos": 1.6354, "asr_hyp": "다음 영상에서 만나요", "wer": 1.0, "cer": 0.9667, "sim_vs_ref": 0.4432, "mcd_vs_ref": 635.756}
+{"id": "s119", "lang": "ko", "utmos": 1.4473, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9444, "sim_vs_ref": 0.3773, "mcd_vs_ref": 611.591}
+{"id": "s120", "lang": "ko", "utmos": 1.6122, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9259, "sim_vs_ref": 0.4951, "mcd_vs_ref": 640.591}
+{"id": "s121", "lang": "ko", "utmos": 1.5625, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9556, "sim_vs_ref": 0.3564, "mcd_vs_ref": 610.547}
+{"id": "s122", "lang": "ko", "utmos": 1.3288, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9429, "sim_vs_ref": 0.6925, "mcd_vs_ref": 654.714}
+{"id": "s123", "lang": "ko", "utmos": 1.4479, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.3908, "mcd_vs_ref": 630.643}
+{"id": "s124", "lang": "ko", "utmos": 1.3182, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9706, "sim_vs_ref": 0.4146, "mcd_vs_ref": 653.793}
+{"id": "s125", "lang": "ko", "utmos": 1.4404, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9333, "sim_vs_ref": 0.3443, "mcd_vs_ref": 622.08}
+{"id": "s126", "lang": "ko", "utmos": 1.5087, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9649, "sim_vs_ref": 0.3496, "mcd_vs_ref": 631.454}
+{"id": "s127", "lang": "ko", "utmos": 1.6052, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.4075, "mcd_vs_ref": 615.373}
+{"id": "s128", "lang": "ko", "utmos": 1.5867, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9, "sim_vs_ref": 0.3754, "mcd_vs_ref": 651.527}
+{"id": "s129", "lang": "ko", "utmos": 1.3014, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.6334, "mcd_vs_ref": 655.476}
+{"id": "s130", "lang": "ko", "utmos": 1.3625, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9608, "sim_vs_ref": 0.6545, "mcd_vs_ref": 640.81}
+{"id": "s131", "lang": "ko", "utmos": 1.3786, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9565, "sim_vs_ref": 0.3343, "mcd_vs_ref": 624.533}
+{"id": "s132", "lang": "ko", "utmos": 1.5208, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9744, "sim_vs_ref": 0.3957, "mcd_vs_ref": 595.642}
+{"id": "s133", "lang": "ko", "utmos": 1.4645, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9512, "sim_vs_ref": 0.3903, "mcd_vs_ref": 654.88}
+{"id": "s134", "lang": "ko", "utmos": 1.5897, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9375, "sim_vs_ref": 0.4986, "mcd_vs_ref": 591.721}
+{"id": "s135", "lang": "ko", "utmos": 1.4219, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9661, "sim_vs_ref": 0.3874, "mcd_vs_ref": 578.109}
+{"id": "s136", "lang": "ko", "utmos": 1.6046, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9688, "sim_vs_ref": 0.4738, "mcd_vs_ref": 603.793}
+{"id": "s137", "lang": "ko", "utmos": 1.5662, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9714, "sim_vs_ref": 0.3498, "mcd_vs_ref": 661.079}
+{"id": "s138", "lang": "ko", "utmos": 1.5894, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9512, "sim_vs_ref": 0.4943, "mcd_vs_ref": 695.887}
+{"id": "s139", "lang": "ko", "utmos": 1.5726, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9737, "sim_vs_ref": 0.3103, "mcd_vs_ref": 651.463}
+{"id": "s140", "lang": "ko", "utmos": 1.4635, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9355, "sim_vs_ref": 0.4641, "mcd_vs_ref": 697.77}
+{"id": "s141", "lang": "ko", "utmos": 1.4133, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9714, "sim_vs_ref": 0.3545, "mcd_vs_ref": 595.344}
+{"id": "s142", "lang": "ko", "utmos": 1.2988, "asr_hyp": "자막 제공 배달의민족", "wer": 1.0, "cer": 0.973, "sim_vs_ref": 0.7718, "mcd_vs_ref": 695.408}
+{"id": "s143", "lang": "ko", "utmos": 1.5066, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9762, "sim_vs_ref": 0.3679, "mcd_vs_ref": 556.049}
+{"id": "s144", "lang": "ko", "utmos": 1.4977, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.4147, "mcd_vs_ref": 636.98}
+{"id": "s145", "lang": "ko", "utmos": 1.5232, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9474, "sim_vs_ref": 0.367, "mcd_vs_ref": 631.558}
+{"id": "s146", "lang": "ko", "utmos": 1.5377, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9231, "sim_vs_ref": 0.3402, "mcd_vs_ref": 624.145}
+{"id": "s147", "lang": "ko", "utmos": 1.3895, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9722, "sim_vs_ref": 0.3378, "mcd_vs_ref": 588.39}
+{"id": "s148", "lang": "ko", "utmos": 1.4153, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.925, "sim_vs_ref": 0.5394, "mcd_vs_ref": 670.115}
+{"id": "s149", "lang": "ko", "utmos": 1.5859, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9787, "sim_vs_ref": 0.4216, "mcd_vs_ref": 603.95}
+{"id": "s150", "lang": "ko", "utmos": 1.5696, "asr_hyp": "다음 영상에서 만나요", "wer": 1.0, "cer": 0.9667, "sim_vs_ref": 0.3438, "mcd_vs_ref": 623.101}
+{"id": "s151", "lang": "ko", "utmos": 1.5134, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9623, "sim_vs_ref": 0.3542, "mcd_vs_ref": 589.205}
+{"id": "s152", "lang": "ko", "utmos": 1.3302, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9512, "sim_vs_ref": 0.7228, "mcd_vs_ref": 644.094}
+{"id": "s153", "lang": "ko", "utmos": 1.4496, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9375, "sim_vs_ref": 0.3412, "mcd_vs_ref": 624.121}
+{"id": "s154", "lang": "ko", "utmos": 1.4013, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9697, "sim_vs_ref": 0.422, "mcd_vs_ref": 621.507}
+{"id": "s155", "lang": "ko", "utmos": 1.5906, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.94, "sim_vs_ref": 0.3734, "mcd_vs_ref": 593.282}
+{"id": "s156", "lang": "ko", "utmos": 1.4679, "asr_hyp": "감사합니다.", "wer": 1.0, "cer": 0.9111, "sim_vs_ref": 0.4543, "mcd_vs_ref": 617.939}
+{"id": "s157", "lang": "ko", "utmos": 1.4078, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.3291, "mcd_vs_ref": 569.868}
+{"id": "s158", "lang": "ko", "utmos": 1.5697, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9286, "sim_vs_ref": 0.4241, "mcd_vs_ref": 629.197}
+{"id": "s159", "lang": "ko", "utmos": 1.349, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9524, "sim_vs_ref": 0.6278, "mcd_vs_ref": 661.043}
+{"id": "s160", "lang": "ko", "utmos": 1.6292, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9773, "sim_vs_ref": 0.546, "mcd_vs_ref": 706.717}
+{"id": "s161", "lang": "ko", "utmos": 1.4754, "asr_hyp": "시청해주셔서 감사합니다.", "wer": 1.0, "cer": 0.9474, "sim_vs_ref": 0.3461, "mcd_vs_ref": 603.782}
+{"id": "s162", "lang": "ko", "utmos": 1.587, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9818, "sim_vs_ref": 0.4444, "mcd_vs_ref": 607.579}
+{"id": "s163", "lang": "ko", "utmos": 1.5302, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9434, "sim_vs_ref": 0.391, "mcd_vs_ref": 585.671}
+{"id": "s164", "lang": "ko", "utmos": 1.5494, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9474, "sim_vs_ref": 0.5169, "mcd_vs_ref": 624.693}
+{"id": "s165", "lang": "ko", "utmos": 1.6525, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9362, "sim_vs_ref": 0.3973, "mcd_vs_ref": 620.728}
+{"id": "s166", "lang": "ko", "utmos": 1.596, "asr_hyp": "한글자막 by 한효정", "wer": 1.0, "cer": 0.9783, "sim_vs_ref": 0.3805, "mcd_vs_ref": 647.28}
+{"id": "s167", "lang": "ko", "utmos": 1.6104, "asr_hyp": "시청해주셔서 감사합니다.", "wer": 1.0, "cer": 0.925, "sim_vs_ref": 0.5325, "mcd_vs_ref": 618.017}
+{"id": "s168", "lang": "ko", "utmos": 1.3786, "asr_hyp": "시청해주셔서 감사합니다.", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.4563, "mcd_vs_ref": 599.717}
+{"id": "s169", "lang": "ko", "utmos": 1.3026, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9706, "sim_vs_ref": 0.6843, "mcd_vs_ref": 671.653}
+{"id": "s170", "lang": "ko", "utmos": 1.3246, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9722, "sim_vs_ref": 0.555, "mcd_vs_ref": 603.82}
+{"id": "s171", "lang": "ko", "utmos": 1.5907, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9787, "sim_vs_ref": 0.4997, "mcd_vs_ref": 643.959}
+{"id": "s172", "lang": "ko", "utmos": 1.4992, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9286, "sim_vs_ref": 0.6275, "mcd_vs_ref": 637.147}
+{"id": "s173", "lang": "ko", "utmos": 1.5584, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9512, "sim_vs_ref": 0.3738, "mcd_vs_ref": 606.272}
+{"id": "s174", "lang": "ko", "utmos": 1.6, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9688, "sim_vs_ref": 0.4279, "mcd_vs_ref": 632.578}
+{"id": "s175", "lang": "ko", "utmos": 1.3367, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9565, "sim_vs_ref": 0.7019, "mcd_vs_ref": 638.868}
+{"id": "s176", "lang": "ko", "utmos": 1.4438, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9538, "sim_vs_ref": 0.5656, "mcd_vs_ref": 634.417}
+{"id": "s177", "lang": "ko", "utmos": 1.5778, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9286, "sim_vs_ref": 0.3528, "mcd_vs_ref": 603.931}
+{"id": "s178", "lang": "ko", "utmos": 1.4007, "asr_hyp": "시청해주셔서 감사합니다.", "wer": 1.0, "cer": 0.8947, "sim_vs_ref": 0.3991, "mcd_vs_ref": 572.967}
+{"id": "s179", "lang": "ko", "utmos": 1.4279, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9792, "sim_vs_ref": 0.659, "mcd_vs_ref": 629.174}
+{"id": "s180", "lang": "ko", "utmos": 1.4653, "asr_hyp": "다음 영상에서 만나요", "wer": 1.0, "cer": 0.9688, "sim_vs_ref": 0.3379, "mcd_vs_ref": 608.839}
+{"id": "s181", "lang": "ko", "utmos": 1.298, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.7268, "mcd_vs_ref": 661.093}
+{"id": "s182", "lang": "ko", "utmos": 1.388, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9333, "sim_vs_ref": 0.3768, "mcd_vs_ref": 584.274}
+{"id": "s183", "lang": "ko", "utmos": 1.4399, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9474, "sim_vs_ref": 0.3323, "mcd_vs_ref": 588.026}
+{"id": "s184", "lang": "ko", "utmos": 1.6103, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9512, "sim_vs_ref": 0.4699, "mcd_vs_ref": 579.022}
+{"id": "s185", "lang": "ko", "utmos": 1.3282, "asr_hyp": "자막 제공 배달의민족", "wer": 1.0, "cer": 0.9744, "sim_vs_ref": 0.7239, "mcd_vs_ref": 652.846}
+{"id": "s186", "lang": "ko", "utmos": 1.5022, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.925, "sim_vs_ref": 0.3971, "mcd_vs_ref": 565.624}
+{"id": "s187", "lang": "ko", "utmos": 1.4072, "asr_hyp": "한글자막 by 한효정", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.3585, "mcd_vs_ref": 623.375}
+{"id": "s188", "lang": "ko", "utmos": 1.3122, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9574, "sim_vs_ref": 0.7765, "mcd_vs_ref": 660.568}
+{"id": "s189", "lang": "ko", "utmos": 1.4173, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9592, "sim_vs_ref": 0.4249, "mcd_vs_ref": 613.474}
+{"id": "s190", "lang": "ko", "utmos": 1.5529, "asr_hyp": "감사합니다.", "wer": 1.0, "cer": 0.875, "sim_vs_ref": 0.3951, "mcd_vs_ref": 651.873}
+{"id": "s191", "lang": "ko", "utmos": 1.62, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9524, "sim_vs_ref": 0.4545, "mcd_vs_ref": 666.839}
+{"id": "s192", "lang": "ko", "utmos": 1.4538, "asr_hyp": "다음 영상에서 만나요", "wer": 1.0, "cer": 0.975, "sim_vs_ref": 0.4014, "mcd_vs_ref": 616.871}
+{"id": "s193", "lang": "ko", "utmos": 1.5188, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9706, "sim_vs_ref": 0.3817, "mcd_vs_ref": 587.651}
+{"id": "s194", "lang": "ko", "utmos": 1.4983, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.5509, "mcd_vs_ref": 663.051}
+{"id": "s195", "lang": "ko", "utmos": 1.4595, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.3811, "mcd_vs_ref": 593.043}
+{"id": "s196", "lang": "ko", "utmos": 1.3578, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 1.0, "sim_vs_ref": 0.3702, "mcd_vs_ref": 577.133}
+{"id": "s197", "lang": "ko", "utmos": 1.4133, "asr_hyp": "시청해주셔서 감사합니다.", "wer": 1.0, "cer": 0.9062, "sim_vs_ref": 0.386, "mcd_vs_ref": 629.874}
+{"id": "s198", "lang": "ko", "utmos": 1.5012, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9487, "sim_vs_ref": 0.6078, "mcd_vs_ref": 629.146}
+{"id": "s199", "lang": "ko", "utmos": 1.3794, "asr_hyp": "다음 영상에서 만나요.", "wer": 1.0, "cer": 0.9767, "sim_vs_ref": 0.3703, "mcd_vs_ref": 674.901}

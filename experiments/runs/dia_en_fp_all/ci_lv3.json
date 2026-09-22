@@ -1,0 +1,20 @@
+{
+  "run": "dia_en_fp_all",
+  "lang": "en",
+  "n": 200,
+  "utmos": 3.6123285,
+  "utmos_lo": 3.4905649875,
+  "utmos_hi": 3.730480225,
+  "wer_macro": 0.19991299999999998,
+  "wer_macro_lo": 0.14952298749999995,
+  "wer_macro_hi": 0.25163678749999996,
+  "cer_macro": 0.17091699999999999,
+  "cer_macro_lo": 0.1250573875,
+  "cer_macro_hi": 0.2188743375,
+  "sim": null,
+  "sim_lo": null,
+  "sim_hi": null,
+  "wer_corpus": 0.18037798777098388,
+  "wer_corpus_lo": 0.1331114543225694,
+  "wer_corpus_hi": 0.2300034246575342
+}

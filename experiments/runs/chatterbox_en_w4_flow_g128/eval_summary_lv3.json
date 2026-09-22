@@ -1,0 +1,14 @@
+{
+ "rundir": "runs/chatterbox_en_w4_flow_g128",
+ "ref_rundir": "runs/chatterbox_en_fp_all",
+ "n": 200,
+ "asr_model": "large-v3",
+ "asr_device": "cuda",
+ "asr_compute_type": "float16",
+ "utmos_mean": 3.8758,
+ "wer_mean": 0.0354,
+ "cer_mean": 0.0215,
+ "sim_mean": 0.9775,
+ "mcd_mean": 245.0669,
+ "eval_wall_s": 212.9
+}

@@ -1,0 +1,14 @@
+{
+ "rundir": "runs/voxcpm_en_w4_dit_gptq_g128",
+ "ref_rundir": "runs/voxcpm_en_fp_all",
+ "n": 200,
+ "asr_model": "large-v3",
+ "asr_device": "cuda",
+ "asr_compute_type": "float16",
+ "utmos_mean": 3.736,
+ "wer_mean": 0.0338,
+ "cer_mean": 0.0215,
+ "sim_mean": 0.8815,
+ "mcd_mean": 459.4206,
+ "eval_wall_s": 197.0
+}

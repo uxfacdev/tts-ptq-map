@@ -1,0 +1,23 @@
+{
+ "config": {
+  "model": "kokoro-82m",
+  "runner": "run_kokoro",
+  "lang": "en",
+  "voice": "af_heart",
+  "quant": "w4",
+  "scheme": "group:128",
+  "scope": "all",
+  "device": "cpu",
+  "sample_rate": 24000,
+  "load_s": 3.26
+ },
+ "summary": {
+  "n_utts": 200,
+  "total_gen_s": 1035.43,
+  "total_audio_s": 1394.5,
+  "rtf_overall": 0.7425,
+  "peak_rss_mb": 2105.3,
+  "platform": "Linux-6.8.0-100-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64"
+ }
+}
