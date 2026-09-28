@@ -2,7 +2,7 @@
 
 Code, evaluation sentences, per-utterance scores and timing records for the paper
 
-> **Same Bit Width, Different Outcomes: Post-Training Quantization of Text-to-Speech Across Architectures** (submitted to ICASSP 2027)
+> **Same Bit Width, Different Outcomes: Post-Training Quantization of Text-to-Speech Across Architectures** (submitted to ICASSP 2027; preprint arXiv:2609.28974, https://arxiv.org/abs/2609.28974)
 
 The study applies post-training quantization (PTQ) to thirteen open text-to-speech systems under one protocol and compares every quantized condition with the same model's own full-precision baseline at matched sampling steps: weight-only round-to-nearest at 8, 6 and 4 bits with per-tensor, per-channel and group-wise scales, component ablations, mixed-precision recipes, simulated 8-bit activations, GPTQ and activation-aware calibration, real int8 and int4 kernels on CPU (ONNX Runtime, PyTorch) and GPU (torchao), and a staged evaluation procedure applied blind to two held-out models.
 
