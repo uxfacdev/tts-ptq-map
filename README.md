@@ -38,6 +38,7 @@ Every runner takes the same options: `--quant none|w8|w6|w4|mixed` (`--mixed-spe
 
 | Path | Content |
 |---|---|
+| `experiments/MODELS_AND_SETTINGS.md` | Summary tables of the evaluated models, the separately quantized components, the quantization settings, and the measurements |
 | `experiments/data/` | 200 English and 200 Korean FLORES-200 devtest sentences (seed 20260815; `build_sentences.py` regenerates them), 64 + 64 FLORES dev calibration sentences |
 | `experiments/runners/` | One runner per model: Supertonic V3, OmniVoice, Kokoro, F5-TTS, StyleTTS 2, MMS-TTS, Zonos, Dia, Orpheus, Kyutai TTS, CSM-1B, Chatterbox, VoxCPM |
 | `experiments/lib/` | Weight-only RTN for PyTorch and ONNX, simulated activation quantization, activation-aware scaling, per-layer GPTQ, torchao and ONNX Runtime 4-bit helpers |
